@@ -1,0 +1,763 @@
+{
+  "id": "u14",
+  "title": "Navidad y Año Nuevo en Malta",
+  "subtitle": "Las palabras de la temporada, las felicitaciones de todos y cómo hablar de tus planes",
+  "lang": "es",
+  "sections": [
+    {
+      "id": "milied14",
+      "icon": "🎄",
+      "title": "Navidad",
+      "subtitle": "Los belenes, la misa y la mesa",
+      "intro": "En Malta la Navidad gira más alrededor del belén que del árbol. Pueblos enteros compiten con su presepju, y la temporada va del 8 de diciembre hasta Año Nuevo.",
+      "vocab": [
+        {
+          "mt": "il-Milied",
+          "en": "Navidad",
+          "icon": "🎄",
+          "note": "Il-Milied it-Tajjeb es como se desea feliz Navidad."
+        },
+        {
+          "mt": "lejlet il-Milied",
+          "en": "Nochebuena",
+          "icon": "🌙",
+          "note": "Lejlet significa la víspera de un día. Lo volverás a ver en Año Nuevo."
+        },
+        {
+          "mt": "il-presepju",
+          "en": "el belén",
+          "icon": "⭐",
+          "note": "El nacimiento. Lo montan las casas, las iglesias y hasta las plazas de los pueblos."
+        },
+        {
+          "mt": "il-pasturi",
+          "en": "las figuras del belén",
+          "icon": "🧑‍🌾",
+          "note": "Las figuritas de barro que llenan el presepju. Una sola figura es pastur."
+        },
+        {
+          "mt": "il-Bambin",
+          "en": "el Niño Jesús",
+          "icon": "👶",
+          "note": "En Nochebuena, los niños llevan una imagen del Bambin por las calles."
+        },
+        {
+          "mt": "il-ġulbiena",
+          "en": "el trigo germinado",
+          "icon": "🌱",
+          "note": "Trigo o veza que se hace crecer a oscuras hasta que sale pálido, y luego se pone alrededor del belén."
+        },
+        {
+          "mt": "is-siġra tal-Milied",
+          "en": "el árbol de Navidad",
+          "icon": "🎄",
+          "note": "Literalmente, el árbol de la Navidad."
+        },
+        {
+          "mt": "id-dwal tal-Milied",
+          "en": "las luces de Navidad",
+          "icon": "✨",
+          "note": "Dwal es el plural de dawl, luz."
+        },
+        {
+          "mt": "ir-rigal",
+          "en": "el regalo",
+          "icon": "🎁",
+          "note": "Plural rigali. Ftaħna r-rigali, abrimos los regalos."
+        },
+        {
+          "mt": "Santa Klaws",
+          "en": "Papá Noel",
+          "icon": "🎅",
+          "note": "Sin artículo, como un nombre."
+        },
+        {
+          "mt": "il-quddiesa ta' nofsillejl",
+          "en": "la misa del gallo",
+          "icon": "⛪",
+          "note": "Nofsillejl es medianoche, y se escribe todo junto."
+        },
+        {
+          "mt": "il-priedka tal-Milied",
+          "en": "el sermón de Navidad",
+          "icon": "🗣️",
+          "note": "Lo da un niño en la misa del gallo, una tradición maltesa."
+        },
+        {
+          "mt": "l-ikla tal-Milied",
+          "en": "la comida de Navidad",
+          "icon": "🍽️",
+          "note": "La gran comida familiar del día 25."
+        },
+        {
+          "mt": "id-dundjan",
+          "en": "el pavo",
+          "icon": "🦃",
+          "note": "El plato estrella habitual de la mesa de Navidad."
+        },
+        {
+          "mt": "il-qagħqa tal-għasel",
+          "en": "el anillo de miel",
+          "icon": "🍩",
+          "note": "Un anillo de masa relleno de melaza, que se vende durante toda la temporada."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "listen",
+          "max": 6,
+          "items": [
+            {
+              "mt": "il-Milied",
+              "en": "Navidad"
+            },
+            {
+              "mt": "il-presepju",
+              "en": "el belén"
+            },
+            {
+              "mt": "il-Bambin",
+              "en": "el Niño Jesús"
+            },
+            {
+              "mt": "is-siġra tal-Milied",
+              "en": "el árbol de Navidad"
+            },
+            {
+              "mt": "ir-rigal",
+              "en": "el regalo"
+            },
+            {
+              "mt": "il-quddiesa ta' nofsillejl",
+              "en": "la misa del gallo"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "match",
+          "max": 6,
+          "items": [
+            {
+              "mt": "lejlet il-Milied",
+              "en": "Nochebuena"
+            },
+            {
+              "mt": "il-pasturi",
+              "en": "las figuras del belén"
+            },
+            {
+              "mt": "id-dwal tal-Milied",
+              "en": "las luces de Navidad"
+            },
+            {
+              "mt": "Santa Klaws",
+              "en": "Papá Noel"
+            },
+            {
+              "mt": "l-ikla tal-Milied",
+              "en": "la comida de Navidad"
+            },
+            {
+              "mt": "id-dundjan",
+              "en": "el pavo"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "recall",
+          "max": 5,
+          "items": [
+            {
+              "mt": "il-Milied",
+              "en": "Navidad"
+            },
+            {
+              "mt": "il-presepju",
+              "en": "el belén"
+            },
+            {
+              "mt": "is-siġra tal-Milied",
+              "en": "el árbol de Navidad"
+            },
+            {
+              "mt": "ir-rigal",
+              "en": "el regalo"
+            },
+            {
+              "mt": "id-dundjan",
+              "en": "el pavo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sena14",
+      "icon": "🎆",
+      "title": "Año Nuevo y las fiestas",
+      "subtitle": "Las fechas que cierran el año",
+      "intro": "En Malta, diciembre tiene tres festivos: el 8, el 13 y el 25. Aprende sus nombres y sabrás por qué están cerradas las tiendas.",
+      "vocab": [
+        {
+          "mt": "is-sena l-ġdida",
+          "en": "el año nuevo",
+          "icon": "🎆",
+          "note": "Sena es femenino, por eso ġdida, el femenino de ġdid."
+        },
+        {
+          "mt": "lejlet l-Ewwel tas-Sena",
+          "en": "Nochevieja",
+          "icon": "🥂",
+          "note": "La víspera del primero del año."
+        },
+        {
+          "mt": "l-Ewwel tas-Sena",
+          "en": "el día de Año Nuevo",
+          "icon": "📅",
+          "note": "Literalmente, el primero del año. Es festivo."
+        },
+        {
+          "mt": "il-logħob tan-nar",
+          "en": "los fuegos artificiales",
+          "icon": "🎇",
+          "note": "Literalmente, los juegos de fuego. Los de medianoche en el puerto de La Valeta son los más grandes."
+        },
+        {
+          "mt": "il-festi",
+          "en": "las fiestas",
+          "icon": "🎉",
+          "note": "Abarca todo el tramo de Navidad a Año Nuevo."
+        },
+        {
+          "mt": "il-Kunċizzjoni",
+          "en": "la Inmaculada Concepción",
+          "icon": "🕊️",
+          "note": "El 8 de diciembre, un festivo que abre la temporada."
+        },
+        {
+          "mt": "Jum ir-Repubblika",
+          "en": "el Día de la República",
+          "icon": "🇲🇹",
+          "note": "El 13 de diciembre, fiesta nacional."
+        },
+        {
+          "mt": "San Stiefnu",
+          "en": "San Esteban",
+          "icon": "🎁",
+          "note": "El 26 de diciembre. En Malta es un día laborable normal."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "listen",
+          "max": 6,
+          "items": [
+            {
+              "mt": "is-sena l-ġdida",
+              "en": "el año nuevo"
+            },
+            {
+              "mt": "lejlet l-Ewwel tas-Sena",
+              "en": "Nochevieja"
+            },
+            {
+              "mt": "l-Ewwel tas-Sena",
+              "en": "el día de Año Nuevo"
+            },
+            {
+              "mt": "il-logħob tan-nar",
+              "en": "los fuegos artificiales"
+            },
+            {
+              "mt": "il-festi",
+              "en": "las fiestas"
+            },
+            {
+              "mt": "San Stiefnu",
+              "en": "San Esteban"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "match",
+          "max": 6,
+          "items": [
+            {
+              "mt": "lejlet l-Ewwel tas-Sena",
+              "en": "Nochevieja"
+            },
+            {
+              "mt": "l-Ewwel tas-Sena",
+              "en": "el día de Año Nuevo"
+            },
+            {
+              "mt": "il-logħob tan-nar",
+              "en": "los fuegos artificiales"
+            },
+            {
+              "mt": "il-Kunċizzjoni",
+              "en": "la Inmaculada Concepción"
+            },
+            {
+              "mt": "Jum ir-Repubblika",
+              "en": "el Día de la República"
+            },
+            {
+              "mt": "San Stiefnu",
+              "en": "San Esteban"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xewqat14",
+      "icon": "💌",
+      "title": "Felicitaciones de la temporada",
+      "subtitle": "Lo que todo el mundo dice de diciembre a enero",
+      "intro": "Las oirás durante un mes en cada tienda, oficina y escalera. Dilas tú primero y verás cómo sonríe la gente.",
+      "items": [
+        {
+          "mt": "Il-Milied it-Tajjeb!",
+          "en": "¡Feliz Navidad!",
+          "icon": "🎄"
+        },
+        {
+          "mt": "Is-Sena t-Tajba!",
+          "en": "¡Feliz Año Nuevo!",
+          "icon": "🎆"
+        },
+        {
+          "mt": "Il-Festi t-Tajba!",
+          "en": "¡Felices fiestas!",
+          "icon": "🎉"
+        },
+        {
+          "mt": "Grazzi, u lilek ukoll!",
+          "en": "¡Gracias, y a ti también!",
+          "icon": "🙏"
+        },
+        {
+          "mt": "X'se tagħmel għall-Milied?",
+          "en": "¿Qué vas a hacer en Navidad?",
+          "icon": "❓"
+        },
+        {
+          "mt": "Fejn sejjer għall-Ewwel tas-Sena?",
+          "en": "¿Adónde vas en Año Nuevo? (a un hombre)",
+          "icon": "❓"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "listen",
+          "max": 4,
+          "items": [
+            {
+              "mt": "Il-Milied it-Tajjeb!",
+              "en": "¡Feliz Navidad!"
+            },
+            {
+              "mt": "Is-Sena t-Tajba!",
+              "en": "¡Feliz Año Nuevo!"
+            },
+            {
+              "mt": "Il-Festi t-Tajba!",
+              "en": "¡Felices fiestas!"
+            },
+            {
+              "mt": "Grazzi, u lilek ukoll!",
+              "en": "¡Gracias, y a ti también!"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "build",
+          "max": 4,
+          "items": [
+            {
+              "mt": "Il-Milied it-Tajjeb",
+              "en": "Feliz Navidad"
+            },
+            {
+              "mt": "Grazzi, u lilek ukoll",
+              "en": "Gracias, y a ti también"
+            },
+            {
+              "mt": "X'se tagħmel għall-Milied?",
+              "en": "¿Qué vas a hacer en Navidad?"
+            },
+            {
+              "mt": "Fejn sejjer għall-Ewwel tas-Sena?",
+              "en": "¿Adónde vas en Año Nuevo?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "girien14",
+      "icon": "🏘️",
+      "title": "En la escalera · una charla",
+      "subtitle": "Ġużi le pregunta a su nueva vecina por sus planes",
+      "intro": "Anna se mudó a Malta este año. Fíjate en sejrin, vamos: lleva todos los planes de esta conversación.",
+      "dialogue": [
+        {
+          "mt": "Il-Milied it-Tajjeb, Anna!",
+          "en": "¡Feliz Navidad, Anna!"
+        },
+        {
+          "mt": "Grazzi, Ġużi, u lilek ukoll!",
+          "en": "¡Gracias, Ġużi, y a ti también!"
+        },
+        {
+          "mt": "X'se tagħmlu għall-Milied?",
+          "en": "¿Qué vais a hacer en Navidad?"
+        },
+        {
+          "mt": "Sejrin għand oħti għall-ikla tal-Milied.",
+          "en": "Vamos a casa de mi hermana para la comida de Navidad."
+        },
+        {
+          "mt": "Sejrin għall-quddiesa ta' nofsillejl?",
+          "en": "¿Vais a ir a la misa del gallo?"
+        },
+        {
+          "mt": "Iva, hija l-ewwel darba tagħna.",
+          "en": "Sí, es nuestra primera vez."
+        },
+        {
+          "mt": "Se tieħdu gost. U għall-Ewwel tas-Sena, fejn sejrin?",
+          "en": "Os va a gustar. ¿Y en Año Nuevo, adónde vais?"
+        },
+        {
+          "mt": "Sejrin il-Belt naraw il-logħob tan-nar.",
+          "en": "Vamos a La Valeta a ver los fuegos artificiales."
+        },
+        {
+          "mt": "Tajjeb ħafna! Is-Sena t-Tajba lilkom ilkoll!",
+          "en": "¡Muy bien! ¡Feliz Año Nuevo a todos!"
+        },
+        {
+          "mt": "Grazzi, Ġużi. Il-Festi t-Tajba!",
+          "en": "Gracias, Ġużi. ¡Felices fiestas!"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex4",
+          "type": "build",
+          "max": 5,
+          "items": [
+            {
+              "mt": "Sejrin għand oħti",
+              "en": "Vamos a casa de mi hermana"
+            },
+            {
+              "mt": "Sejrin għall-quddiesa ta' nofsillejl?",
+              "en": "¿Vais a ir a la misa del gallo?"
+            },
+            {
+              "mt": "Se tieħdu gost",
+              "en": "Os va a gustar"
+            },
+            {
+              "mt": "Sejrin il-Belt naraw il-logħob tan-nar",
+              "en": "Vamos a La Valeta a ver los fuegos artificiales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grammar14",
+      "icon": "📖",
+      "title": "Gramática",
+      "subtitle": "Il-grammatika: ir, y cuándo",
+      "intro": "Sejjer es de donde sale tu pequeño se. Aprende la palabra entera y podrás hablar de cualquier plan.",
+      "rules": [
+        {
+          "id": "sejjer",
+          "title": "Ir: sejjer, sejra, sejrin",
+          "explanation": "Sejjer significa que alguien va, y cambia según quién vaya: sejjer para un hombre, sejra para una mujer, sejrin para más de uno. Con un lugar detrás, significa ir a algún sitio. Con un verbo detrás, habla del futuro, igual que se, que es su forma corta.",
+          "letters": [
+            "sejjer, va un hombre",
+            "sejra, va una mujer",
+            "sejrin, van varios"
+          ],
+          "examples": [
+            {
+              "mt": "Sejjer għall-quddiesa ta' nofsillejl",
+              "en": "Voy a la misa del gallo (lo dice un hombre)"
+            },
+            {
+              "mt": "Sejra għand ommi għall-Milied",
+              "en": "Voy a casa de mi madre en Navidad (lo dice una mujer)"
+            },
+            {
+              "mt": "Sejrin Għawdex għall-Ewwel tas-Sena",
+              "en": "Vamos a Gozo en Año Nuevo"
+            },
+            {
+              "mt": "Sejra nixtri r-rigali għada",
+              "en": "Mañana voy a comprar los regalos (lo dice una mujer)"
+            }
+          ]
+        },
+        {
+          "id": "when-next",
+          "title": "Cuándo: mañana, la semana que viene, el año que viene",
+          "explanation": "Estas palabras sitúan un plan en el tiempo. Dieħel significa que entra: es dieħel con una palabra masculina como xahar y dieħla con una femenina como ġimgħa o sena. Para la semana que viene también oirás il-ġimgħa li ġejja, la semana que llega.",
+          "letters": [
+            "għada, mañana",
+            "il-ġimgħa d-dieħla, la semana que viene",
+            "il-ġimgħa li ġejja, la semana que viene",
+            "ix-xahar id-dieħel, el mes que viene",
+            "is-sena d-dieħla, el año que viene",
+            "ġimagħtejn oħra, dentro de dos semanas"
+          ],
+          "examples": [
+            {
+              "mt": "Sejrin Għawdex il-ġimgħa d-dieħla",
+              "en": "Vamos a Gozo la semana que viene"
+            },
+            {
+              "mt": "Ix-xahar id-dieħel sejra vaganza",
+              "en": "El mes que viene me voy de vacaciones (lo dice una mujer)"
+            },
+            {
+              "mt": "Is-sena d-dieħla se nitgħallem il-Malti sew",
+              "en": "El año que viene voy a aprender bien el maltés"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "g14bucket",
+          "type": "bucket",
+          "batch": 6,
+          "title": "¿Quién va?",
+          "instructions": "Elige la forma correcta para cada persona.",
+          "choices": [
+            "sejjer",
+            "sejra",
+            "sejrin"
+          ],
+          "items": [
+            {
+              "word": "Ġużi",
+              "answer": "sejjer"
+            },
+            {
+              "word": "Anna",
+              "answer": "sejra"
+            },
+            {
+              "word": "Anna u Ġużi",
+              "answer": "sejrin"
+            },
+            {
+              "word": "Missieri",
+              "answer": "sejjer"
+            },
+            {
+              "word": "Ommi",
+              "answer": "sejra"
+            },
+            {
+              "word": "It-tfal",
+              "answer": "sejrin"
+            }
+          ]
+        },
+        {
+          "id": "g14build",
+          "type": "build",
+          "max": 4,
+          "items": [
+            {
+              "mt": "Sejra għand ommi għall-Milied",
+              "en": "Voy a casa de mi madre en Navidad (una mujer)"
+            },
+            {
+              "mt": "Sejrin Għawdex il-ġimgħa d-dieħla",
+              "en": "Vamos a Gozo la semana que viene"
+            },
+            {
+              "mt": "Ix-xahar id-dieħel sejra vaganza",
+              "en": "El mes que viene me voy de vacaciones (una mujer)"
+            },
+            {
+              "mt": "Sejjer għall-quddiesa ta' nofsillejl",
+              "en": "Voy a la misa del gallo (un hombre)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "icon": "📖",
+      "title": "Vocabulario",
+      "subtitle": "Todo lo de esta unidad",
+      "groups": [
+        {
+          "title": "Navidad",
+          "items": [
+            {
+              "mt": "il-Milied",
+              "en": "Navidad",
+              "icon": "🎄",
+              "note": "Il-Milied it-Tajjeb es como se desea feliz Navidad."
+            },
+            {
+              "mt": "lejlet il-Milied",
+              "en": "Nochebuena",
+              "icon": "🌙",
+              "note": "Lejlet significa la víspera de un día. Lo volverás a ver en Año Nuevo."
+            },
+            {
+              "mt": "il-presepju",
+              "en": "el belén",
+              "icon": "⭐",
+              "note": "El nacimiento. Lo montan las casas, las iglesias y hasta las plazas de los pueblos."
+            },
+            {
+              "mt": "il-pasturi",
+              "en": "las figuras del belén",
+              "icon": "🧑‍🌾",
+              "note": "Las figuritas de barro que llenan el presepju. Una sola figura es pastur."
+            },
+            {
+              "mt": "il-Bambin",
+              "en": "el Niño Jesús",
+              "icon": "👶",
+              "note": "En Nochebuena, los niños llevan una imagen del Bambin por las calles."
+            },
+            {
+              "mt": "il-ġulbiena",
+              "en": "el trigo germinado",
+              "icon": "🌱",
+              "note": "Trigo o veza que se hace crecer a oscuras hasta que sale pálido, y luego se pone alrededor del belén."
+            },
+            {
+              "mt": "is-siġra tal-Milied",
+              "en": "el árbol de Navidad",
+              "icon": "🎄",
+              "note": "Literalmente, el árbol de la Navidad."
+            },
+            {
+              "mt": "id-dwal tal-Milied",
+              "en": "las luces de Navidad",
+              "icon": "✨",
+              "note": "Dwal es el plural de dawl, luz."
+            },
+            {
+              "mt": "ir-rigal",
+              "en": "el regalo",
+              "icon": "🎁",
+              "note": "Plural rigali. Ftaħna r-rigali, abrimos los regalos."
+            },
+            {
+              "mt": "Santa Klaws",
+              "en": "Papá Noel",
+              "icon": "🎅",
+              "note": "Sin artículo, como un nombre."
+            },
+            {
+              "mt": "il-quddiesa ta' nofsillejl",
+              "en": "la misa del gallo",
+              "icon": "⛪",
+              "note": "Nofsillejl es medianoche, y se escribe todo junto."
+            },
+            {
+              "mt": "il-priedka tal-Milied",
+              "en": "el sermón de Navidad",
+              "icon": "🗣️",
+              "note": "Lo da un niño en la misa del gallo, una tradición maltesa."
+            },
+            {
+              "mt": "l-ikla tal-Milied",
+              "en": "la comida de Navidad",
+              "icon": "🍽️",
+              "note": "La gran comida familiar del día 25."
+            },
+            {
+              "mt": "id-dundjan",
+              "en": "el pavo",
+              "icon": "🦃",
+              "note": "El plato estrella habitual de la mesa de Navidad."
+            },
+            {
+              "mt": "il-qagħqa tal-għasel",
+              "en": "el anillo de miel",
+              "icon": "🍩",
+              "note": "Un anillo de masa relleno de melaza, que se vende durante toda la temporada."
+            }
+          ]
+        },
+        {
+          "title": "Año Nuevo y las fiestas",
+          "items": [
+            {
+              "mt": "is-sena l-ġdida",
+              "en": "el año nuevo",
+              "icon": "🎆",
+              "note": "Sena es femenino, por eso ġdida, el femenino de ġdid."
+            },
+            {
+              "mt": "lejlet l-Ewwel tas-Sena",
+              "en": "Nochevieja",
+              "icon": "🥂",
+              "note": "La víspera del primero del año."
+            },
+            {
+              "mt": "l-Ewwel tas-Sena",
+              "en": "el día de Año Nuevo",
+              "icon": "📅",
+              "note": "Literalmente, el primero del año. Es festivo."
+            },
+            {
+              "mt": "il-logħob tan-nar",
+              "en": "los fuegos artificiales",
+              "icon": "🎇",
+              "note": "Literalmente, los juegos de fuego. Los de medianoche en el puerto de La Valeta son los más grandes."
+            },
+            {
+              "mt": "il-festi",
+              "en": "las fiestas",
+              "icon": "🎉",
+              "note": "Abarca todo el tramo de Navidad a Año Nuevo."
+            },
+            {
+              "mt": "il-Kunċizzjoni",
+              "en": "la Inmaculada Concepción",
+              "icon": "🕊️",
+              "note": "El 8 de diciembre, un festivo que abre la temporada."
+            },
+            {
+              "mt": "Jum ir-Repubblika",
+              "en": "el Día de la República",
+              "icon": "🇲🇹",
+              "note": "El 13 de diciembre, fiesta nacional."
+            },
+            {
+              "mt": "San Stiefnu",
+              "en": "San Esteban",
+              "icon": "🎁",
+              "note": "El 26 de diciembre. En Malta es un día laborable normal."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

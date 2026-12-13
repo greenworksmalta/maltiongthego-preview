@@ -213,6 +213,21 @@
     "en",
     "es"
    ],
+   "newUntil": "2026-11-15"
+  },
+  {
+   "id": "u14",
+   "module": "Living in Malta",
+   "moduleEs": "Vivir en Malta",
+   "title": "Christmas & New Year in Malta",
+   "titleEs": "Navidad y Año Nuevo en Malta",
+   "subtitle": "The season's words, the wishes everyone says, and talking about your plans",
+   "subtitleEs": "Las palabras de la temporada, las felicitaciones de todos y cómo hablar de tus planes",
+   "icon": "🎄",
+   "languages": [
+    "en",
+    "es"
+   ],
    "dev": true
   }
  ],
