@@ -21,7 +21,7 @@
           "mt": "lejlet il-Milied",
           "en": "Nochebuena",
           "icon": "🌙",
-          "note": "Lejlet significa la víspera de un día. Lo volverás a ver en Año Nuevo."
+          "note": "Lejlet significa la víspera de un día. En Año Nuevo casi siempre lo oirás como lejliet."
         },
         {
           "mt": "il-presepju",
@@ -208,7 +208,7 @@
           "note": "Sena es femenino, por eso ġdida, el femenino de ġdid."
         },
         {
-          "mt": "lejlet l-Ewwel tas-Sena",
+          "mt": "lejliet l-Ewwel tas-Sena",
           "en": "Nochevieja",
           "icon": "🥂",
           "note": "La víspera del primero del año."
@@ -261,7 +261,7 @@
               "en": "el año nuevo"
             },
             {
-              "mt": "lejlet l-Ewwel tas-Sena",
+              "mt": "lejliet l-Ewwel tas-Sena",
               "en": "Nochevieja"
             },
             {
@@ -288,7 +288,7 @@
           "max": 6,
           "items": [
             {
-              "mt": "lejlet l-Ewwel tas-Sena",
+              "mt": "lejliet l-Ewwel tas-Sena",
               "en": "Nochevieja"
             },
             {
@@ -383,19 +383,19 @@
           "max": 4,
           "items": [
             {
-              "mt": "Il-Milied it-Tajjeb",
+              "mt": "il-Milied it-Tajjeb",
               "en": "Feliz Navidad"
             },
             {
-              "mt": "Grazzi, u lilek ukoll",
+              "mt": "grazzi, u lilek ukoll",
               "en": "Gracias, y a ti también"
             },
             {
-              "mt": "X'se tagħmel għall-Milied?",
+              "mt": "x'se tagħmel għall-Milied?",
               "en": "¿Qué vas a hacer en Navidad?"
             },
             {
-              "mt": "Fejn sejjer għall-Ewwel tas-Sena?",
+              "mt": "fejn sejjer għall-Ewwel tas-Sena?",
               "en": "¿Adónde vas en Año Nuevo?"
             }
           ]
@@ -457,19 +457,19 @@
           "max": 5,
           "items": [
             {
-              "mt": "Sejrin għand oħti",
+              "mt": "sejrin għand oħti",
               "en": "Vamos a casa de mi hermana"
             },
             {
-              "mt": "Sejrin għall-quddiesa ta' nofsillejl?",
+              "mt": "sejrin għall-quddiesa ta' nofsillejl?",
               "en": "¿Vais a ir a la misa del gallo?"
             },
             {
-              "mt": "Se tieħdu gost",
+              "mt": "se tieħdu gost",
               "en": "Os va a gustar"
             },
             {
-              "mt": "Sejrin il-Belt naraw il-logħob tan-nar",
+              "mt": "sejrin il-Belt naraw il-logħob tan-nar",
               "en": "Vamos a La Valeta a ver los fuegos artificiales"
             }
           ]
@@ -584,19 +584,19 @@
           "max": 4,
           "items": [
             {
-              "mt": "Sejra għand ommi għall-Milied",
+              "mt": "sejra għand ommi għall-Milied",
               "en": "Voy a casa de mi madre en Navidad (una mujer)"
             },
             {
-              "mt": "Sejrin Għawdex il-ġimgħa d-dieħla",
+              "mt": "sejrin Għawdex il-ġimgħa d-dieħla",
               "en": "Vamos a Gozo la semana que viene"
             },
             {
-              "mt": "Ix-xahar id-dieħel sejra vaganza",
+              "mt": "ix-xahar id-dieħel sejra vaganza",
               "en": "El mes que viene me voy de vacaciones (una mujer)"
             },
             {
-              "mt": "Sejjer għall-quddiesa ta' nofsillejl",
+              "mt": "sejjer għall-quddiesa ta' nofsillejl",
               "en": "Voy a la misa del gallo (un hombre)"
             }
           ]
@@ -622,7 +622,7 @@
               "mt": "lejlet il-Milied",
               "en": "Nochebuena",
               "icon": "🌙",
-              "note": "Lejlet significa la víspera de un día. Lo volverás a ver en Año Nuevo."
+              "note": "Lejlet significa la víspera de un día. En Año Nuevo casi siempre lo oirás como lejliet."
             },
             {
               "mt": "il-presepju",
@@ -714,7 +714,7 @@
               "note": "Sena es femenino, por eso ġdida, el femenino de ġdid."
             },
             {
-              "mt": "lejlet l-Ewwel tas-Sena",
+              "mt": "lejliet l-Ewwel tas-Sena",
               "en": "Nochevieja",
               "icon": "🥂",
               "note": "La víspera del primero del año."

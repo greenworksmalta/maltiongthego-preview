@@ -228,7 +228,7 @@
     "en",
     "es"
    ],
-   "dev": true
+   "newUntil": "2027-01-15"
   }
  ],
  "packOrder": [
