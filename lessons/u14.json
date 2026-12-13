@@ -17,10 +17,10 @@
           "note": "Il-Milied it-Tajjeb is how you wish someone a merry Christmas."
         },
         {
-          "mt": "lejlet il-Milied",
+          "mt": "lejliet il-Milied",
           "en": "Christmas Eve",
           "icon": "🌙",
-          "note": "Lejlet means the eve of a day. For New Year you will mostly hear it as lejliet."
+          "note": "Lejliet means the eve of a day. You will meet it again for New Year."
         },
         {
           "mt": "il-presepju",
@@ -139,7 +139,7 @@
           "max": 6,
           "items": [
             {
-              "mt": "lejlet il-Milied",
+              "mt": "lejliet il-Milied",
               "en": "Christmas Eve"
             },
             {
@@ -382,19 +382,19 @@
           "max": 4,
           "items": [
             {
-              "mt": "il-Milied it-Tajjeb",
+              "mt": "Il-Milied it-Tajjeb",
               "en": "Merry Christmas"
             },
             {
-              "mt": "grazzi, u lilek ukoll",
+              "mt": "Grazzi, u lilek ukoll",
               "en": "Thanks, and to you too"
             },
             {
-              "mt": "x'se tagħmel għall-Milied?",
+              "mt": "X'se tagħmel għall-Milied?",
               "en": "What are you doing for Christmas?"
             },
             {
-              "mt": "fejn sejjer għall-Ewwel tas-Sena?",
+              "mt": "Fejn sejjer għall-Ewwel tas-Sena?",
               "en": "Where are you going for New Year?"
             }
           ]
@@ -456,19 +456,19 @@
           "max": 5,
           "items": [
             {
-              "mt": "sejrin għand oħti",
+              "mt": "Sejrin għand oħti",
               "en": "We're going to my sister's"
             },
             {
-              "mt": "sejrin għall-quddiesa ta' nofsillejl?",
+              "mt": "Sejrin għall-quddiesa ta' nofsillejl?",
               "en": "Are you going to midnight mass?"
             },
             {
-              "mt": "se tieħdu gost",
+              "mt": "Se tieħdu gost",
               "en": "You'll enjoy it"
             },
             {
-              "mt": "sejrin il-Belt naraw il-logħob tan-nar",
+              "mt": "Sejrin il-Belt naraw il-logħob tan-nar",
               "en": "We're going to Valletta to watch the fireworks"
             }
           ]
@@ -583,19 +583,19 @@
           "max": 4,
           "items": [
             {
-              "mt": "sejra għand ommi għall-Milied",
+              "mt": "Sejra għand ommi għall-Milied",
               "en": "I'm going to my mother's for Christmas (a woman)"
             },
             {
-              "mt": "sejrin Għawdex il-ġimgħa d-dieħla",
+              "mt": "Sejrin Għawdex il-ġimgħa d-dieħla",
               "en": "We're going to Gozo next week"
             },
             {
-              "mt": "ix-xahar id-dieħel sejra vaganza",
+              "mt": "Ix-xahar id-dieħel sejra vaganza",
               "en": "Next month I'm going on holiday (a woman)"
             },
             {
-              "mt": "sejjer għall-quddiesa ta' nofsillejl",
+              "mt": "Sejjer għall-quddiesa ta' nofsillejl",
               "en": "I'm going to midnight mass (a man)"
             }
           ]
@@ -618,10 +618,10 @@
               "note": "Il-Milied it-Tajjeb is how you wish someone a merry Christmas."
             },
             {
-              "mt": "lejlet il-Milied",
+              "mt": "lejliet il-Milied",
               "en": "Christmas Eve",
               "icon": "🌙",
-              "note": "Lejlet means the eve of a day. For New Year you will mostly hear it as lejliet."
+              "note": "Lejliet means the eve of a day. You will meet it again for New Year."
             },
             {
               "mt": "il-presepju",

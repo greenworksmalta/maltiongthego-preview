@@ -20,7 +20,7 @@ const VERSION = "1.3.0";
 // BUILD changes on EVERY content/code push (VERSION stays pinned to the native
 // release). The footer shows it so you can confirm at a glance you're on the
 // latest local/preview build — match it against the sw.js CACHE_NAME suffix.
-const BUILD = "dev1213075335";
+const BUILD = "dev1213080842";
 // Bump ONLY when audio clips are regenerated (re-voiced). Audio filenames are
 // sha1(mt) so a re-voiced clip keeps its name; without a changing query the
 // browser/SW serve the OLD cached audio. play() busts on this.
@@ -1154,6 +1154,10 @@ async function forceUpdate(button){
       const keys = await caches.keys();
       await Promise.all(keys.map(k => caches.delete(k)));
     }
+    // The OTA lesson cache was just deleted with the rest, so forget which content
+    // version we hold, or the next sync thinks it is up to date and never refetches
+    // (the app then falls back to the bundled lessons, i.e. older text).
+    try { localStorage.removeItem("malti.contentVersion"); } catch(e){}
   } catch(e){ console.warn("Update failed", e); }
   // Hard reload — bypass http cache. The query param ensures the HTML itself
   // is fetched fresh; the SW registration above means the next load builds

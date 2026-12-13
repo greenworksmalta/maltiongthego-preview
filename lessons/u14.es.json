@@ -18,10 +18,10 @@
           "note": "Il-Milied it-Tajjeb es como se desea feliz Navidad."
         },
         {
-          "mt": "lejlet il-Milied",
+          "mt": "lejliet il-Milied",
           "en": "Nochebuena",
           "icon": "🌙",
-          "note": "Lejlet significa la víspera de un día. En Año Nuevo casi siempre lo oirás como lejliet."
+          "note": "Lejliet significa la víspera de un día. Lo volverás a ver en Año Nuevo."
         },
         {
           "mt": "il-presepju",
@@ -140,7 +140,7 @@
           "max": 6,
           "items": [
             {
-              "mt": "lejlet il-Milied",
+              "mt": "lejliet il-Milied",
               "en": "Nochebuena"
             },
             {
@@ -383,19 +383,19 @@
           "max": 4,
           "items": [
             {
-              "mt": "il-Milied it-Tajjeb",
+              "mt": "Il-Milied it-Tajjeb",
               "en": "Feliz Navidad"
             },
             {
-              "mt": "grazzi, u lilek ukoll",
+              "mt": "Grazzi, u lilek ukoll",
               "en": "Gracias, y a ti también"
             },
             {
-              "mt": "x'se tagħmel għall-Milied?",
+              "mt": "X'se tagħmel għall-Milied?",
               "en": "¿Qué vas a hacer en Navidad?"
             },
             {
-              "mt": "fejn sejjer għall-Ewwel tas-Sena?",
+              "mt": "Fejn sejjer għall-Ewwel tas-Sena?",
               "en": "¿Adónde vas en Año Nuevo?"
             }
           ]
@@ -457,19 +457,19 @@
           "max": 5,
           "items": [
             {
-              "mt": "sejrin għand oħti",
+              "mt": "Sejrin għand oħti",
               "en": "Vamos a casa de mi hermana"
             },
             {
-              "mt": "sejrin għall-quddiesa ta' nofsillejl?",
+              "mt": "Sejrin għall-quddiesa ta' nofsillejl?",
               "en": "¿Vais a ir a la misa del gallo?"
             },
             {
-              "mt": "se tieħdu gost",
+              "mt": "Se tieħdu gost",
               "en": "Os va a gustar"
             },
             {
-              "mt": "sejrin il-Belt naraw il-logħob tan-nar",
+              "mt": "Sejrin il-Belt naraw il-logħob tan-nar",
               "en": "Vamos a La Valeta a ver los fuegos artificiales"
             }
           ]
@@ -584,19 +584,19 @@
           "max": 4,
           "items": [
             {
-              "mt": "sejra għand ommi għall-Milied",
+              "mt": "Sejra għand ommi għall-Milied",
               "en": "Voy a casa de mi madre en Navidad (una mujer)"
             },
             {
-              "mt": "sejrin Għawdex il-ġimgħa d-dieħla",
+              "mt": "Sejrin Għawdex il-ġimgħa d-dieħla",
               "en": "Vamos a Gozo la semana que viene"
             },
             {
-              "mt": "ix-xahar id-dieħel sejra vaganza",
+              "mt": "Ix-xahar id-dieħel sejra vaganza",
               "en": "El mes que viene me voy de vacaciones (una mujer)"
             },
             {
-              "mt": "sejjer għall-quddiesa ta' nofsillejl",
+              "mt": "Sejjer għall-quddiesa ta' nofsillejl",
               "en": "Voy a la misa del gallo (un hombre)"
             }
           ]
@@ -619,10 +619,10 @@
               "note": "Il-Milied it-Tajjeb es como se desea feliz Navidad."
             },
             {
-              "mt": "lejlet il-Milied",
+              "mt": "lejliet il-Milied",
               "en": "Nochebuena",
               "icon": "🌙",
-              "note": "Lejlet significa la víspera de un día. En Año Nuevo casi siempre lo oirás como lejliet."
+              "note": "Lejliet significa la víspera de un día. Lo volverás a ver en Año Nuevo."
             },
             {
               "mt": "il-presepju",
