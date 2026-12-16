@@ -9,6 +9,7 @@
       "title": "Finding your way",
       "subtitle": "Mitluf?: asking for directions",
       "intro": "Asking a passer-by how to get somewhere.",
+      "speakers": ["🙋","👵"],
       "dialogue": [
         {
           "mt": "Skużi, fejn hu l-bank?",
@@ -253,6 +254,7 @@
           "icon": "2️⃣"
         }
       ],
+      "speakers": ["🙋","👴"],
       "dialogue": [
         {
           "mt": "Skużani — fejn hu l-bank l-aktar viċin?",

@@ -9,6 +9,7 @@
       "title": "Meeting someone",
       "subtitle": "Tiltaqa' man-nies: saying hello and introducing yourself",
       "intro": "A first chat with a new neighbour.",
+      "speakers": ["👩","👨"],
       "dialogue": [
         {
           "mt": "Bonġu! Jien Mary, ġara ġdida hawn.",
@@ -189,6 +190,7 @@
           "en": "I work as an architect (female)"
         }
       ],
+      "speakers": ["👨","👩"],
       "dialogue": [
         {
           "mt": "Bonġu Mary! Kif int?",

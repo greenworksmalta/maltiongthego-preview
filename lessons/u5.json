@@ -9,6 +9,7 @@
       "title": "Talking about family",
       "subtitle": "Nitkellmu fuq il-familja",
       "intro": "A quick chat about who's in your family.",
+      "speakers": ["👩","🧔"],
       "dialogue": [
         {
           "mt": "Għandek familja kbira?",
@@ -90,6 +91,7 @@
           "icon": "👫"
         }
       ],
+      "speakers": ["🧑","👩"],
       "dialogue": [
         {
           "mt": "Jien naqra ktieb kuljum.",

@@ -107,6 +107,7 @@
           "en": "Very"
         }
       ],
+      "speakers": ["🙋","👵"],
       "dialogue": [
         {
           "mt": "Bonġu! Kif int?",
@@ -319,6 +320,7 @@
           "en": "Yes, please"
         }
       ],
+      "speakers": ["🧑‍🍳","🙋"],
       "dialogue": [
         {
           "mt": "Bonġu! X'se tieħu?",
@@ -337,7 +339,7 @@
           "en": "Yes, pastizz please."
         },
         {
-          "mt": "Kemm jiswa?",
+          "speaker": "b", "mt": "Kemm jiswa?",
           "en": "How much does it cost?"
         },
         {
@@ -530,6 +532,7 @@
           "en": "Do you speak English?"
         }
       ],
+      "speakers": ["🙋","🧑‍💼"],
       "dialogue": [
         {
           "mt": "Skużani — ma nitkellimx Malti tajjeb. Titkellem bl-Ingliż?",

@@ -23,6 +23,7 @@
         {"icon": "⛪", "screen": "Ciudad y pueblo", "mt": "il-knisja", "en": "la iglesia"},
         {"icon": "🎆", "screen": "Ciudad y pueblo", "mt": "il-festa", "en": "la fiesta del pueblo"}
       ],
+      "speakers": ["👵","🙋"],
       "dialogue": [
         {"mt": "Minn fejn int?", "en": "¿De dónde eres?"},
         {"mt": "Jien barrani, imma ngħix Malta.", "en": "Soy extranjero, pero vivo en Malta."},
@@ -90,6 +91,7 @@
         {"icon": "🍲", "screen": "Comida", "mt": "platt Malti", "en": "un plato maltés"},
         {"icon": "😋", "screen": "Comida", "mt": "bnin", "en": "delicioso"}
       ],
+      "speakers": ["🧑‍🍳","🙋"],
       "dialogue": [
         {"mt": "X'se tieħu?", "en": "¿Qué vas a tomar?"},
         {"mt": "Żewġ pastizzi u kafe, jekk jogħġbok.", "en": "Dos pastizzi y un café, por favor."},
@@ -156,6 +158,7 @@
         {"icon": "😍", "screen": "Palabras de todos los días", "mt": "Sabiħ", "en": "precioso / bonito"},
         {"icon": "💯", "screen": "Reaccionar", "mt": "Hekk hu", "en": "eso es / exacto"}
       ],
+      "speakers": ["👩","🧔"],
       "dialogue": [
         {"mt": "Isma', ġej il-festa llejla?", "en": "Oye, ¿vienes a la fiesta esta noche?"},
         {"mt": "Mela! Ma nitlifhiex.", "en": "¡Claro! No me la pierdo."},

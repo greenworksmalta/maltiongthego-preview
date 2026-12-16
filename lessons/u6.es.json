@@ -10,6 +10,7 @@
       "title": "Mi día",
       "subtitle": "Il-ġurnata tiegħi: a daily routine",
       "intro": "Un breve recorrido por un día ordinario.",
+      "speakers": ["🧑","👩"],
       "dialogue": [
         {
           "mt": "X'tagħmel filgħodu?",

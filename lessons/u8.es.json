@@ -10,6 +10,7 @@
       "title": "En el café",
       "subtitle": "Fil-kafetterija: pedir una bebida y algo para comer",
       "intro": "Mary y Joseph se detienen a tomar un café. Escucha cómo hacen su pedido.",
+      "speakers": ["🧑‍🍳","🙋"],
       "dialogue": [
         {
           "mt": "Bonġu! X'se tieħu?",

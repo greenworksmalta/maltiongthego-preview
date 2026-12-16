@@ -10,6 +10,7 @@
       "title": "Conocer a alguien",
       "subtitle": "Tiltaqa' man-nies: saying hello and introducing yourself",
       "intro": "Una primera conversación con un vecino nuevo.",
+      "speakers": ["👩","👨"],
       "dialogue": [
         {
           "mt": "Bonġu! Jien Mary, ġara ġdida hawn.",
@@ -190,6 +191,7 @@
           "icon": "💼"
         }
       ],
+      "speakers": ["👨","👩"],
       "dialogue": [
         {
           "mt": "Bonġu Mary! Kif int?",

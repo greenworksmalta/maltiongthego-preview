@@ -23,6 +23,7 @@
         {"icon": "⛪", "screen": "Town and village", "mt": "il-knisja", "en": "the church"},
         {"icon": "🎆", "screen": "Town and village", "mt": "il-festa", "en": "the village feast"}
       ],
+      "speakers": ["👵","🙋"],
       "dialogue": [
         {"mt": "Minn fejn int?", "en": "Where are you from?"},
         {"mt": "Jien barrani, imma ngħix Malta.", "en": "I'm a foreigner, but I live in Malta."},
@@ -90,6 +91,7 @@
         {"icon": "🍲", "screen": "Food", "mt": "platt Malti", "en": "a Maltese dish"},
         {"icon": "😋", "screen": "Food", "mt": "bnin", "en": "delicious"}
       ],
+      "speakers": ["🧑‍🍳","🙋"],
       "dialogue": [
         {"mt": "X'se tieħu?", "en": "What will you have?"},
         {"mt": "Żewġ pastizzi u kafe, jekk jogħġbok.", "en": "Two pastizzi and a coffee, please."},
@@ -156,6 +158,7 @@
         {"icon": "😍", "screen": "Everyday words", "mt": "Sabiħ", "en": "beautiful / lovely"},
         {"icon": "💯", "screen": "Reacting", "mt": "Hekk hu", "en": "that's right / exactly"}
       ],
+      "speakers": ["👩","🧔"],
       "dialogue": [
         {"mt": "Isma', ġej il-festa llejla?", "en": "Hey, are you coming to the feast tonight?"},
         {"mt": "Mela! Ma nitlifhiex.", "en": "Of course! I wouldn't miss it."},

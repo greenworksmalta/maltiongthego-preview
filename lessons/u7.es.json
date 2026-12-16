@@ -10,6 +10,7 @@
       "title": "Cómo orientarte",
       "subtitle": "Mitluf?: pedir indicaciones",
       "intro": "Preguntarle a un transeúnte cómo llegar a algún lugar.",
+      "speakers": ["🙋","👵"],
       "dialogue": [
         {
           "mt": "Skużi, fejn hu l-bank?",
@@ -254,6 +255,7 @@
           "icon": "2️⃣"
         }
       ],
+      "speakers": ["🙋","👴"],
       "dialogue": [
         {
           "mt": "Skużani — fejn hu l-bank l-aktar viċin?",

@@ -10,6 +10,7 @@
       "title": "Comprar algo pequeño",
       "subtitle": "Nixtri xi ħaġa: numbers, prices, paying",
       "intro": "Comprando pastizzi en el mostrador.",
+      "speakers": ["🙋","🧑‍🍳"],
       "dialogue": [
         {
           "mt": "Bonġu, kemm jiswa dan il-pastizz?",

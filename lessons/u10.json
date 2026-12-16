@@ -9,6 +9,7 @@
       "title": "How was your day? · a chat",
       "subtitle": "X'għamilt illum: the past tense in the wild",
       "intro": "A short chat about the day. Listen for the '-t' endings, that is the past tense. We explain it right after.",
+      "speakers": ["👩","🧑"],
       "dialogue": [
         {
           "mt": "Fejn ħdimt illum?",

@@ -297,6 +297,7 @@
       "title": "Hablando con el abuelo · una charla",
       "subtitle": "Diálogo con un abuelo sobre cómo eran las cosas",
       "intro": "Mary pregunta a su abuelo por la Malta antigua. Fíjate en kont: aparece en casi todas las frases.",
+      "speakers": ["🧒","👴"],
       "dialogue": [
         {
           "mt": "Nannu, kif kont tmur għax-xogħol meta kont żgħir?",

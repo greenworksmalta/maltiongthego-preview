@@ -350,6 +350,7 @@
       "title": "At the pharmacy · a chat",
       "subtitle": "Mary describes what is wrong and is sent home to rest",
       "intro": "Every Maltese village has a pharmacy, and the pharmacist is usually the first person you ask. Listen for għandi, it carries almost every symptom in this conversation.",
+      "speakers": ["🧑‍⚕️","🤒"],
       "dialogue": [
         {
           "mt": "Bonġu, kif nista' ngħinek?",

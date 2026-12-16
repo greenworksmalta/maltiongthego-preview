@@ -10,6 +10,7 @@
       "title": "En la tienda",
       "subtitle": "Fil-ħanut: comprar algunas cosas",
       "intro": "Comprando frutas, verduras y pan en una tienda local.",
+      "speakers": ["🧑‍🌾","🙋‍♀️"],
       "dialogue": [
         {
           "mt": "Bonġu, x'tixtieq?",

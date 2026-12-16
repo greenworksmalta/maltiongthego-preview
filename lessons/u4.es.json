@@ -10,6 +10,7 @@
       "title": "Elegir un artículo",
       "subtitle": "Tagħżel xi ħaġa: at a clothes shop",
       "intro": "Elegir lo que quieres por color y talla.",
+      "speakers": ["🙋‍♀️","🧑‍💼"],
       "dialogue": [
         {
           "mt": "Skużani, qed infittex qmis ħamra.",

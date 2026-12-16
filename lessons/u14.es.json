@@ -408,6 +408,7 @@
       "title": "En la escalera · una charla",
       "subtitle": "Ġużi le pregunta a su nueva vecina por sus planes",
       "intro": "Anna se mudó a Malta este año. Fíjate en sejrin, vamos: lleva todos los planes de esta conversación.",
+      "speakers": ["👨","👩"],
       "dialogue": [
         {
           "mt": "Il-Milied it-Tajjeb, Anna!",

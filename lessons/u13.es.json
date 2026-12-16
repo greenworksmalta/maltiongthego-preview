@@ -351,6 +351,7 @@
       "title": "En la farmacia · una charla",
       "subtitle": "Mary cuenta lo que le pasa y la mandan a casa a descansar",
       "intro": "Cada pueblo maltés tiene su farmacia, y el farmacéutico suele ser la primera persona a quien preguntas. Fíjate en għandi: lleva casi todos los síntomas de esta conversación.",
+      "speakers": ["🧑‍⚕️","🤒"],
       "dialogue": [
         {
           "mt": "Bonġu, kif nista' ngħinek?",
