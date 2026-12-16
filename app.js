@@ -20,7 +20,7 @@ const VERSION = "1.3.0";
 // BUILD changes on EVERY content/code push (VERSION stays pinned to the native
 // release). The footer shows it so you can confirm at a glance you're on the
 // latest local/preview build — match it against the sw.js CACHE_NAME suffix.
-const BUILD = "dev1216091642";
+const BUILD = "dev1216092342";
 // Bump ONLY when audio clips are regenerated (re-voiced). Audio filenames are
 // sha1(mt) so a re-voiced clip keeps its name; without a changing query the
 // browser/SW serve the OLD cached audio. play() busts on this.
@@ -865,7 +865,26 @@ player.addEventListener("ended", ()=>{ if(currentBtn){ currentBtn.classList.remo
     ".vocab-list.ledger .vocab-text .mt{font-size:1.2rem;color:var(--ink);}",
     ".vocab-list.ledger .vocab-text .en{font-size:.95rem;margin-top:3px;}",
     ".vocab-list.ledger .vocab-item .audio-btn{position:absolute;top:8px;right:8px;width:30px;height:30px;margin:0;background:none;box-shadow:none;color:#8a939c;font-size:.95rem;}",
-    ".vocab-list.ledger .vocab-item.ap-current{box-shadow:0 0 0 3px var(--c),0 8px 20px rgba(20,60,60,.15);}"
+    ".vocab-list.ledger .vocab-item.ap-current{box-shadow:0 0 0 3px var(--c),0 8px 20px rgba(20,60,60,.15);}",
+    // Dialogue as a chat: two speakers, left and right, each with an avatar and colour.
+    ".dlg-head{display:flex;align-items:center;gap:12px;margin:4px 0 6px;}",
+    ".dlg-scene{flex:0 0 auto;width:56px;height:56px;line-height:56px;text-align:center;font-size:2rem;border-radius:18px;background:#fff1dc;}",
+    ".dlg-head .vh-titles{flex:1 1 auto;min-width:0;}",
+    ".dlg-head .ap-wrap{display:contents;}",
+    ".dlg-head .ap-btn{flex:0 0 auto;width:auto;display:inline-flex;align-items:center;gap:6px;margin:0;padding:9px 16px;border-radius:999px;font-size:15px;}",
+    ".dlg-head .pace-row{display:none;}",
+    ".dlg-hint{margin:0 0 12px;font-size:.9rem;}",
+    ".dlg{display:flex;flex-direction:column;gap:12px;margin-bottom:16px;}",
+    ".dlg-row{--c:#0d6b6a;--b:#dcf1ef;display:flex;align-items:flex-end;gap:8px;max-width:92%;}",
+    ".dlg-row.b{--c:#e07b00;--b:#fff1dc;flex-direction:row-reverse;align-self:flex-end;}",
+    ".dlg-av{flex:0 0 auto;width:40px;height:40px;line-height:40px;text-align:center;font-size:1.5rem;border-radius:50%;background:var(--b);border:2px solid var(--c);}",
+    ".dlg-bub{position:relative;background:var(--b);border-radius:18px 18px 18px 4px;padding:10px 40px 10px 14px;cursor:pointer;box-shadow:0 2px 8px rgba(20,60,60,.08);}",
+    ".dlg-row.b .dlg-bub{border-radius:18px 18px 4px 18px;}",
+    ".dlg-bub .mt{display:block;font-size:1.1rem;font-weight:600;color:var(--ink);}",
+    ".dlg-bub .en{display:block;font-size:.9rem;margin-top:3px;color:#5b6670;}",
+    ".dlg-bub .audio-btn{position:absolute;top:6px;right:6px;width:28px;height:28px;margin:0;background:none;box-shadow:none;color:var(--c);font-size:.9rem;}",
+    ".dlg-row.ap-current{box-shadow:none;background:none;}",
+    ".dlg-row.ap-current .dlg-bub{box-shadow:0 0 0 3px var(--c),0 6px 16px rgba(20,60,60,.15);}"
   ].join("");
   document.head.appendChild(s);
 })();
@@ -4937,23 +4956,7 @@ STEP_RENDERERS["serquni:flash"] = (root, sec, idx, onNext) => {
   setTimeout(()=>play(item.mt), 250);
   root.appendChild(nextBtn("Next", onNext));
 };
-STEP_RENDERERS["serquni:dialogue"] = (root, sec, idx, onNext) => {
-  const card = el("div","card");
-  card.appendChild(el("h3","","The dialogue — read & listen"));
-  card.appendChild(el("p","muted","Tap each line to hear it spoken."));
-  root.appendChild(card);
-  sec.dialogue.forEach(line=>{
-    const r = el("div","passage-line");
-    r.appendChild(audioBtn(line.mt));
-    const t = el("div","txt");
-    t.appendChild(el("span","mt", line.mt));
-    t.appendChild(el("span","en", line.en));
-    r.appendChild(t);
-    r.addEventListener("click", e=>{ if(e.target.tagName!=="BUTTON") play(line.mt); });
-    root.appendChild(r);
-  });
-  root.appendChild(nextBtn("Done →", onNext));
-};
+STEP_RENDERERS["serquni:dialogue"] = (root, sec, idx, onNext) => renderDialogue(root, sec, onNext, "Done →");
 STEP_RENDERERS["serquni:listen"] = makeListenStep("dialogue");
 
 STEP_RENDERERS["colours:card"] = (root, sec, idx, onNext) => {
@@ -5171,22 +5174,7 @@ STEP_RENDERERS["hobbies:flash"] = (root, sec, idx, onNext) => {
   setTimeout(()=>play(item.mt), 250);
   root.appendChild(nextBtn("Next →", onNext));
 };
-STEP_RENDERERS["hobbies:dialogue"] = (root, sec, idx, onNext) => {
-  const card = el("div","card");
-  card.appendChild(el("h3","","Dialogue — read & listen"));
-  root.appendChild(card);
-  sec.dialogue.forEach(line=>{
-    const r = el("div","passage-line");
-    r.appendChild(audioBtn(line.mt));
-    const t = el("div","txt");
-    t.appendChild(el("span","mt", line.mt));
-    t.appendChild(el("span","en", line.en));
-    r.appendChild(t);
-    r.addEventListener("click", e=>{ if(e.target.tagName!=="BUTTON") play(line.mt); });
-    root.appendChild(r);
-  });
-  root.appendChild(nextBtn("Done →", onNext));
-};
+STEP_RENDERERS["hobbies:dialogue"] = (root, sec, idx, onNext) => renderDialogue(root, sec, onNext, "Done →");
 
 STEP_RENDERERS["possessive:examples"] = (root, sec, idx, onNext) => {
   const card = el("div","card");
@@ -5554,26 +5542,43 @@ STEP_RENDERERS["weekend:flash"] = (root, sec, idx, onNext) => {
   setTimeout(()=>play(item.mt), 250);
   root.appendChild(nextBtn("Next →", onNext));
 };
-STEP_RENDERERS["weekend:dialogue"] = (root, sec, idx, onNext) => {
-  const card = el("div","card");
-  card.appendChild(el("h3","","Mini-dialogue"));
-  card.appendChild(el("p","muted","Tap each line to hear it, or Play all to listen through."));
-  root.appendChild(card);
+// Dialogue as a chat (Dorothy 16 Dec 2026): the scene icon and title on top with
+// Play all, then speech bubbles. Lines alternate between two speakers (left teal,
+// right orange) unless a line names its speaker with "speaker": "a" / "b".
+// A section can set its two avatars with "speakers": ["🧑","👩"].
+function renderDialogue(root, sec, onNext, nextLabel){
+  const es = State.lang === "es";
+  const head = el("div","dlg-head");
+  if(sec.icon || sec.iconImg){ const sc = el("div","dlg-scene"); fillIcon(sc, sec); head.appendChild(sc); }
+  const titles = el("div","vh-titles");
+  titles.appendChild(el("h3","vh-title", es ? "Diálogo" : "Dialogue"));
+  if(sec.title) titles.appendChild(el("div","vh-sub", sec.title));
+  head.appendChild(titles);
   const entries = [];
-  root.appendChild(autoPlayBtn(() => entries));
-  sec.dialogue.forEach(line=>{
-    const r = el("div","passage-line");
-    r.appendChild(apAudioBtn(line.mt));
-    const t = el("div","txt");
-    t.appendChild(el("span","mt", line.mt));
-    t.appendChild(el("span","en", line.en));
-    r.appendChild(t);
-    r.addEventListener("click", e=>{ if(e.target.tagName!=="BUTTON"){ if(AutoPlay.active) return; play(line.mt); } });
+  head.appendChild(autoPlayBtn(() => entries));
+  root.appendChild(head);
+  root.appendChild(el("p","muted dlg-hint", es ? "Toca una burbuja para oírla." : "Tap a bubble to hear it."));
+  const avatars = (Array.isArray(sec.speakers) && sec.speakers.length === 2) ? sec.speakers : ["🧑","👩"];
+  const chat = el("div","dlg");
+  let turn = 0;
+  (sec.dialogue || []).forEach(line => {
+    const who = line.speaker === "a" ? 0 : line.speaker === "b" ? 1 : turn % 2;
+    turn = who + 1;
+    const r = el("div","dlg-row " + (who ? "b" : "a"));
+    r.appendChild(el("div","dlg-av", avatars[who]));
+    const bub = el("div","dlg-bub");
+    bub.appendChild(el("span","mt", line.mt));
+    if(line.en) bub.appendChild(el("span","en", line.en));
+    bub.appendChild(apAudioBtn(line.mt));
+    r.appendChild(bub);
+    bub.addEventListener("click", e => { if(e.target.closest && e.target.closest("button")) return; if(AutoPlay.active) return; play(line.mt); });
     if(line.mt && audioSrcFor(line.mt)) entries.push({ mt:line.mt, node:r });
-    root.appendChild(r);
+    chat.appendChild(r);
   });
-  root.appendChild(nextBtn("Done →", onNext));
-};
+  root.appendChild(chat);
+  root.appendChild(nextBtn(nextLabel || "Done →", onNext));
+}
+STEP_RENDERERS["weekend:dialogue"] = (root, sec, idx, onNext) => renderDialogue(root, sec, onNext, "Done →");
 
 // seasons:card — one season + its vocab list per page
 STEP_RENDERERS["seasons:card"] = (root, sec, idx, onNext) => {
@@ -5888,23 +5893,7 @@ STEP_RENDERERS["places:flash"] = (root, sec, idx, onNext) => {
    ============================================================ */
 // One screen of colour cards instead of one screen per word (Dorothy 16 Dec 2026).
 STEP_RENDERERS["directions:flash"] = renderSplitVocab;
-STEP_RENDERERS["directions:dialogue"] = (root, sec, idx, onNext) => {
-  const card = el("div","card");
-  card.appendChild(el("h3","","Asking for directions"));
-  card.appendChild(el("p","muted","Tap each line to hear it."));
-  root.appendChild(card);
-  sec.dialogue.forEach(line=>{
-    const r = el("div","passage-line");
-    r.appendChild(audioBtn(line.mt));
-    const t = el("div","txt");
-    t.appendChild(el("span","mt", line.mt));
-    t.appendChild(el("span","en", line.en));
-    r.appendChild(t);
-    r.addEventListener("click", e=>{ if(e.target.tagName!=="BUTTON") play(line.mt); });
-    root.appendChild(r);
-  });
-  root.appendChild(nextBtn("Continue →", onNext));
-};
+STEP_RENDERERS["directions:dialogue"] = (root, sec, idx, onNext) => renderDialogue(root, sec, onNext, "Continue →");
 // One screen of colour cards instead of one screen per word (Dorothy 16 Dec 2026).
 STEP_RENDERERS["directions:winds"] = splitVocabOf("winds", {en:"The winds", es:"Los vientos"});
 
