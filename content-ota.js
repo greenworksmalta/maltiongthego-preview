@@ -231,11 +231,16 @@
       if (!hit) {
         try {
           const r = await fetchWithTimeout(base + "/" + f);
-          if (r && r.ok) { await c.put(key, r.clone()); hit = await c.match(key); }
+          if (r && r.status === 200) { await c.put(key, r.clone()); hit = await c.match(key); }
         } catch (e) { /* offline/timeout → direct-URL fallback still works online */ }
       }
       if (hit) {
-        try { OTA._blobURLs[f] = URL.createObjectURL(await hit.blob()); } catch (e) {}
+        try {
+          const blob = await hit.blob();
+          // A real clip is several KB; anything tiny is a cut-off download.
+          if (blob.size < 2000) { await c.delete(key); }
+          else OTA._blobURLs[f] = URL.createObjectURL(blob);
+        } catch (e) {}
       }
     };
     const CONCURRENCY = 6;
@@ -287,6 +292,14 @@
   OTA.getContentVersion = function () {
     try { return parseInt(localStorage.getItem(LS_VERSION) || "0", 10); } catch (e) { return 0; }
   };
+  // A cached clip that will not play (a cut-off download kept in the cache):
+  // drop it so the next play uses the CDN URL and prefetch can fetch it again.
+  OTA.forgetAudio = async function (file) {
+    if (!file) return;
+    if (OTA._blobURLs[file]) { try { URL.revokeObjectURL(OTA._blobURLs[file]); } catch (e) {} delete OTA._blobURLs[file]; }
+    try { const c = await cacheOpen(); if (c) await c.delete(audioCacheKey(file)); } catch (e) {}
+  };
+
   OTA.clearCache = async function () {
     try {
       if ("caches" in window) await caches.delete(CFG.CACHE_NAME);

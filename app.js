@@ -20,7 +20,7 @@ const VERSION = "1.3.0";
 // BUILD changes on EVERY content/code push (VERSION stays pinned to the native
 // release). The footer shows it so you can confirm at a glance you're on the
 // latest local/preview build — match it against the sw.js CACHE_NAME suffix.
-const BUILD = "dev1216083019";
+const BUILD = "dev1216083249";
 // Bump ONLY when audio clips are regenerated (re-voiced). Audio filenames are
 // sha1(mt) so a re-voiced clip keeps its name; without a changing query the
 // browser/SW serve the OLD cached audio. play() busts on this.
@@ -761,8 +761,27 @@ function play(mt, opts){
     // -8% SSML rate still feels rushed to learners parsing a single chunk.
     player.playbackRate = (typeof opts.rate === "number") ? opts.rate : 1;
     const p = player.play();
-    if(p && p.catch) p.catch(e=>console.warn("play failed", e));
+    if(p && p.catch) p.catch(e=>{ console.warn("play failed", e); if(e && e.name !== "NotAllowedError" && e.name !== "AbortError") retryFromCdn(mt, src, opts); });
+    // A blob from the clip cache can be broken (a cut-off download was stored):
+    // the element errors and the word stays silent for ever (sabiħ, Dorothy
+    // 16 Dec 2026). Drop the cached copy and play straight from the CDN once.
+    if(src.indexOf("blob:") === 0){
+      const onErr = () => retryFromCdn(mt, src, opts);
+      player.addEventListener("error", onErr, { once:true });
+      player.addEventListener("playing", () => player.removeEventListener("error", onErr), { once:true });
+    }
   }catch(e){ console.warn(e); }
+}
+function retryFromCdn(mt, badSrc, opts){
+  if(player.src !== badSrc && player.currentSrc !== badSrc) return;   // already moved on
+  const file = State.manifest && State.manifest[mt];
+  if(!file || !window.ContentOTA || !ContentOTA.forgetAudio) return;
+  ContentOTA.forgetAudio(file).then(() => {
+    const url = ContentOTA.getAudioURLSync(file);
+    if(!url || url.indexOf("blob:") === 0) return;
+    try { player.src = url; player.playbackRate = (opts && typeof opts.rate === "number") ? opts.rate : 1;
+      const p = player.play(); if(p && p.catch) p.catch(e=>console.warn("retry failed", e)); } catch(e){}
+  });
 }
 function playBtn(btn, mt, opts){
   play(mt, opts);
