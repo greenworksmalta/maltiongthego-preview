@@ -793,6 +793,7 @@
             },
             {
               "en": "arch",
+              "iconImg": "arka.png",
               "icon": "🏛️",
               "forms": [
                 {
@@ -1701,6 +1702,7 @@
             {
               "mt": "ħnejja",
               "en": "arch",
+              "iconImg": "arka.png",
               "icon": "🏛️"
             },
             {
