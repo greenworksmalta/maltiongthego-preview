@@ -86,7 +86,7 @@
         {
           "mt": "Ta' min?",
           "en": "Whose?",
-          "icon": "🔑",
+          "icon": "❓",
           "example": "Ta' min hi din il-borża?",
           "example_en": "Whose bag is this?"
         },
@@ -245,7 +245,7 @@
         {
           "mt": "L-ewwel kantuniera",
           "en": "The first corner",
-          "icon": "🔀"
+          "icon": "1️⃣"
         },
         {
           "mt": "It-tieni dawra",
@@ -476,7 +476,7 @@
             {
               "mt": "Ta' min?",
               "en": "Whose?",
-              "icon": "🔑"
+              "icon": "❓"
             },
             {
               "mt": "Kif?",
@@ -577,7 +577,7 @@
             {
               "mt": "L-ewwel kantuniera",
               "en": "The first corner",
-              "icon": "🔀"
+              "icon": "1️⃣"
             },
             {
               "mt": "It-tieni dawra",

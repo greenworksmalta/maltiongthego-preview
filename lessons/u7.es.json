@@ -89,7 +89,7 @@
           "en": "¿De quién?",
           "example": "Ta' min hi din il-borża?",
           "example_en": "¿De quién es esta bolsa?",
-          "icon": "🔑"
+          "icon": "❓"
         },
         {
           "mt": "Kif?",
@@ -246,7 +246,7 @@
         {
           "mt": "L-ewwel kantuniera",
           "en": "La primera esquina",
-          "icon": "🔀"
+          "icon": "1️⃣"
         },
         {
           "mt": "It-tieni dawra",
@@ -468,7 +468,7 @@
             {
               "mt": "Ta' min?",
               "en": "¿De quién?",
-              "icon": "🔑"
+              "icon": "❓"
             },
             {
               "mt": "Kif?",
@@ -569,7 +569,7 @@
             {
               "mt": "L-ewwel kantuniera",
               "en": "La primera esquina",
-              "icon": "🔀"
+              "icon": "1️⃣"
             },
             {
               "mt": "It-tieni dawra",

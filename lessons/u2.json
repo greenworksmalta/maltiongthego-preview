@@ -244,36 +244,43 @@
         },
         {
           "icon": "4️⃣",
+          "n": "4th",
           "mt": "Ir-raba'",
           "en": "Fourth"
         },
         {
           "icon": "5️⃣",
+          "n": "5th",
           "mt": "Il-ħames",
           "en": "Fifth"
         },
         {
           "icon": "6️⃣",
+          "n": "6th",
           "mt": "Is-sitt",
           "en": "Sixth"
         },
         {
           "icon": "7️⃣",
+          "n": "7th",
           "mt": "Is-seba'",
           "en": "Seventh"
         },
         {
           "icon": "8️⃣",
+          "n": "8th",
           "mt": "It-tmien",
           "en": "Eighth"
         },
         {
           "icon": "9️⃣",
+          "n": "9th",
           "mt": "Id-disa'",
           "en": "Ninth"
         },
         {
           "icon": "🔟",
+          "n": "10th",
           "mt": "L-għaxar",
           "en": "Tenth"
         }
