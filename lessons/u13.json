@@ -13,6 +13,7 @@
         {
           "mt": "ir-ras",
           "en": "the head",
+          "iconImg": "ras.png",
           "icon": "🧠",
           "note": "Uġigħ ta' ras, a headache, is the phrase you will need most."
         },
@@ -43,6 +44,7 @@
         {
           "mt": "ix-xagħar",
           "en": "the hair",
+          "iconImg": "xaghar.png",
           "icon": "🦳",
           "note": "One word for the whole head of hair, not a count of strands."
         },
@@ -618,6 +620,7 @@
             {
               "mt": "ir-ras",
               "en": "the head",
+              "iconImg": "ras.png",
               "icon": "🧠",
               "note": "Uġigħ ta' ras, a headache, is the phrase you will need most."
             },
@@ -648,6 +651,7 @@
             {
               "mt": "ix-xagħar",
               "en": "the hair",
+              "iconImg": "xaghar.png",
               "icon": "🦳",
               "note": "One word for the whole head of hair, not a count of strands."
             },

@@ -14,6 +14,7 @@
         {
           "mt": "ir-ras",
           "en": "la cabeza",
+          "iconImg": "ras.png",
           "icon": "🧠",
           "note": "Uġigħ ta' ras, dolor de cabeza, es la frase que más vas a necesitar."
         },
@@ -44,6 +45,7 @@
         {
           "mt": "ix-xagħar",
           "en": "el pelo",
+          "iconImg": "xaghar.png",
           "icon": "🦳",
           "note": "Una sola palabra para todo el pelo, no para contar cabellos."
         },
@@ -619,6 +621,7 @@
             {
               "mt": "ir-ras",
               "en": "la cabeza",
+              "iconImg": "ras.png",
               "icon": "🧠",
               "note": "Uġigħ ta' ras, dolor de cabeza, es la frase que más vas a necesitar."
             },
@@ -649,6 +652,7 @@
             {
               "mt": "ix-xagħar",
               "en": "el pelo",
+              "iconImg": "xaghar.png",
               "icon": "🦳",
               "note": "Una sola palabra para todo el pelo, no para contar cabellos."
             },
