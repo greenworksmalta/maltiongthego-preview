@@ -80,11 +80,10 @@
       "vocab": [
         {"iconImg": "pastizz.jpg", "icon": "🥟", "screen": "Food", "mt": "pastizz", "en": "flaky pastry with ricotta or peas"},
         {"iconImg": "ftira.png", "icon": "🫓", "screen": "Food", "mt": "ftira", "en": "Maltese bread / Gozitan flatbread"},
-        {"icon": "🍞", "screen": "Food", "mt": "ħobż biż-żejt", "en": "bread with oil, tomato paste and tuna"},
+        {"iconImg": "ftira.png", "icon": "🍞", "screen": "Food", "mt": "ħobż biż-żejt", "en": "bread with oil, tomato paste and tuna"},
         {"iconImg": "imqaret.jpg", "icon": "🥮", "screen": "Food", "mt": "imqaret", "en": "date-filled fried pastries"},
         {"iconImg": "kannoli.jpg", "icon": "🍰", "screen": "Food", "mt": "kannoli", "en": "ricotta-filled pastry tubes"},
         {"icon": "🍨", "screen": "Food", "mt": "ġelat", "en": "ice cream"},
-        {"icon": "🥤", "screen": "Drinks", "mt": "Kinnie", "en": "Malta's bitter-orange soft drink"},
         {"icon": "🍷", "screen": "Drinks", "mt": "inbid", "en": "wine"},
         {"icon": "🍺", "screen": "Drinks", "mt": "birra", "en": "beer"},
         {"icon": "☕", "screen": "Drinks", "mt": "kafe", "en": "coffee"},
@@ -93,7 +92,7 @@
       ],
       "dialogue": [
         {"mt": "X'se tieħu?", "en": "What will you have?"},
-        {"mt": "Żewġ pastizzi u Kinnie, jekk jogħġbok.", "en": "Two pastizzi and a Kinnie, please."},
+        {"mt": "Żewġ pastizzi u kafe, jekk jogħġbok.", "en": "Two pastizzi and a coffee, please."},
         {"mt": "Tal-irkotta jew tal-piżelli?", "en": "Ricotta or pea ones?"},
         {"mt": "Wieħed minn kull wieħed!", "en": "One of each!"},
         {"mt": "Prosit, dik għażla Maltija!", "en": "Nice — that's a Maltese choice!"}
@@ -108,7 +107,6 @@
             {"mt": "imqaret", "en": "date-filled fried pastries"},
             {"mt": "kannoli", "en": "ricotta-filled pastry tubes"},
             {"mt": "ġelat", "en": "ice cream"},
-            {"mt": "Kinnie", "en": "Malta's bitter-orange soft drink"},
             {"mt": "bnin", "en": "delicious"}
           ]
         },
@@ -132,7 +130,7 @@
           "type": "build",
           "max": 4,
           "items": [
-            {"mt": "Żewġ pastizzi u Kinnie, jekk jogħġbok.", "en": "Two pastizzi and a Kinnie, please."},
+            {"mt": "Żewġ pastizzi u kafe, jekk jogħġbok.", "en": "Two pastizzi and a coffee, please."},
             {"mt": "Tal-irkotta jew tal-piżelli?", "en": "Ricotta or pea ones?"},
             {"mt": "Wieħed minn kull wieħed!", "en": "One of each!"},
             {"mt": "Prosit, dik għażla Maltija!", "en": "Nice — that's a Maltese choice!"}
@@ -287,11 +285,10 @@
           "items": [
             {"iconImg": "pastizz.jpg", "icon": "🥟", "mt": "pastizz", "en": "ricotta / pea pastry"},
             {"iconImg": "ftira.png", "icon": "🫓", "mt": "ftira", "en": "Maltese bread / flatbread"},
-            {"icon": "🍅", "mt": "ħobż biż-żejt", "en": "bread with oil, tomato & tuna"},
+            {"iconImg": "ftira.png", "icon": "🍅", "mt": "ħobż biż-żejt", "en": "bread with oil, tomato & tuna"},
             {"iconImg": "imqaret.jpg", "icon": "🥮", "mt": "imqaret", "en": "date-filled pastries"},
             {"iconImg": "kannoli.jpg", "icon": "🧁", "mt": "kannoli", "en": "ricotta pastry tubes"},
             {"icon": "🍦", "mt": "ġelat", "en": "ice cream"},
-            {"icon": "🥤", "mt": "Kinnie", "en": "bitter-orange soft drink"},
             {"icon": "🍷", "mt": "inbid", "en": "wine"},
             {"icon": "🍺", "mt": "birra", "en": "beer"},
             {"icon": "☕", "mt": "kafe", "en": "coffee"},
