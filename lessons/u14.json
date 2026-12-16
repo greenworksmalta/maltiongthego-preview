@@ -72,7 +72,7 @@
         },
         {
           "mt": "il-quddiesa ta' nofsillejl",
-          "en": "midnight mass",
+          "en": "the midnight mass",
           "icon": "⛪",
           "note": "Nofsillejl is midnight, written as one word."
         },
@@ -80,7 +80,7 @@
           "mt": "il-priedka tal-Milied",
           "en": "the Christmas sermon",
           "icon": "🗣️",
-          "note": "Given by a child at midnight mass, a Maltese tradition."
+          "note": "Given by a child at the midnight mass, a Maltese tradition."
         },
         {
           "mt": "l-ikla tal-Milied",
@@ -129,7 +129,7 @@
             },
             {
               "mt": "il-quddiesa ta' nofsillejl",
-              "en": "midnight mass"
+              "en": "the midnight mass"
             }
           ]
         },
@@ -426,7 +426,7 @@
         },
         {
           "mt": "Sejrin għall-quddiesa ta' nofsillejl?",
-          "en": "Are you going to midnight mass?"
+          "en": "Are you going to the midnight mass?"
         },
         {
           "mt": "Iva, hija l-ewwel darba tagħna.",
@@ -461,7 +461,7 @@
             },
             {
               "mt": "Sejrin għall-quddiesa ta' nofsillejl?",
-              "en": "Are you going to midnight mass?"
+              "en": "Are you going to the midnight mass?"
             },
             {
               "mt": "Se tieħdu gost",
@@ -494,7 +494,7 @@
           "examples": [
             {
               "mt": "Sejjer għall-quddiesa ta' nofsillejl",
-              "en": "I'm going to midnight mass (said by a man)"
+              "en": "I'm going to the midnight mass (said by a man)"
             },
             {
               "mt": "Sejra għand ommi għall-Milied",
@@ -596,7 +596,7 @@
             },
             {
               "mt": "Sejjer għall-quddiesa ta' nofsillejl",
-              "en": "I'm going to midnight mass (a man)"
+              "en": "I'm going to the midnight mass (a man)"
             }
           ]
         }
@@ -673,7 +673,7 @@
             },
             {
               "mt": "il-quddiesa ta' nofsillejl",
-              "en": "midnight mass",
+              "en": "the midnight mass",
               "icon": "⛪",
               "note": "Nofsillejl is midnight, written as one word."
             },
@@ -681,7 +681,7 @@
               "mt": "il-priedka tal-Milied",
               "en": "the Christmas sermon",
               "icon": "🗣️",
-              "note": "Given by a child at midnight mass, a Maltese tradition."
+              "note": "Given by a child at the midnight mass, a Maltese tradition."
             },
             {
               "mt": "l-ikla tal-Milied",

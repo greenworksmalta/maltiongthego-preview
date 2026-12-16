@@ -20,7 +20,7 @@ const VERSION = "1.3.0";
 // BUILD changes on EVERY content/code push (VERSION stays pinned to the native
 // release). The footer shows it so you can confirm at a glance you're on the
 // latest local/preview build — match it against the sw.js CACHE_NAME suffix.
-const BUILD = "dev1213081311";
+const BUILD = "dev1216071255";
 // Bump ONLY when audio clips are regenerated (re-voiced). Audio filenames are
 // sha1(mt) so a re-voiced clip keeps its name; without a changing query the
 // browser/SW serve the OLD cached audio. play() busts on this.
@@ -819,13 +819,32 @@ player.addEventListener("ended", ()=>{ if(currentBtn){ currentBtn.classList.remo
     ".pace-lbl{font-size:12px;color:#888;}",
     ".pace-pill{border:1px solid #cfd8d8;background:#fff;color:#2f6b6b;border-radius:14px;padding:4px 12px;font-size:13px;font-weight:600;cursor:pointer;}",
     ".pace-pill.on{background:#2f6b6b;color:#fff;border-color:#2f6b6b;}",
-    // Option B — framed ledger vocab list: one panel, hairline dividers, faint
-    // alternating tint, and a FULL border around the current (playing) row.
-    ".vocab-list.ledger{gap:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}",
-    ".vocab-list.ledger .vocab-item{background:transparent;border-radius:0;border-bottom:1px solid var(--line);padding:12px 12px;}",
-    ".vocab-list.ledger .vocab-item:last-child{border-bottom:0;}",
-    ".vocab-list.ledger .vocab-item:nth-child(even){background:rgba(13,107,106,.05);}",
-    ".vocab-list.ledger .vocab-item.ap-current{box-shadow:inset 0 0 0 2px var(--primary);background:rgba(13,107,106,.10);}"
+    // Vocab cards (Dorothy 16 Dec 2026, replaces the framed ledger): one white card
+    // per word, big emoji in a pastel tile (six colours in turn), small plain
+    // speaker in the top-right corner, faint teal on every second card, and a ring
+    // in the card's colour around the word that is playing.
+    ".vh-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:4px 0 12px;}",
+    ".vh-titles{flex:1 1 0;min-width:0;}",
+    ".vh-title{margin:0;font-size:1.3rem;font-weight:700;color:var(--primary-2);}",
+    ".vh-sub{font-size:.85rem;color:var(--ink-2);margin-top:2px;}",
+    ".vh-head .ap-wrap{display:contents;}",
+    ".vh-head .ap-btn{flex:0 0 auto;width:auto;display:inline-flex;align-items:center;gap:6px;margin:0;padding:9px 16px;border-radius:999px;font-size:15px;}",
+    ".vh-head .pace-row{flex:0 0 100%;justify-content:flex-end;margin-top:0;}",
+    ".vocab-list.ledger{gap:12px;}",
+    ".vocab-list.ledger .vocab-item{--c:#0d6b6a;--t:#dcf1ef;position:relative;align-items:center;gap:16px;background:#fff;border-radius:20px;border-left:5px solid var(--c);padding:14px 44px 14px 12px;box-shadow:0 2px 0 rgba(0,0,0,.03),0 6px 16px rgba(20,60,60,.08);}",
+    ".vocab-list.ledger .vocab-item:nth-child(even){background:#eef6f5;}",
+    ".vocab-list.ledger .vocab-item:nth-child(6n+1){--c:#e07b00;--t:#fff1dc;}",
+    ".vocab-list.ledger .vocab-item:nth-child(6n+2){--c:#0d6b6a;--t:#dcf1ef;}",
+    ".vocab-list.ledger .vocab-item:nth-child(6n+3){--c:#c1302a;--t:#fde3e1;}",
+    ".vocab-list.ledger .vocab-item:nth-child(6n+4){--c:#3b6fd8;--t:#e2ebfc;}",
+    ".vocab-list.ledger .vocab-item:nth-child(6n+5){--c:#2d8a3e;--t:#dff5e3;}",
+    ".vocab-list.ledger .vocab-item:nth-child(6n+6){--c:#8a4fc7;--t:#efe4fb;}",
+    ".vocab-list.ledger .vocab-icon{width:72px;height:72px;line-height:72px;border-radius:20px;background:var(--t);font-size:2.6rem;letter-spacing:0;align-self:center;}",
+    ".vocab-list.ledger .vocab-icon.num{font-size:1.9rem;color:var(--c);min-width:0;}",
+    ".vocab-list.ledger .vocab-text .mt{font-size:1.2rem;color:var(--ink);}",
+    ".vocab-list.ledger .vocab-text .en{font-size:.95rem;margin-top:3px;}",
+    ".vocab-list.ledger .vocab-item .audio-btn{position:absolute;top:8px;right:8px;width:30px;height:30px;margin:0;background:none;box-shadow:none;color:#8a939c;font-size:.95rem;}",
+    ".vocab-list.ledger .vocab-item.ap-current{box-shadow:0 0 0 3px var(--c),0 8px 20px rgba(20,60,60,.15);}"
   ].join("");
   document.head.appendChild(s);
 })();
@@ -990,6 +1009,14 @@ function shuffled(arr){
 }
 // Single-screen vocab: flip-cards (tap to reveal meaning) + hands-free auto-play.
 function renderVocabScreen(root, sec, onNext){
+  // Title row: section title (and subtitle) on the left, Play all on the right,
+  // the pace pills on a line underneath. Play all is added once `entries` exists.
+  const vhHead = el("div","vh-head");
+  const vhTitles = el("div","vh-titles");
+  vhTitles.appendChild(el("h3","vh-title", sec.title || ""));
+  if(sec.subtitle) vhTitles.appendChild(el("div","vh-sub", sec.subtitle));
+  vhHead.appendChild(vhTitles);
+  root.appendChild(vhHead);
   if(sec.intro) root.appendChild(el("p","muted", sec.intro));
   (sec.facts||[]).forEach(f => root.appendChild(el("p","muted", f)));
   const gridMode = sec.display === "grid";
@@ -1003,7 +1030,7 @@ function renderVocabScreen(root, sec, onNext){
   const flipMode = !gridMode && anyForms;
   const entries = [];
   const pushEntry = (e, sink) => { entries.push(e); if(sink) sink.push(e); };
-  root.appendChild(autoPlayBtn(() => entries));
+  vhHead.appendChild(autoPlayBtn(() => entries));
   const buildCard = (item, sink) => {
     // Grid mode (e.g. numbers 1-30): a VISIBLE tile. Show the numeral (item.n) big
     // so 11-30 are learnable (their icon is the generic 🔢), the Maltese word, and
@@ -1073,15 +1100,16 @@ function renderVocabScreen(root, sec, onNext){
     }
     // Plain vocab (ledger): a VISIBLE list row — audio, icon, Maltese + English.
     const r = el("div","vocab-item");
-    r.appendChild(apAudioBtn(item.mt));
     const ic = el("div","vocab-icon");
     if(item.n !== undefined && item.n !== null){ ic.classList.add("num"); ic.textContent = String(item.n); }
-    else ic.textContent = item.icon || "🔹";
-    r.appendChild(ic);
+    else ic.textContent = item.icon || "";
+    // No emoji: skip the tile rather than fill a big coloured square with a filler dot.
+    if(ic.textContent) r.appendChild(ic);
     const tx = el("div","grow vocab-text");
     tx.appendChild(el("div","mt", item.mt));
     tx.appendChild(el("div","en", item.en || ""));
     r.appendChild(tx);
+    r.appendChild(apAudioBtn(item.mt));
     // The note goes on the ROW, not in the text column, so it wraps to the full
     // card width instead of the narrow column beside the audio button and icon.
     // A one-line fact squeezed into that column took three lines.
@@ -1093,7 +1121,6 @@ function renderVocabScreen(root, sec, onNext){
   const renderGroup = (title, icon, items) => {
     if(title){
       const head = el("div","row vocab-head");
-      if(icon){ const gi = el("div","vocab-group-icon"); gi.textContent = icon; head.appendChild(gi); }
       head.appendChild(el("h3","", title));
       root.appendChild(head);
     }
