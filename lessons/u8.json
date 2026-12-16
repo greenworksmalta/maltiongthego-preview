@@ -81,6 +81,7 @@
         {
           "mt": "flixkun ilma",
           "en": "a bottle of water",
+          "iconImg": "flixkun-ilma.png",
           "icon": "🍶"
         },
         {
@@ -452,6 +453,7 @@
             {
               "mt": "flixkun ilma",
               "en": "a bottle of water",
+              "iconImg": "flixkun-ilma.png",
               "icon": "🍶"
             },
             {

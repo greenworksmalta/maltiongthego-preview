@@ -82,6 +82,7 @@
         {
           "mt": "flixkun ilma",
           "en": "una botella de agua",
+          "iconImg": "flixkun-ilma.png",
           "icon": "🍶"
         },
         {
@@ -453,6 +454,7 @@
             {
               "mt": "flixkun ilma",
               "en": "una botella de agua",
+              "iconImg": "flixkun-ilma.png",
               "icon": "🍶"
             },
             {
