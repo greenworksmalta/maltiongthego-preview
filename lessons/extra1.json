@@ -11,66 +11,82 @@
       "subtitle": "Greetings, please, thanks, sorry — the basics",
       "vocab": [
         {
+          "icon": "☀️",
           "mt": "Bonġu",
           "en": "Good morning"
         },
         {
+          "icon": "🌙",
           "mt": "Bonswa",
           "en": "Good evening"
         },
         {
+          "icon": "🥂",
           "mt": "Saħħa",
           "en": "Cheers / Bye"
         },
         {
+          "icon": "👋",
           "mt": "Ċaw",
           "en": "Bye (casual)"
         },
         {
+          "icon": "🙏",
           "mt": "Grazzi",
           "en": "Thank you"
         },
         {
+          "icon": "🤗",
           "mt": "Grazzi ħafna",
           "en": "Thank you very much"
         },
         {
+          "icon": "🫶",
           "mt": "Jekk jogħġbok",
           "en": "Please"
         },
         {
+          "icon": "🙇",
           "mt": "Skużani",
           "en": "Excuse me / Sorry"
         },
         {
+          "icon": "👌",
           "mt": "Mhux problema",
           "en": "No problem"
         },
         {
+          "icon": "🌞",
           "mt": "Il-ġurnata t-tajba",
           "en": "Have a good day"
         },
         {
+          "icon": "👏",
           "mt": "Prosit",
           "en": "Well done"
         },
         {
+          "icon": "✅",
           "mt": "Iva",
           "en": "Yes"
         },
         {
+          "icon": "❌",
           "mt": "Le",
           "en": "No"
         },
         {
+          "icon": "👍",
           "mt": "Tajba",
           "en": "Good (feminine)"
         },
         {
+          "icon": "👍",
           "mt": "Tajjeb",
           "en": "Good (masculine)"
         },
         {
+          "icon": "💯",
           "mt": "Ferm",
           "en": "Very"
         }
@@ -190,66 +206,82 @@
       "subtitle": "Ordering coffee, paying, leaving",
       "vocab": [
         {
+          "icon": "🙋",
           "mt": "Nixtieq",
           "en": "I would like"
         },
         {
+          "icon": "☕",
           "mt": "Kapuċċino",
           "en": "Cappuccino"
         },
         {
+          "icon": "☕",
           "mt": "Kapuċċino biz-zokkor",
           "en": "Cappuccino with sugar"
         },
         {
+          "icon": "🍵",
           "mt": "Te",
           "en": "Tea"
         },
         {
+          "icon": "🍋",
           "mt": "Te bil-lumi",
           "en": "Tea with lemon"
         },
         {
+          "icon": "💧",
           "mt": "Ilma",
           "en": "Water"
         },
         {
+          "icon": "🍺",
           "mt": "Birra",
           "en": "Beer"
         },
         {
+          "icon": "🫧",
           "mt": "Ilma tal-gass",
           "en": "Sparkling water"
         },
         {
+          "icon": "🥟",
           "mt": "Pastizz",
           "en": "Maltese savoury pastry (ricotta or pea filling)"
         },
         {
+          "icon": "🏷️",
           "mt": "Kemm jiswa?",
           "en": "How much does it cost?"
         },
         {
+          "icon": "🪙",
           "mt": "Żewġ ewro",
           "en": "Two euros"
         },
         {
+          "icon": "💵",
           "mt": "Bil-flus",
           "en": "With cash"
         },
         {
+          "icon": "💳",
           "mt": "Bil-karta tal-kreditu",
           "en": "By credit card"
         },
         {
+          "icon": "🛎️",
           "mt": "Trid xi ħaġa oħra?",
           "en": "Would you like anything else?"
         },
         {
+          "icon": "✋",
           "mt": "Le grazzi, biżżejjed",
           "en": "No thanks, that's all"
         },
         {
+          "icon": "👍",
           "mt": "Iva, jekk jogħġbok",
           "en": "Yes, please"
         }
@@ -381,58 +413,72 @@
       "subtitle": "Asking for help, slowing the conversation down",
       "vocab": [
         {
+          "icon": "🤐",
           "mt": "Ma nitkellimx bil-Malti",
           "en": "I don't speak Maltese"
         },
         {
+          "icon": "🤏",
           "mt": "Nitkellem ftit Malti",
           "en": "I speak a little Maltese"
         },
         {
+          "icon": "📚",
           "mt": "Qed nitgħallem il-Malti",
           "en": "I am learning Maltese"
         },
         {
+          "icon": "🤷",
           "mt": "Ma nifhimx",
           "en": "I don't understand"
         },
         {
+          "icon": "🔁",
           "mt": "Tista' tirrepeti?",
           "en": "Can you repeat that?"
         },
         {
+          "icon": "🐢",
           "mt": "Bil-mod, jekk jogħġbok",
           "en": "Slowly, please"
         },
         {
+          "icon": "😕",
           "mt": "Skużi, ma fhimtx",
           "en": "Sorry, I didn't understand"
         },
         {
+          "icon": "✍️",
           "mt": "Tista' tiktibha?",
           "en": "Can you write it down?"
         },
         {
+          "icon": "🤝",
           "mt": "Tista' tgħinni?",
           "en": "Can you help me?"
         },
         {
+          "icon": "🗣️",
           "mt": "Kif tgħidha bil-Malti?",
           "en": "How do you say it in Maltese?"
         },
         {
+          "icon": "🤔",
           "mt": "X'jiġifieri?",
           "en": "What does it mean?"
         },
         {
+          "icon": "💼",
           "mt": "Naħdem hawn",
           "en": "I work here"
         },
         {
+          "icon": "🌍",
           "mt": "Jien barrani",
           "en": "I'm a foreigner"
         },
         {
+          "icon": "🇬🇧",
           "mt": "Titkellem bl-Ingliż?",
           "en": "Do you speak English?"
         }
