@@ -175,6 +175,7 @@
         {
           "mt": "il-karozzin",
           "en": "the horse-drawn carriage",
+          "iconImg": "karozzin.jpg",
           "icon": "🎠",
           "note": "From 1856. Enclosed and sprung, and this time the driver could sit."
         },
@@ -614,6 +615,7 @@
             {
               "mt": "il-karozzin",
               "en": "the horse-drawn carriage",
+              "iconImg": "karozzin.jpg",
               "icon": "🎠",
               "note": "From 1856. Enclosed and sprung, and this time the driver could sit."
             },

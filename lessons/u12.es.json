@@ -176,6 +176,7 @@
         {
           "mt": "il-karozzin",
           "en": "el carruaje de caballos",
+          "iconImg": "karozzin.jpg",
           "icon": "🎠",
           "note": "Desde 1856. Cerrado y con muelles, y esta vez el conductor podía ir sentado."
         },
@@ -615,6 +616,7 @@
             {
               "mt": "il-karozzin",
               "en": "el carruaje de caballos",
+              "iconImg": "karozzin.jpg",
               "icon": "🎠",
               "note": "Desde 1856. Cerrado y con muelles, y esta vez el conductor podía ir sentado."
             },
