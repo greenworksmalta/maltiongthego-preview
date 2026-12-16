@@ -646,6 +646,7 @@
         {
           "mt": "dublett",
           "en": "skirt",
+          "iconImg": "dublett.png",
           "icon": "🩱"
         },
         {
@@ -1030,6 +1031,7 @@
             {
               "mt": "dublett",
               "en": "skirt",
+              "iconImg": "dublett.png",
               "icon": "🩱"
             },
             {
