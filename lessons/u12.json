@@ -218,6 +218,7 @@
         {
           "mt": "il-luzzu",
           "en": "a traditional Maltese fishing boat",
+          "iconImg": "luzzu.jpg",
           "icon": "🎣",
           "note": "The fishing boat with an eye painted on the bow."
         }
@@ -658,6 +659,7 @@
             {
               "mt": "il-luzzu",
               "en": "a traditional Maltese fishing boat",
+              "iconImg": "luzzu.jpg",
               "icon": "🎣",
               "note": "The fishing boat with an eye painted on the bow."
             }

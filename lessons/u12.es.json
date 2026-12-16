@@ -219,6 +219,7 @@
         {
           "mt": "il-luzzu",
           "en": "una barca de pesca tradicional maltesa",
+          "iconImg": "luzzu.jpg",
           "icon": "🎣",
           "note": "La barca de pesca con un ojo pintado en la proa."
         }
@@ -659,6 +660,7 @@
             {
               "mt": "il-luzzu",
               "en": "una barca de pesca tradicional maltesa",
+              "iconImg": "luzzu.jpg",
               "icon": "🎣",
               "note": "La barca de pesca con un ojo pintado en la proa."
             }
