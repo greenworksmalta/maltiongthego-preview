@@ -271,6 +271,7 @@
           "en": "Agua con gas"
         },
         {
+          "iconImg": "pastizz.jpg",
           "icon": "🥟",
           "screen": "Pedir",
           "mt": "Pastizz",
@@ -870,6 +871,7 @@
               "en": "Agua con gas"
             },
             {
+              "iconImg": "pastizz.jpg",
               "icon": "🥟",
               "mt": "Pastizz",
               "en": "Hojaldre maltés salado"

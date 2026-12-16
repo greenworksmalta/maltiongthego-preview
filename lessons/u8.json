@@ -187,6 +187,7 @@
         {
           "mt": "pastizz",
           "en": "pastizz (savoury pastry)",
+          "iconImg": "pastizz.jpg",
           "icon": "🥟"
         },
         {
@@ -492,6 +493,7 @@
             {
               "mt": "pastizz",
               "en": "pastizz (savoury pastry)",
+              "iconImg": "pastizz.jpg",
               "icon": "🥟"
             },
             {

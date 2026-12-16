@@ -270,6 +270,7 @@
           "en": "Sparkling water"
         },
         {
+          "iconImg": "pastizz.jpg",
           "icon": "🥟",
           "screen": "Ordering",
           "mt": "Pastizz",
@@ -869,6 +870,7 @@
               "en": "Sparkling water"
             },
             {
+              "iconImg": "pastizz.jpg",
               "icon": "🥟",
               "mt": "Pastizz",
               "en": "Maltese savoury pastry"

@@ -20,7 +20,7 @@ const VERSION = "1.3.0";
 // BUILD changes on EVERY content/code push (VERSION stays pinned to the native
 // release). The footer shows it so you can confirm at a glance you're on the
 // latest local/preview build — match it against the sw.js CACHE_NAME suffix.
-const BUILD = "dev1216080132";
+const BUILD = "dev1216080414";
 // Bump ONLY when audio clips are regenerated (re-voiced). Audio filenames are
 // sha1(mt) so a re-voiced clip keeps its name; without a changing query the
 // browser/SW serve the OLD cached audio. play() busts on this.
@@ -840,8 +840,8 @@ player.addEventListener("ended", ()=>{ if(currentBtn){ currentBtn.classList.remo
     ".vocab-list.ledger .vocab-item:nth-child(6n+5){--c:#2d8a3e;--t:#dff5e3;}",
     ".vocab-list.ledger .vocab-item:nth-child(6n+6){--c:#8a4fc7;--t:#efe4fb;}",
     ".vocab-list.ledger .vocab-icon{width:72px;height:72px;line-height:72px;border-radius:20px;background:var(--t);font-size:2.6rem;letter-spacing:0;align-self:center;}",
-    ".icon-img{display:block;width:1.25em;height:1.25em;object-fit:contain;margin:auto;}",
-    ".vocab-list.ledger .vocab-icon .icon-img{width:58px;height:58px;margin:7px;}",
+    ".icon-img{display:block;width:1.25em;height:1.25em;object-fit:cover;border-radius:22%;margin:auto;}",
+    ".vocab-list.ledger .vocab-icon .icon-img{width:72px;height:72px;margin:0;border-radius:20px;object-fit:cover;}",
     ".vocab-list.ledger .vocab-icon.num{font-size:1.9rem;color:var(--c);min-width:0;}",
     ".vocab-list.ledger .vocab-text .mt{font-size:1.2rem;color:var(--ink);}",
     ".vocab-list.ledger .vocab-text .en{font-size:.95rem;margin-top:3px;}",

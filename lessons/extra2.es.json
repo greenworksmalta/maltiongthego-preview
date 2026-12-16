@@ -78,7 +78,7 @@
       "title": "Sabores de Malta",
       "subtitle": "La comida y bebida que tienes que probar",
       "vocab": [
-        {"icon": "🥟", "screen": "Comida", "mt": "pastizz", "en": "hojaldre con ricotta o guisantes"},
+        {"iconImg": "pastizz.jpg", "icon": "🥟", "screen": "Comida", "mt": "pastizz", "en": "hojaldre con ricotta o guisantes"},
         {"icon": "🫓", "screen": "Comida", "mt": "ftira", "en": "pan maltés / pan plano gozitano"},
         {"icon": "🍞", "screen": "Comida", "mt": "ħobż biż-żejt", "en": "pan con aceite, tomate y atún"},
         {"icon": "🥮", "screen": "Comida", "mt": "imqaret", "en": "pasteles fritos rellenos de dátiles"},
@@ -285,7 +285,7 @@
           "title": "Sabores de Malta",
           "icon": "🥟",
           "items": [
-            {"icon": "🥟", "mt": "pastizz", "en": "hojaldre de ricotta / guisantes"},
+            {"iconImg": "pastizz.jpg", "icon": "🥟", "mt": "pastizz", "en": "hojaldre de ricotta / guisantes"},
             {"icon": "🫓", "mt": "ftira", "en": "pan maltés / pan plano"},
             {"icon": "🍅", "mt": "ħobż biż-żejt", "en": "pan con aceite, tomate y atún"},
             {"icon": "🥮", "mt": "imqaret", "en": "pasteles de dátiles"},
