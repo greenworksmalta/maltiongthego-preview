@@ -79,7 +79,7 @@
       "subtitle": "The food and drink you have to try",
       "vocab": [
         {"iconImg": "pastizz.jpg", "icon": "🥟", "screen": "Food", "mt": "pastizz", "en": "flaky pastry with ricotta or peas"},
-        {"icon": "🫓", "screen": "Food", "mt": "ftira", "en": "Maltese bread / Gozitan flatbread"},
+        {"iconImg": "ftira.png", "icon": "🫓", "screen": "Food", "mt": "ftira", "en": "Maltese bread / Gozitan flatbread"},
         {"icon": "🍞", "screen": "Food", "mt": "ħobż biż-żejt", "en": "bread with oil, tomato paste and tuna"},
         {"iconImg": "imqaret.jpg", "icon": "🥮", "screen": "Food", "mt": "imqaret", "en": "date-filled fried pastries"},
         {"iconImg": "kannoli.jpg", "icon": "🍰", "screen": "Food", "mt": "kannoli", "en": "ricotta-filled pastry tubes"},
@@ -286,7 +286,7 @@
           "icon": "🥟",
           "items": [
             {"iconImg": "pastizz.jpg", "icon": "🥟", "mt": "pastizz", "en": "ricotta / pea pastry"},
-            {"icon": "🫓", "mt": "ftira", "en": "Maltese bread / flatbread"},
+            {"iconImg": "ftira.png", "icon": "🫓", "mt": "ftira", "en": "Maltese bread / flatbread"},
             {"icon": "🍅", "mt": "ħobż biż-żejt", "en": "bread with oil, tomato & tuna"},
             {"iconImg": "imqaret.jpg", "icon": "🥮", "mt": "imqaret", "en": "date-filled pastries"},
             {"iconImg": "kannoli.jpg", "icon": "🧁", "mt": "kannoli", "en": "ricotta pastry tubes"},

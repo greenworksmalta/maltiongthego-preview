@@ -184,6 +184,7 @@
         {
           "mt": "ftira",
           "en": "pan plano maltés",
+          "iconImg": "ftira.png",
           "icon": "🫓"
         },
         {
@@ -491,6 +492,7 @@
             {
               "mt": "ftira",
               "en": "pan plano maltés",
+              "iconImg": "ftira.png",
               "icon": "🫓"
             },
             {

@@ -183,6 +183,7 @@
         {
           "mt": "ftira",
           "en": "Maltese flatbread",
+          "iconImg": "ftira.png",
           "icon": "🫓"
         },
         {
@@ -490,6 +491,7 @@
             {
               "mt": "ftira",
               "en": "Maltese flatbread",
+              "iconImg": "ftira.png",
               "icon": "🫓"
             },
             {

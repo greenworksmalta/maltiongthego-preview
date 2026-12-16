@@ -79,7 +79,7 @@
       "subtitle": "La comida y bebida que tienes que probar",
       "vocab": [
         {"iconImg": "pastizz.jpg", "icon": "🥟", "screen": "Comida", "mt": "pastizz", "en": "hojaldre con ricotta o guisantes"},
-        {"icon": "🫓", "screen": "Comida", "mt": "ftira", "en": "pan maltés / pan plano gozitano"},
+        {"iconImg": "ftira.png", "icon": "🫓", "screen": "Comida", "mt": "ftira", "en": "pan maltés / pan plano gozitano"},
         {"icon": "🍞", "screen": "Comida", "mt": "ħobż biż-żejt", "en": "pan con aceite, tomate y atún"},
         {"iconImg": "imqaret.jpg", "icon": "🥮", "screen": "Comida", "mt": "imqaret", "en": "pasteles fritos rellenos de dátiles"},
         {"iconImg": "kannoli.jpg", "icon": "🍰", "screen": "Comida", "mt": "kannoli", "en": "canutillos rellenos de ricotta"},
@@ -286,7 +286,7 @@
           "icon": "🥟",
           "items": [
             {"iconImg": "pastizz.jpg", "icon": "🥟", "mt": "pastizz", "en": "hojaldre de ricotta / guisantes"},
-            {"icon": "🫓", "mt": "ftira", "en": "pan maltés / pan plano"},
+            {"iconImg": "ftira.png", "icon": "🫓", "mt": "ftira", "en": "pan maltés / pan plano"},
             {"icon": "🍅", "mt": "ħobż biż-żejt", "en": "pan con aceite, tomate y atún"},
             {"iconImg": "imqaret.jpg", "icon": "🥮", "mt": "imqaret", "en": "pasteles de dátiles"},
             {"iconImg": "kannoli.jpg", "icon": "🧁", "mt": "kannoli", "en": "canutillos de ricotta"},
