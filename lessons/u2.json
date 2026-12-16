@@ -316,41 +316,49 @@
       "intro": "The tens, plus zero and one hundred. To count the numbers in between, say the unit first, then 'u' (and), then the ten: wieħed u ħamsin (51), tnejn u ħamsin (52), tlieta u sittin (63).",
       "items": [
         {
+          "n": 0,
           "icon": "0️⃣",
           "mt": "żero",
           "en": "zero"
         },
         {
+          "n": 40,
           "icon": "🔢",
           "mt": "erbgħin",
           "en": "forty"
         },
         {
+          "n": 50,
           "icon": "🔢",
           "mt": "ħamsin",
           "en": "fifty"
         },
         {
+          "n": 60,
           "icon": "🔢",
           "mt": "sittin",
           "en": "sixty"
         },
         {
+          "n": 70,
           "icon": "🔢",
           "mt": "sebgħin",
           "en": "seventy"
         },
         {
+          "n": 80,
           "icon": "🔢",
           "mt": "tmenin",
           "en": "eighty"
         },
         {
+          "n": 90,
           "icon": "🔢",
           "mt": "disgħin",
           "en": "ninety"
         },
         {
+          "n": 100,
           "icon": "💯",
           "mt": "mija",
           "en": "one hundred"
@@ -560,151 +568,181 @@
           "icon": "🔢",
           "items": [
             {
+              "n": 1,
               "icon": "1️⃣",
               "mt": "wieħed",
               "en": "one"
             },
             {
+              "n": 2,
               "icon": "2️⃣",
               "mt": "tnejn",
               "en": "two"
             },
             {
+              "n": 3,
               "icon": "3️⃣",
               "mt": "tlieta",
               "en": "three"
             },
             {
+              "n": 4,
               "icon": "4️⃣",
               "mt": "erbgħa",
               "en": "four"
             },
             {
+              "n": 5,
               "icon": "5️⃣",
               "mt": "ħamsa",
               "en": "five"
             },
             {
+              "n": 6,
               "icon": "6️⃣",
               "mt": "sitta",
               "en": "six"
             },
             {
+              "n": 7,
               "icon": "7️⃣",
               "mt": "sebgħa",
               "en": "seven"
             },
             {
+              "n": 8,
               "icon": "8️⃣",
               "mt": "tmienja",
               "en": "eight"
             },
             {
+              "n": 9,
               "icon": "9️⃣",
               "mt": "disgħa",
               "en": "nine"
             },
             {
+              "n": 10,
               "icon": "🔟",
               "mt": "għaxra",
               "en": "ten"
             },
             {
+              "n": 11,
               "icon": "🔢",
               "mt": "ħdax",
               "en": "eleven"
             },
             {
+              "n": 12,
               "icon": "🔢",
               "mt": "tnax",
               "en": "twelve"
             },
             {
+              "n": 13,
               "icon": "🔢",
               "mt": "tlettax",
               "en": "thirteen"
             },
             {
+              "n": 14,
               "icon": "🔢",
               "mt": "erbatax",
               "en": "fourteen"
             },
             {
+              "n": 15,
               "icon": "🔢",
               "mt": "ħmistax",
               "en": "fifteen"
             },
             {
+              "n": 16,
               "icon": "🔢",
               "mt": "sittax",
               "en": "sixteen"
             },
             {
+              "n": 17,
               "icon": "🔢",
               "mt": "sbatax",
               "en": "seventeen"
             },
             {
+              "n": 18,
               "icon": "🔢",
               "mt": "tmintax",
               "en": "eighteen"
             },
             {
+              "n": 19,
               "icon": "🔢",
               "mt": "dsatax",
               "en": "nineteen"
             },
             {
+              "n": 20,
               "icon": "🔢",
               "mt": "għoxrin",
               "en": "twenty"
             },
             {
+              "n": 21,
               "icon": "🔢",
               "mt": "wieħed u għoxrin",
               "en": "twenty-one"
             },
             {
+              "n": 22,
               "icon": "🔢",
               "mt": "tnejn u għoxrin",
               "en": "twenty-two"
             },
             {
+              "n": 23,
               "icon": "🔢",
               "mt": "tlieta u għoxrin",
               "en": "twenty-three"
             },
             {
+              "n": 24,
               "icon": "🔢",
               "mt": "erbgħa u għoxrin",
               "en": "twenty-four"
             },
             {
+              "n": 25,
               "icon": "🔢",
               "mt": "ħamsa u għoxrin",
               "en": "twenty-five"
             },
             {
+              "n": 26,
               "icon": "🔢",
               "mt": "sitta u għoxrin",
               "en": "twenty-six"
             },
             {
+              "n": 27,
               "icon": "🔢",
               "mt": "sebgħa u għoxrin",
               "en": "twenty-seven"
             },
             {
+              "n": 28,
               "icon": "🔢",
               "mt": "tmienja u għoxrin",
               "en": "twenty-eight"
             },
             {
+              "n": 29,
               "icon": "🔢",
               "mt": "disgħa u għoxrin",
               "en": "twenty-nine"
             },
             {
+              "n": 30,
               "icon": "🔢",
               "mt": "tletin",
               "en": "thirty"
@@ -731,36 +769,43 @@
               "en": "Third"
             },
             {
+              "n": "4th",
               "icon": "4️⃣",
               "mt": "Ir-raba'",
               "en": "Fourth"
             },
             {
+              "n": "5th",
               "icon": "5️⃣",
               "mt": "Il-ħames",
               "en": "Fifth"
             },
             {
+              "n": "6th",
               "icon": "6️⃣",
               "mt": "Is-sitt",
               "en": "Sixth"
             },
             {
+              "n": "7th",
               "icon": "7️⃣",
               "mt": "Is-seba'",
               "en": "Seventh"
             },
             {
+              "n": "8th",
               "icon": "8️⃣",
               "mt": "It-tmien",
               "en": "Eighth"
             },
             {
+              "n": "9th",
               "icon": "9️⃣",
               "mt": "Id-disa'",
               "en": "Ninth"
             },
             {
+              "n": "10th",
               "icon": "🔟",
               "mt": "L-għaxar",
               "en": "Tenth"
@@ -772,41 +817,49 @@
           "icon": "💯",
           "items": [
             {
+              "n": 0,
               "icon": "0️⃣",
               "mt": "żero",
               "en": "zero"
             },
             {
+              "n": 40,
               "icon": "🔢",
               "mt": "erbgħin",
               "en": "forty"
             },
             {
+              "n": 50,
               "icon": "🔢",
               "mt": "ħamsin",
               "en": "fifty"
             },
             {
+              "n": 60,
               "icon": "🔢",
               "mt": "sittin",
               "en": "sixty"
             },
             {
+              "n": 70,
               "icon": "🔢",
               "mt": "sebgħin",
               "en": "seventy"
             },
             {
+              "n": 80,
               "icon": "🔢",
               "mt": "tmenin",
               "en": "eighty"
             },
             {
+              "n": 90,
               "icon": "🔢",
               "mt": "disgħin",
               "en": "ninety"
             },
             {
+              "n": 100,
               "icon": "💯",
               "mt": "mija",
               "en": "one hundred"

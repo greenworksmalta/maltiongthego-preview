@@ -306,41 +306,49 @@
       "intro": "Las decenas, más el cero y el cien. Para contar los números intermedios, di primero la unidad, luego 'u' (y), y después la decena: wieħed u ħamsin (51), tnejn u ħamsin (52), tlieta u sittin (63).",
       "items": [
         {
+          "n": 0,
           "mt": "żero",
           "en": "cero",
           "icon": "0️⃣"
         },
         {
+          "n": 40,
           "mt": "erbgħin",
           "en": "cuarenta",
           "icon": "🔢"
         },
         {
+          "n": 50,
           "mt": "ħamsin",
           "en": "cincuenta",
           "icon": "🔢"
         },
         {
+          "n": 60,
           "mt": "sittin",
           "en": "sesenta",
           "icon": "🔢"
         },
         {
+          "n": 70,
           "mt": "sebgħin",
           "en": "setenta",
           "icon": "🔢"
         },
         {
+          "n": 80,
           "mt": "tmenin",
           "en": "ochenta",
           "icon": "🔢"
         },
         {
+          "n": 90,
           "mt": "disgħin",
           "en": "noventa",
           "icon": "🔢"
         },
         {
+          "n": 100,
           "mt": "mija",
           "en": "cien",
           "icon": "💯"
@@ -549,151 +557,181 @@
           "title": "Números del 1 al 30",
           "items": [
             {
+              "n": 1,
               "mt": "wieħed",
               "en": "uno",
               "icon": "1️⃣"
             },
             {
+              "n": 2,
               "mt": "tnejn",
               "en": "dos",
               "icon": "2️⃣"
             },
             {
+              "n": 3,
               "mt": "tlieta",
               "en": "tres",
               "icon": "3️⃣"
             },
             {
+              "n": 4,
               "mt": "erbgħa",
               "en": "cuatro",
               "icon": "4️⃣"
             },
             {
+              "n": 5,
               "mt": "ħamsa",
               "en": "cinco",
               "icon": "5️⃣"
             },
             {
+              "n": 6,
               "mt": "sitta",
               "en": "seis",
               "icon": "6️⃣"
             },
             {
+              "n": 7,
               "mt": "sebgħa",
               "en": "siete",
               "icon": "7️⃣"
             },
             {
+              "n": 8,
               "mt": "tmienja",
               "en": "ocho",
               "icon": "8️⃣"
             },
             {
+              "n": 9,
               "mt": "disgħa",
               "en": "nueve",
               "icon": "9️⃣"
             },
             {
+              "n": 10,
               "mt": "għaxra",
               "en": "diez",
               "icon": "🔟"
             },
             {
+              "n": 11,
               "mt": "ħdax",
               "en": "once",
               "icon": "🔢"
             },
             {
+              "n": 12,
               "mt": "tnax",
               "en": "doce",
               "icon": "🔢"
             },
             {
+              "n": 13,
               "mt": "tlettax",
               "en": "trece",
               "icon": "🔢"
             },
             {
+              "n": 14,
               "mt": "erbatax",
               "en": "catorce",
               "icon": "🔢"
             },
             {
+              "n": 15,
               "mt": "ħmistax",
               "en": "quince",
               "icon": "🔢"
             },
             {
+              "n": 16,
               "mt": "sittax",
               "en": "dieciséis",
               "icon": "🔢"
             },
             {
+              "n": 17,
               "mt": "sbatax",
               "en": "diecisiete",
               "icon": "🔢"
             },
             {
+              "n": 18,
               "mt": "tmintax",
               "en": "dieciocho",
               "icon": "🔢"
             },
             {
+              "n": 19,
               "mt": "dsatax",
               "en": "diecinueve",
               "icon": "🔢"
             },
             {
+              "n": 20,
               "mt": "għoxrin",
               "en": "veinte",
               "icon": "🔢"
             },
             {
+              "n": 21,
               "mt": "wieħed u għoxrin",
               "en": "veintiuno",
               "icon": "🔢"
             },
             {
+              "n": 22,
               "mt": "tnejn u għoxrin",
               "en": "veintidós",
               "icon": "🔢"
             },
             {
+              "n": 23,
               "mt": "tlieta u għoxrin",
               "en": "veintitrés",
               "icon": "🔢"
             },
             {
+              "n": 24,
               "mt": "erbgħa u għoxrin",
               "en": "veinticuatro",
               "icon": "🔢"
             },
             {
+              "n": 25,
               "mt": "ħamsa u għoxrin",
               "en": "veinticinco",
               "icon": "🔢"
             },
             {
+              "n": 26,
               "mt": "sitta u għoxrin",
               "en": "veintiséis",
               "icon": "🔢"
             },
             {
+              "n": 27,
               "mt": "sebgħa u għoxrin",
               "en": "veintisiete",
               "icon": "🔢"
             },
             {
+              "n": 28,
               "mt": "tmienja u għoxrin",
               "en": "veintiocho",
               "icon": "🔢"
             },
             {
+              "n": 29,
               "mt": "disgħa u għoxrin",
               "en": "veintinueve",
               "icon": "🔢"
             },
             {
+              "n": 30,
               "mt": "tletin",
               "en": "treinta",
               "icon": "🔢"
@@ -720,36 +758,43 @@
               "icon": "🥉"
             },
             {
+              "n": "4th",
               "mt": "Ir-raba'",
               "en": "Cuarto",
               "icon": "4️⃣"
             },
             {
+              "n": "5th",
               "mt": "Il-ħames",
               "en": "Quinto",
               "icon": "5️⃣"
             },
             {
+              "n": "6th",
               "mt": "Is-sitt",
               "en": "Sexto",
               "icon": "6️⃣"
             },
             {
+              "n": "7th",
               "mt": "Is-seba'",
               "en": "Séptimo",
               "icon": "7️⃣"
             },
             {
+              "n": "8th",
               "mt": "It-tmien",
               "en": "Octavo",
               "icon": "8️⃣"
             },
             {
+              "n": "9th",
               "mt": "Id-disa'",
               "en": "Noveno",
               "icon": "9️⃣"
             },
             {
+              "n": "10th",
               "mt": "L-għaxar",
               "en": "Décimo",
               "icon": "🔟"
@@ -761,41 +806,49 @@
           "title": "Decenas y cien",
           "items": [
             {
+              "n": 0,
               "mt": "żero",
               "en": "cero",
               "icon": "0️⃣"
             },
             {
+              "n": 40,
               "mt": "erbgħin",
               "en": "cuarenta",
               "icon": "🔢"
             },
             {
+              "n": 50,
               "mt": "ħamsin",
               "en": "cincuenta",
               "icon": "🔢"
             },
             {
+              "n": 60,
               "mt": "sittin",
               "en": "sesenta",
               "icon": "🔢"
             },
             {
+              "n": 70,
               "mt": "sebgħin",
               "en": "setenta",
               "icon": "🔢"
             },
             {
+              "n": 80,
               "mt": "tmenin",
               "en": "ochenta",
               "icon": "🔢"
             },
             {
+              "n": 90,
               "mt": "disgħin",
               "en": "noventa",
               "icon": "🔢"
             },
             {
+              "n": 100,
               "mt": "mija",
               "en": "cien",
               "icon": "💯"
