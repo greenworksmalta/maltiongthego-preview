@@ -20,7 +20,7 @@ const VERSION = "1.3.0";
 // BUILD changes on EVERY content/code push (VERSION stays pinned to the native
 // release). The footer shows it so you can confirm at a glance you're on the
 // latest local/preview build — match it against the sw.js CACHE_NAME suffix.
-const BUILD = "dev1216085319";
+const BUILD = "dev1216085530";
 // Bump ONLY when audio clips are regenerated (re-voiced). Audio filenames are
 // sha1(mt) so a re-voiced clip keeps its name; without a changing query the
 // browser/SW serve the OLD cached audio. play() busts on this.
@@ -4285,7 +4285,7 @@ const STEP_COUNTS = {
   "demonstratives:rules": s => s.rules.length,
   "demonstratives:ex2": s => Math.ceil(s.exercises.find(e=>e.id==="ex2").items.length/6), // bucket-sort rounds
   "demonstratives:ex3": s => Math.ceil(s.exercises.find(e=>e.id==="ex3").items.length/6),
-  "syllables:card": s => Math.min(12, s.items.length),
+  "syllables:card": s => vocabScreens(syllableSec(s)).length,
   // Lesson 4
   "family:flash": s => vocabScreens(s).length,
   "family:plurals": s => Math.min(8, s.plurals.length),
@@ -5114,31 +5114,15 @@ STEP_RENDERERS["demonstratives:rules"] = (root, sec, idx, onNext) => {
 STEP_RENDERERS["demonstratives:ex2"] = makeBucketSortStep("ex2", {sayAnswerWord:true});
 STEP_RENDERERS["demonstratives:ex3"] = makeBucketSortStep("ex3", {sayAnswerWord:true});
 
-STEP_RENDERERS["syllables:card"] = (root, sec, idx, onNext) => {
-  if(idx===0 && (sec.intro || (sec.facts && sec.facts.length))){
-    const head = el("div","card");
-    if(sec.subtitle) head.appendChild(el("h3","",sec.subtitle));
-    if(sec.intro) head.appendChild(el("p","",sec.intro));
-    (sec.facts||[]).forEach(f => head.appendChild(el("p","muted","• "+f)));
-    root.appendChild(head);
-  }
-  const item = sec.items[idx];
-  const card = el("div","card syllable-card");
-  card.appendChild(el("div","word", item.word));
-  // Show the syllable split right away — tapping to reveal was confusing.
-  // The audio button + the card itself both replay the word.
-  const split = el("div","split", item.syllables || item.word);
-  card.appendChild(split);
-  card.appendChild(audioBtn(item.word, {size:"lg"}));
-  card.addEventListener("click", e=>{
-    if(e.target.tagName==="BUTTON") return;
-    play(item.word);
-  });
-  root.appendChild(card);
-  root.appendChild(el("p","muted center", (idx+1)+" / "+Math.min(12,sec.items.length)));
-  root.appendChild(nextBtn("Next →", onNext));
-  setTimeout(()=>play(item.word), 250);
-};
+// Syllables as colour cards, two screens (Dorothy 16 Dec 2026): the tile shows
+// how many beats the word has, the second line shows the split (kel-ma).
+function syllableSec(sec){
+  return Object.assign({}, sec, { items: (sec.items || []).map(it => {
+    const split = it.syllables || it.word;
+    return { mt: it.word, en: split, n: split.split("-").length };
+  }) });
+}
+STEP_RENDERERS["syllables:card"] = (root, sec, idx, onNext) => renderSplitVocab(root, syllableSec(sec), idx, onNext);
 
 /* ============================================================
    Lesson 4 renderers
