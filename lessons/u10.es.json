@@ -443,6 +443,7 @@
             {
               "mt": "Siġġu",
               "en": "silla",
+              "iconImg": "siggu.jpg",
               "icon": "🪑"
             },
             {
@@ -1080,6 +1081,7 @@
             {
               "mt": "Siġġu",
               "en": "silla",
+              "iconImg": "siggu.jpg",
               "icon": "🪑"
             }
           ]
