@@ -13,81 +13,97 @@
       "vocab": [
         {
           "icon": "☀️",
+          "screen": "Saludos, despedidas y gracias",
           "mt": "Bonġu",
           "en": "Buenos días"
         },
         {
           "icon": "🌙",
+          "screen": "Saludos, despedidas y gracias",
           "mt": "Bonswa",
           "en": "Buenas tardes"
         },
         {
           "icon": "🥂",
+          "screen": "Saludos, despedidas y gracias",
           "mt": "Saħħa",
           "en": "Salud / Adiós"
         },
         {
           "icon": "👋",
+          "screen": "Saludos, despedidas y gracias",
           "mt": "Ċaw",
           "en": "Chao (informal)"
         },
         {
           "icon": "🙏",
+          "screen": "Saludos, despedidas y gracias",
           "mt": "Grazzi",
           "en": "Gracias"
         },
         {
           "icon": "🤗",
+          "screen": "Saludos, despedidas y gracias",
           "mt": "Grazzi ħafna",
           "en": "Muchas gracias"
         },
         {
           "icon": "🫶",
+          "screen": "Por favor, perdón, sí y no",
           "mt": "Jekk jogħġbok",
           "en": "Por favor"
         },
         {
           "icon": "🙇",
+          "screen": "Por favor, perdón, sí y no",
           "mt": "Skużani",
           "en": "Disculpa / Perdón"
         },
         {
           "icon": "👌",
+          "screen": "Por favor, perdón, sí y no",
           "mt": "Mhux problema",
           "en": "No hay problema"
         },
         {
           "icon": "🌞",
+          "screen": "Saludos, despedidas y gracias",
           "mt": "Il-ġurnata t-tajba",
           "en": "Que tengas un buen día"
         },
         {
           "icon": "👏",
+          "screen": "Por favor, perdón, sí y no",
           "mt": "Prosit",
           "en": "¡Bien hecho!"
         },
         {
           "icon": "✅",
+          "screen": "Por favor, perdón, sí y no",
           "mt": "Iva",
           "en": "Sí"
         },
         {
           "icon": "❌",
+          "screen": "Por favor, perdón, sí y no",
           "mt": "Le",
           "en": "No"
         },
         {
           "icon": "👍",
+          "screen": "Por favor, perdón, sí y no",
           "mt": "Tajba",
           "en": "Bien (femenino)"
         },
         {
           "icon": "👍",
+          "screen": "Por favor, perdón, sí y no",
           "mt": "Tajjeb",
           "en": "Bien (masculino)"
         },
         {
           "icon": "💯",
+          "screen": "Por favor, perdón, sí y no",
           "mt": "Ferm",
           "en": "Muy"
         }
@@ -208,81 +224,97 @@
       "vocab": [
         {
           "icon": "🙋",
+          "screen": "Pedir",
           "mt": "Nixtieq",
           "en": "Quisiera"
         },
         {
           "icon": "☕",
+          "screen": "Pedir",
           "mt": "Kapuċċino",
           "en": "Capuchino"
         },
         {
           "icon": "☕",
+          "screen": "Pedir",
           "mt": "Kapuċċino biz-zokkor",
           "en": "Capuchino con azúcar"
         },
         {
           "icon": "🍵",
+          "screen": "Pedir",
           "mt": "Te",
           "en": "Té"
         },
         {
           "icon": "🍋",
+          "screen": "Pedir",
           "mt": "Te bil-lumi",
           "en": "Té con limón"
         },
         {
           "icon": "💧",
+          "screen": "Pedir",
           "mt": "Ilma",
           "en": "Agua"
         },
         {
           "icon": "🍺",
+          "screen": "Pedir",
           "mt": "Birra",
           "en": "Cerveza"
         },
         {
           "icon": "🫧",
+          "screen": "Pedir",
           "mt": "Ilma tal-gass",
           "en": "Agua con gas"
         },
         {
           "icon": "🥟",
+          "screen": "Pedir",
           "mt": "Pastizz",
           "en": "Hojaldre maltés salado (relleno de ricota o chícharos)"
         },
         {
           "icon": "🏷️",
+          "screen": "Pagar",
           "mt": "Kemm jiswa?",
           "en": "¿Cuánto cuesta?"
         },
         {
           "icon": "🪙",
+          "screen": "Pagar",
           "mt": "Żewġ ewro",
           "en": "Dos euros"
         },
         {
           "icon": "💵",
+          "screen": "Pagar",
           "mt": "Bil-flus",
           "en": "En efectivo"
         },
         {
           "icon": "💳",
+          "screen": "Pagar",
           "mt": "Bil-karta tal-kreditu",
           "en": "Con tarjeta de crédito"
         },
         {
           "icon": "🛎️",
+          "screen": "Pagar",
           "mt": "Trid xi ħaġa oħra?",
           "en": "¿Quieres algo más?"
         },
         {
           "icon": "✋",
+          "screen": "Pagar",
           "mt": "Le grazzi, biżżejjed",
           "en": "No gracias, eso es todo"
         },
         {
           "icon": "👍",
+          "screen": "Pagar",
           "mt": "Iva, jekk jogħġbok",
           "en": "Sí, por favor"
         }
@@ -415,71 +447,85 @@
       "vocab": [
         {
           "icon": "🤐",
+          "screen": "Hablar un poco de maltés",
           "mt": "Ma nitkellimx bil-Malti",
           "en": "No hablo maltés"
         },
         {
           "icon": "🤏",
+          "screen": "Hablar un poco de maltés",
           "mt": "Nitkellem ftit Malti",
           "en": "Hablo un poco de maltés"
         },
         {
           "icon": "📚",
+          "screen": "Hablar un poco de maltés",
           "mt": "Qed nitgħallem il-Malti",
           "en": "Estoy aprendiendo maltés"
         },
         {
           "icon": "🤷",
+          "screen": "Hablar un poco de maltés",
           "mt": "Ma nifhimx",
           "en": "No entiendo"
         },
         {
           "icon": "🔁",
+          "screen": "Hablar un poco de maltés",
           "mt": "Tista' tirrepeti?",
           "en": "¿Puedes repetir?"
         },
         {
           "icon": "🐢",
+          "screen": "Hablar un poco de maltés",
           "mt": "Bil-mod, jekk jogħġbok",
           "en": "Despacio, por favor"
         },
         {
           "icon": "😕",
+          "screen": "Hablar un poco de maltés",
           "mt": "Skużi, ma fhimtx",
           "en": "Perdón, no entendí"
         },
         {
           "icon": "✍️",
+          "screen": "Pedir ayuda",
           "mt": "Tista' tiktibha?",
           "en": "¿Puedes escribirlo?"
         },
         {
           "icon": "🤝",
+          "screen": "Pedir ayuda",
           "mt": "Tista' tgħinni?",
           "en": "¿Puedes ayudarme?"
         },
         {
           "icon": "🗣️",
+          "screen": "Pedir ayuda",
           "mt": "Kif tgħidha bil-Malti?",
           "en": "¿Cómo se dice en maltés?"
         },
         {
           "icon": "🤔",
+          "screen": "Pedir ayuda",
           "mt": "X'jiġifieri?",
           "en": "¿Qué significa?"
         },
         {
           "icon": "💼",
+          "screen": "Pedir ayuda",
           "mt": "Naħdem hawn",
           "en": "Trabajo aquí"
         },
         {
           "icon": "🌍",
+          "screen": "Pedir ayuda",
           "mt": "Jien barrani",
           "en": "Soy extranjero"
         },
         {
           "icon": "🇬🇧",
+          "screen": "Pedir ayuda",
           "mt": "Titkellem bl-Ingliż?",
           "en": "¿Hablas inglés?"
         }

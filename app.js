@@ -20,7 +20,7 @@ const VERSION = "1.3.0";
 // BUILD changes on EVERY content/code push (VERSION stays pinned to the native
 // release). The footer shows it so you can confirm at a glance you're on the
 // latest local/preview build — match it against the sw.js CACHE_NAME suffix.
-const BUILD = "dev1216073212";
+const BUILD = "dev1216075738";
 // Bump ONLY when audio clips are regenerated (re-voiced). Audio filenames are
 // sha1(mt) so a re-voiced clip keeps its name; without a changing query the
 // browser/SW serve the OLD cached audio. play() busts on this.
@@ -1032,6 +1032,29 @@ function fillIcon(box, item){
   box.textContent = "";
   box.appendChild(img);
 }
+// A word list can be split over a few screens: each word names its screen in
+// "screen" (Dorothy 16 Dec 2026, the Welcome lessons: two screens per topic).
+// App versions before this ignore the field and show the flat list.
+function vocabScreens(sec){
+  const list = Array.isArray(sec.vocab) ? sec.vocab : (Array.isArray(sec.items) ? sec.items : []);
+  const names = [];
+  list.forEach(v => { if(v.screen && !names.includes(v.screen)) names.push(v.screen); });
+  return names.length > 1 ? names : [null];
+}
+function renderSplitVocab(root, sec, idx, onNext){
+  const names = vocabScreens(sec);
+  if(names.length < 2) return renderVocabScreen(root, sec, onNext);
+  const i = Math.min(Math.max(idx|0, 0), names.length - 1);
+  const field = Array.isArray(sec.vocab) ? "vocab" : "items";
+  const part = Object.assign({}, sec, {
+    subtitle: names[i] + " (" + (i+1) + "/" + names.length + ")",
+    intro: i === 0 ? sec.intro : null,
+    facts: i === 0 ? sec.facts : null,
+    _moreScreens: i < names.length - 1,
+  });
+  part[field] = sec[field].filter(v => v.screen === names[i]);
+  renderVocabScreen(root, part, onNext);
+}
 // Single-screen vocab: flip-cards (tap to reveal meaning) + hands-free auto-play.
 function renderVocabScreen(root, sec, onNext){
   // Title row: section title (and subtitle) on the left, Play all on the right,
@@ -1157,7 +1180,7 @@ function renderVocabScreen(root, sec, onNext){
   const flat = Array.isArray(sec.items) ? sec.items : (Array.isArray(sec.vocab) ? sec.vocab : null);
   if(flat && flat.length) renderGroup(null, null, flat);
   (sec.groups||[]).forEach(g => renderGroup(g.title, g.icon, g.items || []));
-  root.appendChild(nextBtn("Done →", onNext));
+  root.appendChild(nextBtn(sec._moreScreens ? "Next →" : "Done →", onNext));
 }
 // Collect every `mt` string in a lesson object (vocab / dialogues / exercises).
 function collectMt(node, out){
@@ -4272,10 +4295,10 @@ const STEP_COUNTS = {
   "time:patterns": s => s.patterns.length,
   "time:ex8": s => s.exercises[0].items.length,
   // Extras — all four sections use the same vocab+dialogue pattern as 'weekend'
-  "polite:flash": s => 1, "polite:dialogue": s => 1,
-  "cafe:flash": s => 1, "cafe:dialogue": s => 1,
-  "work:flash": s => 1, "work:dialogue": s => 1,
-  "shopping:flash": s => 1, "shopping:dialogue": s => 1,
+  "polite:flash": s => vocabScreens(s).length, "polite:dialogue": s => 1,
+  "cafe:flash": s => vocabScreens(s).length, "cafe:dialogue": s => 1,
+  "work:flash": s => vocabScreens(s).length, "work:dialogue": s => 1,
+  "shopping:flash": s => vocabScreens(s).length, "shopping:dialogue": s => 1,
   // Study aids
   "vocabulary:list": s => 1,
   "grammarwelcome:rules": s => s.rules.length,
@@ -5934,7 +5957,7 @@ STEP_RENDERERS["time:ex8"] = makeSentenceMcStep("ex8", {noPromptAudio: true});
 // All four sections: every word on ONE screen as colour cards (Dorothy 16 Dec
 // 2026, was one screen per word), then the same dialogue as 'weekend'.
 ["polite", "cafe", "work", "shopping"].forEach(sid => {
-  STEP_RENDERERS[sid+":flash"] = (root, sec, idx, onNext) => renderVocabScreen(root, sec, onNext);
+  STEP_RENDERERS[sid+":flash"] = renderSplitVocab;
   STEP_RENDERERS[sid+":dialogue"] = STEP_RENDERERS["weekend:dialogue"];
 });
 
