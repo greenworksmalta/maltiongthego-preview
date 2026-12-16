@@ -20,7 +20,7 @@ const VERSION = "1.3.0";
 // BUILD changes on EVERY content/code push (VERSION stays pinned to the native
 // release). The footer shows it so you can confirm at a glance you're on the
 // latest local/preview build — match it against the sw.js CACHE_NAME suffix.
-const BUILD = "dev1216080414";
+const BUILD = "dev1216080707";
 // Bump ONLY when audio clips are regenerated (re-voiced). Audio filenames are
 // sha1(mt) so a re-voiced clip keeps its name; without a changing query the
 // browser/SW serve the OLD cached audio. play() busts on this.
@@ -4236,7 +4236,7 @@ const STEP_COUNTS = {
   "adjectives:pair": s => s.pairs.length,
   "numbers:flash": s => 1,
   "numbers:ordinals": s => s.ordinals.length,
-  "months:flash": s => s.items.length,
+  "months:flash": s => vocabScreens(s).length,
   "months:match": s => Math.min(6, s.items.length),   // listen & pick rounds
   // Lesson 3
   "pronouns:flash": s => s.items.length,
@@ -5010,12 +5010,9 @@ STEP_RENDERERS["numbers:ordinals"] = (root, sec, idx, onNext) => {
   root.appendChild(nextBtn("Next →", onNext));
 };
 
-STEP_RENDERERS["months:flash"] = (root, sec, idx, onNext) => {
-  const item = sec.items[idx];
-  root.appendChild(renderFlash(item.mt, item.en, `Month ${idx+1} of ${sec.items.length}`));
-  setTimeout(()=>play(item.mt), 250);
-  root.appendChild(nextBtn("Next →", onNext));
-};
+// Months: colour cards with a line on life in Malta that month, two screens
+// (Dorothy 16 Dec 2026, was one screen per month).
+STEP_RENDERERS["months:flash"] = renderSplitVocab;
 STEP_RENDERERS["months:match"] = makeListenStep("items");  // listen & pick (replaces 'qabbel'-style match)
 
 /* ============================================================

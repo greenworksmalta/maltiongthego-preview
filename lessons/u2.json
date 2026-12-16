@@ -432,64 +432,88 @@
       "intro": "The twelve months of the year.",
       "items": [
         {
-          "icon": "❄️",
+          "icon": "🌧️",
+          "screen": "January to June",
           "mt": "Jannar",
-          "en": "January"
+          "en": "January",
+          "note": "Mild and rainy, around 15°C. Shops have their January sales and the island is quiet."
         },
         {
-          "icon": "💝",
+          "icon": "🎭",
+          "screen": "January to June",
           "mt": "Frar",
-          "en": "February"
-        },
-        {
-          "icon": "🌱",
-          "mt": "Marzu",
-          "en": "March"
-        },
-        {
-          "icon": "🌸",
-          "mt": "April",
-          "en": "April"
+          "en": "February",
+          "note": "10 February is the feast of St Paul's Shipwreck, and Carnival fills Valletta and Nadur with floats and costumes."
         },
         {
           "icon": "🌼",
-          "mt": "Mejju",
-          "en": "May"
+          "screen": "January to June",
+          "mt": "Marzu",
+          "en": "March",
+          "note": "Spring arrives and the countryside turns green and yellow. 19 March (St Joseph) and 31 March (Freedom Day) are public holidays."
+        },
+        {
+          "icon": "🐣",
+          "screen": "January to June",
+          "mt": "April",
+          "en": "April",
+          "note": "Usually Easter: Good Friday processions in many towns, and figolli, almond-filled Easter biscuits, in every shop."
         },
         {
           "icon": "☀️",
-          "mt": "Ġunju",
-          "en": "June"
+          "screen": "January to June",
+          "mt": "Mejju",
+          "en": "May",
+          "note": "Warm sunny days, around 22°C, perfect for walks before the summer heat. 1 May is Workers' Day, a public holiday."
         },
         {
-          "icon": "🌊",
-          "mt": "Lulju",
-          "en": "July"
+          "icon": "🎆",
+          "screen": "January to June",
+          "mt": "Ġunju",
+          "en": "June",
+          "note": "Village feasts begin, with fireworks, band marches and decorated streets. 7 June (Sette Giugno) and 29 June (Mnarja) are public holidays."
         },
         {
           "icon": "🏖️",
+          "screen": "July to December",
+          "mt": "Lulju",
+          "en": "July",
+          "note": "Hot and dry, around 30°C. Everyone heads to the beach, and the Malta Jazz Festival plays in Valletta."
+        },
+        {
+          "icon": "🌡️",
+          "screen": "July to December",
           "mt": "Awwissu",
-          "en": "August"
+          "en": "August",
+          "note": "The hottest month. Many locals take their holidays, and 15 August (Santa Marija) brings feasts in many villages."
         },
         {
-          "icon": "🍂",
+          "icon": "⛵",
+          "screen": "July to December",
           "mt": "Settembru",
-          "en": "September"
+          "en": "September",
+          "note": "The sea is at its warmest. 8 September (Victory Day) brings the regatta in the Grand Harbour, and 21 September is Independence Day."
         },
         {
-          "icon": "🎃",
+          "icon": "🎨",
+          "screen": "July to December",
           "mt": "Ottubru",
-          "en": "October"
+          "en": "October",
+          "note": "Notte Bianca fills Valletta with a night of art and music, and the first autumn storms bring welcome rain."
         },
         {
-          "icon": "🍁",
+          "icon": "🍊",
+          "screen": "July to December",
           "mt": "Novembru",
-          "en": "November"
+          "en": "November",
+          "note": "Cooler and greener. Orange and lemon trees fill with fruit, and it's a calm month for exploring the islands."
         },
         {
           "icon": "🎄",
+          "screen": "July to December",
           "mt": "Diċembru",
-          "en": "December"
+          "en": "December",
+          "note": "Cribs and lights fill the villages. 8 December, 13 December (Republic Day) and 25 December are public holidays."
         }
       ]
     },
@@ -927,57 +951,57 @@
           "icon": "📅",
           "items": [
             {
-              "icon": "❄️",
+              "icon": "🌧️",
               "mt": "Jannar",
               "en": "January"
             },
             {
-              "icon": "💝",
+              "icon": "🎭",
               "mt": "Frar",
               "en": "February"
             },
             {
-              "icon": "🌱",
+              "icon": "🌼",
               "mt": "Marzu",
               "en": "March"
             },
             {
-              "icon": "🌸",
+              "icon": "🐣",
               "mt": "April",
               "en": "April"
             },
             {
-              "icon": "🌼",
+              "icon": "☀️",
               "mt": "Mejju",
               "en": "May"
             },
             {
-              "icon": "☀️",
+              "icon": "🎆",
               "mt": "Ġunju",
               "en": "June"
             },
             {
-              "icon": "🌊",
+              "icon": "🏖️",
               "mt": "Lulju",
               "en": "July"
             },
             {
-              "icon": "🏖️",
+              "icon": "🌡️",
               "mt": "Awwissu",
               "en": "August"
             },
             {
-              "icon": "🍂",
+              "icon": "⛵",
               "mt": "Settembru",
               "en": "September"
             },
             {
-              "icon": "🎃",
+              "icon": "🎨",
               "mt": "Ottubru",
               "en": "October"
             },
             {
-              "icon": "🍁",
+              "icon": "🍊",
               "mt": "Novembru",
               "en": "November"
             },

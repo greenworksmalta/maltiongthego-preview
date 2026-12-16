@@ -422,63 +422,87 @@
       "intro": "Los doce meses del año.",
       "items": [
         {
+          "screen": "De enero a junio",
           "mt": "Jannar",
           "en": "enero",
-          "icon": "❄️"
+          "note": "Suave y lluvioso, unos 15 °C. Las tiendas tienen rebajas de enero y la isla está tranquila.",
+          "icon": "🌧️"
         },
         {
+          "screen": "De enero a junio",
           "mt": "Frar",
           "en": "febrero",
-          "icon": "💝"
+          "note": "El 10 de febrero es la fiesta del Naufragio de San Pablo, y el Carnaval llena La Valeta y Nadur de carrozas y disfraces.",
+          "icon": "🎭"
         },
         {
+          "screen": "De enero a junio",
           "mt": "Marzu",
           "en": "marzo",
-          "icon": "🌱"
-        },
-        {
-          "mt": "April",
-          "en": "abril",
-          "icon": "🌸"
-        },
-        {
-          "mt": "Mejju",
-          "en": "mayo",
+          "note": "Llega la primavera y el campo se vuelve verde y amarillo. El 19 de marzo (San José) y el 31 de marzo (Día de la Libertad) son festivos.",
           "icon": "🌼"
         },
         {
-          "mt": "Ġunju",
-          "en": "junio",
+          "screen": "De enero a junio",
+          "mt": "April",
+          "en": "abril",
+          "note": "Normalmente es Semana Santa: procesiones de Viernes Santo en muchos pueblos y figolli, galletas de Pascua rellenas de almendra, en todas las tiendas.",
+          "icon": "🐣"
+        },
+        {
+          "screen": "De enero a junio",
+          "mt": "Mejju",
+          "en": "mayo",
+          "note": "Días cálidos y soleados, unos 22 °C, perfectos para pasear antes del calor. El 1 de mayo es el Día del Trabajador, festivo.",
           "icon": "☀️"
         },
         {
-          "mt": "Lulju",
-          "en": "julio",
-          "icon": "🌊"
+          "screen": "De enero a junio",
+          "mt": "Ġunju",
+          "en": "junio",
+          "note": "Empiezan las fiestas de los pueblos, con fuegos artificiales, bandas y calles decoradas. El 7 de junio (Sette Giugno) y el 29 de junio (Mnarja) son festivos.",
+          "icon": "🎆"
         },
         {
-          "mt": "Awwissu",
-          "en": "agosto",
+          "screen": "De julio a diciembre",
+          "mt": "Lulju",
+          "en": "julio",
+          "note": "Caluroso y seco, unos 30 °C. Todo el mundo va a la playa y el Malta Jazz Festival suena en La Valeta.",
           "icon": "🏖️"
         },
         {
+          "screen": "De julio a diciembre",
+          "mt": "Awwissu",
+          "en": "agosto",
+          "note": "El mes más caluroso. Muchos malteses se van de vacaciones, y el 15 de agosto (Santa Marija) hay fiestas en muchos pueblos.",
+          "icon": "🌡️"
+        },
+        {
+          "screen": "De julio a diciembre",
           "mt": "Settembru",
           "en": "septiembre",
-          "icon": "🍂"
+          "note": "El mar está más cálido que nunca. El 8 de septiembre (Día de la Victoria) hay regata en el Gran Puerto, y el 21 de septiembre es el Día de la Independencia.",
+          "icon": "⛵"
         },
         {
+          "screen": "De julio a diciembre",
           "mt": "Ottubru",
           "en": "octubre",
-          "icon": "🎃"
+          "note": "La Notte Bianca llena La Valeta de arte y música durante una noche, y llegan las primeras tormentas de otoño.",
+          "icon": "🎨"
         },
         {
+          "screen": "De julio a diciembre",
           "mt": "Novembru",
           "en": "noviembre",
-          "icon": "🍁"
+          "note": "Más fresco y más verde. Los naranjos y limoneros se llenan de fruta, y es un mes tranquilo para recorrer las islas.",
+          "icon": "🍊"
         },
         {
+          "screen": "De julio a diciembre",
           "mt": "Diċembru",
           "en": "diciembre",
+          "note": "Belenes y luces llenan los pueblos. El 8 de diciembre, el 13 de diciembre (Día de la República) y el 25 de diciembre son festivos.",
           "icon": "🎄"
         }
       ]
@@ -918,57 +942,57 @@
             {
               "mt": "Jannar",
               "en": "enero",
-              "icon": "❄️"
+              "icon": "🌧️"
             },
             {
               "mt": "Frar",
               "en": "febrero",
-              "icon": "💝"
+              "icon": "🎭"
             },
             {
               "mt": "Marzu",
               "en": "marzo",
-              "icon": "🌱"
+              "icon": "🌼"
             },
             {
               "mt": "April",
               "en": "abril",
-              "icon": "🌸"
+              "icon": "🐣"
             },
             {
               "mt": "Mejju",
               "en": "mayo",
-              "icon": "🌼"
+              "icon": "☀️"
             },
             {
               "mt": "Ġunju",
               "en": "junio",
-              "icon": "☀️"
+              "icon": "🎆"
             },
             {
               "mt": "Lulju",
               "en": "julio",
-              "icon": "🌊"
+              "icon": "🏖️"
             },
             {
               "mt": "Awwissu",
               "en": "agosto",
-              "icon": "🏖️"
+              "icon": "🌡️"
             },
             {
               "mt": "Settembru",
               "en": "septiembre",
-              "icon": "🍂"
+              "icon": "⛵"
             },
             {
               "mt": "Ottubru",
               "en": "octubre",
-              "icon": "🎃"
+              "icon": "🎨"
             },
             {
               "mt": "Novembru",
               "en": "noviembre",
-              "icon": "🍁"
+              "icon": "🍊"
             },
             {
               "mt": "Diċembru",
