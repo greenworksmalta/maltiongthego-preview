@@ -37,7 +37,7 @@
         {
           "mt": "il-ħaddied",
           "en": "the blacksmith",
-          "icon": "🔨",
+          "icon": "⚒️",
           "note": "Worked iron for tools and things around the house."
         },
         {
@@ -61,7 +61,7 @@
         {
           "mt": "il-ħanut tat-te",
           "en": "the tea shop",
-          "icon": "☕",
+          "icon": "🍵",
           "note": "Somewhere to sit, talk and drink; a social place more than a shop."
         }
       ],
@@ -573,7 +573,7 @@
             {
               "mt": "il-ħaddied",
               "en": "the blacksmith",
-              "icon": "🔨",
+              "icon": "⚒️",
               "note": "Worked iron for tools and things around the house."
             },
             {
@@ -597,7 +597,7 @@
             {
               "mt": "il-ħanut tat-te",
               "en": "the tea shop",
-              "icon": "☕",
+              "icon": "🍵",
               "note": "Somewhere to sit, talk and drink; a social place more than a shop."
             }
           ]

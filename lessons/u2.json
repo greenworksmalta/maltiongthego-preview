@@ -388,7 +388,7 @@
           "en": "cent / cents"
         },
         {
-          "icon": "❓",
+          "icon": "🏷️",
           "mt": "Kemm jiswa?",
           "en": "How much does it cost?"
         },
@@ -418,7 +418,7 @@
           "en": "the phone number"
         },
         {
-          "icon": "❓",
+          "icon": "📱",
           "mt": "X'inhu n-numru tiegħek?",
           "en": "What's your number?"
         }
@@ -910,7 +910,7 @@
               "en": "cent / cents"
             },
             {
-              "icon": "❓",
+              "icon": "🏷️",
               "mt": "Kemm jiswa?",
               "en": "How much does it cost?"
             },
@@ -940,7 +940,7 @@
               "en": "the phone number"
             },
             {
-              "icon": "❓",
+              "icon": "📱",
               "mt": "X'inhu n-numru tiegħek?",
               "en": "What's your number?"
             }

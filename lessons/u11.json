@@ -211,7 +211,7 @@
             },
             {
               "en": "entrance hall",
-              "icon": "🚶",
+              "icon": "🚪",
               "forms": [
                 {
                   "mt": "intrata",
@@ -225,7 +225,7 @@
             },
             {
               "en": "bathroom",
-              "icon": "🚻",
+              "icon": "🛁",
               "forms": [
                 {
                   "mt": "kamra tal-banju",
@@ -253,7 +253,7 @@
             },
             {
               "en": "bedroom",
-              "icon": "💤",
+              "icon": "🛏️",
               "forms": [
                 {
                   "mt": "kamra tas-sodda",
@@ -281,7 +281,7 @@
             },
             {
               "en": "kitchen",
-              "icon": "🥘",
+              "icon": "🍳",
               "forms": [
                 {
                   "mt": "kċina",
@@ -323,7 +323,7 @@
             },
             {
               "en": "living room",
-              "icon": "📺",
+              "icon": "🛋️",
               "forms": [
                 {
                   "mt": "salott",
@@ -1482,12 +1482,12 @@
             {
               "mt": "intrata",
               "en": "entrance hall",
-              "icon": "🚶"
+              "icon": "🚪"
             },
             {
               "mt": "kamra tal-banju",
               "en": "bathroom",
-              "icon": "🚻"
+              "icon": "🛁"
             },
             {
               "mt": "kamra tal-ikel",
@@ -1497,7 +1497,7 @@
             {
               "mt": "kamra tas-sodda",
               "en": "bedroom",
-              "icon": "💤"
+              "icon": "🛏️"
             },
             {
               "mt": "kantina",
@@ -1507,7 +1507,7 @@
             {
               "mt": "kċina",
               "en": "kitchen",
-              "icon": "🥘"
+              "icon": "🍳"
             },
             {
               "mt": "lift",
@@ -1522,7 +1522,7 @@
             {
               "mt": "salott",
               "en": "living room",
-              "icon": "📺"
+              "icon": "🛋️"
             },
             {
               "mt": "taraġ",

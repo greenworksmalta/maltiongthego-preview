@@ -234,7 +234,7 @@
         {
           "mt": "is-sogħla",
           "en": "la tos",
-          "icon": "😶‍🌫️",
+          "icon": "😷",
           "note": "Toser es nisgħol."
         },
         {
@@ -264,13 +264,13 @@
         {
           "mt": "l-ispiżerija",
           "en": "la farmacia",
-          "icon": "💊",
+          "icon": "⚕️",
           "note": "Lleva l- con una i de apoyo. Los domingos abren por turnos entre los pueblos."
         },
         {
           "mt": "il-mediċina",
           "en": "el medicamento",
-          "icon": "🧪",
+          "icon": "💊",
           "note": "En el habla de cada día también se dice duwa."
         },
         {
@@ -743,7 +743,7 @@
             {
               "mt": "is-sogħla",
               "en": "la tos",
-              "icon": "😶‍🌫️",
+              "icon": "😷",
               "note": "Toser es nisgħol."
             },
             {
@@ -773,13 +773,13 @@
             {
               "mt": "l-ispiżerija",
               "en": "la farmacia",
-              "icon": "💊",
+              "icon": "⚕️",
               "note": "Lleva l- con una i de apoyo. Los domingos abren por turnos entre los pueblos."
             },
             {
               "mt": "il-mediċina",
               "en": "el medicamento",
-              "icon": "🧪",
+              "icon": "💊",
               "note": "En el habla de cada día también se dice duwa."
             },
             {

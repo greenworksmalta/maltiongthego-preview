@@ -473,17 +473,17 @@
         {
           "mt": "Iben",
           "en": "Son",
-          "icon": "👶"
+          "icon": "👦"
         },
         {
           "mt": "Bint",
           "en": "Daughter",
-          "icon": "👶"
+          "icon": "👧"
         },
         {
           "mt": "Ulied",
           "en": "Children",
-          "icon": "👧‍👦"
+          "icon": "🧒"
         },
         {
           "mt": "Nannu",
@@ -1129,17 +1129,17 @@
             {
               "mt": "Iben",
               "en": "Son",
-              "icon": "👶"
+              "icon": "👦"
             },
             {
               "mt": "Bint",
               "en": "Daughter",
-              "icon": "👶"
+              "icon": "👧"
             },
             {
               "mt": "Ulied",
               "en": "Children",
-              "icon": "👧‍👦"
+              "icon": "🧒"
             },
             {
               "mt": "Nannu",

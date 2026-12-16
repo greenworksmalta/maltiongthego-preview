@@ -794,7 +794,7 @@
               "en": "Please"
             },
             {
-              "icon": "🙋",
+              "icon": "🙇",
               "mt": "Skużani",
               "en": "Excuse me / Sorry"
             },
@@ -876,7 +876,7 @@
               "en": "Maltese savoury pastry"
             },
             {
-              "icon": "❓",
+              "icon": "🏷️",
               "mt": "Kemm jiswa?",
               "en": "How much does it cost?"
             },
@@ -918,7 +918,7 @@
               "en": "I don't speak Maltese"
             },
             {
-              "icon": "🗣️",
+              "icon": "🤏",
               "mt": "Nitkellem ftit Malti",
               "en": "I speak a little Maltese"
             },
@@ -928,7 +928,7 @@
               "en": "I am learning Maltese"
             },
             {
-              "icon": "❓",
+              "icon": "🤷",
               "mt": "Ma nifhimx",
               "en": "I don't understand"
             },
@@ -948,17 +948,17 @@
               "en": "Can you write it down?"
             },
             {
-              "icon": "🆘",
+              "icon": "🤝",
               "mt": "Tista' tgħinni?",
               "en": "Can you help me?"
             },
             {
-              "icon": "❓",
+              "icon": "🗣️",
               "mt": "Kif tgħidha bil-Malti?",
               "en": "How do you say it in Maltese?"
             },
             {
-              "icon": "❓",
+              "icon": "🤔",
               "mt": "X'jiġifieri?",
               "en": "What does it mean?"
             },
@@ -968,7 +968,7 @@
               "en": "Do you speak English?"
             },
             {
-              "icon": "🏢",
+              "icon": "💼",
               "mt": "Naħdem hawn",
               "en": "I work here"
             },

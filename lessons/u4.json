@@ -715,27 +715,27 @@
         {
           "mt": "kbir",
           "en": "big (m)",
-          "icon": "🔲"
+          "icon": "🐘"
         },
         {
           "mt": "żgħir",
           "en": "small (m)",
-          "icon": "🔹"
+          "icon": "🐭"
         },
         {
           "mt": "medju",
           "en": "medium",
-          "icon": "📐"
+          "icon": "🐕"
         },
         {
           "mt": "twil",
           "en": "long / tall (m)",
-          "icon": "📏"
+          "icon": "🦒"
         },
         {
           "mt": "qasir",
           "en": "short (m)",
-          "icon": "📌"
+          "icon": "🐧"
         }
       ],
       "exercises": [
@@ -1061,27 +1061,27 @@
             {
               "mt": "kbir",
               "en": "big (m)",
-              "icon": "🔲"
+              "icon": "🐘"
             },
             {
               "mt": "żgħir",
               "en": "small (m)",
-              "icon": "🔹"
+              "icon": "🐭"
             },
             {
               "mt": "medju",
               "en": "medium",
-              "icon": "📐"
+              "icon": "🐕"
             },
             {
               "mt": "twil",
               "en": "long / tall (m)",
-              "icon": "📏"
+              "icon": "🦒"
             },
             {
               "mt": "qasir",
               "en": "short (m)",
-              "icon": "📌"
+              "icon": "🐧"
             }
           ],
           "icon": "📏"

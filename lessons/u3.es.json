@@ -19,7 +19,7 @@
         {
           "mt": "Nitkellem ftit Malti",
           "en": "Hablo un poco de maltés",
-          "icon": "🗣️"
+          "icon": "🤏"
         },
         {
           "mt": "Qed nitgħallem il-Malti",
@@ -29,7 +29,7 @@
         {
           "mt": "Ma nifhimx",
           "en": "No entiendo",
-          "icon": "❓"
+          "icon": "🤷"
         },
         {
           "mt": "Tista' tirrepeti?",
@@ -54,22 +54,22 @@
         {
           "mt": "Tista' tgħinni?",
           "en": "¿Puedes ayudarme?",
-          "icon": "🆘"
+          "icon": "🤝"
         },
         {
           "mt": "Kif tgħidha bil-Malti?",
           "en": "¿Cómo se dice en maltés?",
-          "icon": "❓"
+          "icon": "🗣️"
         },
         {
           "mt": "X'jiġifieri?",
           "en": "¿Qué significa?",
-          "icon": "❓"
+          "icon": "🤔"
         },
         {
           "mt": "Naħdem hawn",
           "en": "Trabajo aquí",
-          "icon": "🏢"
+          "icon": "💼"
         },
         {
           "mt": "Jien barrani",
@@ -275,7 +275,7 @@
               "en": "No hablo maltés"
             },
             {
-              "icon": "🗣️",
+              "icon": "🤏",
               "mt": "Nitkellem ftit Malti",
               "en": "Hablo un poco de maltés"
             },
@@ -285,7 +285,7 @@
               "en": "Estoy aprendiendo maltés"
             },
             {
-              "icon": "❓",
+              "icon": "🤷",
               "mt": "Ma nifhimx",
               "en": "No entiendo"
             },
@@ -310,17 +310,17 @@
               "en": "¿Puedes escribirlo?"
             },
             {
-              "icon": "🆘",
+              "icon": "🤝",
               "mt": "Tista' tgħinni?",
               "en": "¿Puedes ayudarme?"
             },
             {
-              "icon": "❓",
+              "icon": "🗣️",
               "mt": "Kif tgħidha bil-Malti?",
               "en": "¿Cómo se dice en maltés?"
             },
             {
-              "icon": "❓",
+              "icon": "🤔",
               "mt": "X'jiġifieri?",
               "en": "¿Qué significa?"
             },
@@ -330,7 +330,7 @@
               "en": "¿Hablas inglés?"
             },
             {
-              "icon": "🏢",
+              "icon": "💼",
               "mt": "Naħdem hawn",
               "en": "Trabajo aquí"
             },

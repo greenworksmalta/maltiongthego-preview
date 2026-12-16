@@ -212,7 +212,7 @@
             },
             {
               "en": "vestíbulo",
-              "icon": "🚶",
+              "icon": "🚪",
               "forms": [
                 {
                   "mt": "intrata",
@@ -226,7 +226,7 @@
             },
             {
               "en": "baño",
-              "icon": "🚻",
+              "icon": "🛁",
               "forms": [
                 {
                   "mt": "kamra tal-banju",
@@ -254,7 +254,7 @@
             },
             {
               "en": "dormitorio",
-              "icon": "💤",
+              "icon": "🛏️",
               "forms": [
                 {
                   "mt": "kamra tas-sodda",
@@ -282,7 +282,7 @@
             },
             {
               "en": "cocina",
-              "icon": "🥘",
+              "icon": "🍳",
               "forms": [
                 {
                   "mt": "kċina",
@@ -324,7 +324,7 @@
             },
             {
               "en": "sala",
-              "icon": "📺",
+              "icon": "🛋️",
               "forms": [
                 {
                   "mt": "salott",
@@ -1483,12 +1483,12 @@
             {
               "mt": "intrata",
               "en": "vestíbulo",
-              "icon": "🚶"
+              "icon": "🚪"
             },
             {
               "mt": "kamra tal-banju",
               "en": "baño",
-              "icon": "🚻"
+              "icon": "🛁"
             },
             {
               "mt": "kamra tal-ikel",
@@ -1498,7 +1498,7 @@
             {
               "mt": "kamra tas-sodda",
               "en": "dormitorio",
-              "icon": "💤"
+              "icon": "🛏️"
             },
             {
               "mt": "kantina",
@@ -1508,7 +1508,7 @@
             {
               "mt": "kċina",
               "en": "cocina",
-              "icon": "🥘"
+              "icon": "🍳"
             },
             {
               "mt": "lift",
@@ -1523,7 +1523,7 @@
             {
               "mt": "salott",
               "en": "sala",
-              "icon": "📺"
+              "icon": "🛋️"
             },
             {
               "mt": "taraġ",

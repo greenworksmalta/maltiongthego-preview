@@ -648,12 +648,12 @@
             {
               "mt": "Mur",
               "en": "Ve / Ir",
-              "icon": "🚶"
+              "icon": "➡️"
             },
             {
               "mt": "Ejja",
               "en": "Ven / Venir",
-              "icon": "🫷"
+              "icon": "🫴"
             },
             {
               "mt": "Iekol",
@@ -678,7 +678,7 @@
             {
               "mt": "Imxi",
               "en": "Camina / Caminar",
-              "icon": "🦶"
+              "icon": "🚶"
             },
             {
               "mt": "Iġri",
@@ -693,7 +693,7 @@
             {
               "mt": "Qum",
               "en": "Levántate / Levantarse",
-              "icon": "⬆️"
+              "icon": "🧍"
             },
             {
               "mt": "Iftaħ",

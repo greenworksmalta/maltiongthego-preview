@@ -380,7 +380,7 @@
         {
           "mt": "Kemm jiswa?",
           "en": "¿Cuánto cuesta?",
-          "icon": "❓"
+          "icon": "🏷️"
         },
         {
           "mt": "Bil-flus",
@@ -410,7 +410,7 @@
         {
           "mt": "X'inhu n-numru tiegħek?",
           "en": "¿Cuál es tu número?",
-          "icon": "❓"
+          "icon": "📱"
         }
       ]
     },
@@ -901,7 +901,7 @@
             {
               "mt": "Kemm jiswa?",
               "en": "¿Cuánto cuesta?",
-              "icon": "❓"
+              "icon": "🏷️"
             },
             {
               "mt": "Bil-flus",
@@ -931,7 +931,7 @@
             {
               "mt": "X'inhu n-numru tiegħek?",
               "en": "¿Cuál es tu número?",
-              "icon": "❓"
+              "icon": "📱"
             }
           ],
           "icon": "💰"

@@ -38,7 +38,7 @@
         {
           "mt": "il-ħaddied",
           "en": "el herrero",
-          "icon": "🔨",
+          "icon": "⚒️",
           "note": "Trabajaba el hierro para herramientas y cosas de casa."
         },
         {
@@ -62,7 +62,7 @@
         {
           "mt": "il-ħanut tat-te",
           "en": "la casa de té",
-          "icon": "☕",
+          "icon": "🍵",
           "note": "Un sitio para sentarse, charlar y beber; más social que comercial."
         }
       ],
@@ -574,7 +574,7 @@
             {
               "mt": "il-ħaddied",
               "en": "el herrero",
-              "icon": "🔨",
+              "icon": "⚒️",
               "note": "Trabajaba el hierro para herramientas y cosas de casa."
             },
             {
@@ -598,7 +598,7 @@
             {
               "mt": "il-ħanut tat-te",
               "en": "la casa de té",
-              "icon": "☕",
+              "icon": "🍵",
               "note": "Un sitio para sentarse, charlar y beber; más social que comercial."
             }
           ]

@@ -160,7 +160,7 @@
         {
           "mt": "Skużani",
           "en": "Sorry / Excuse me",
-          "icon": "🙏"
+          "icon": "🙇"
         },
         {
           "mt": "Lemin",
@@ -215,12 +215,12 @@
         {
           "mt": "Wara dak",
           "en": "After that",
-          "icon": "➡️"
+          "icon": "⏭️"
         },
         {
           "mt": "Aqsam it-triq",
           "en": "Cross the road",
-          "icon": "🛤️"
+          "icon": "🚸"
         },
         {
           "mt": "Faċċata ta'",
@@ -250,7 +250,7 @@
         {
           "mt": "It-tieni dawra",
           "en": "The second turn",
-          "icon": "🔀"
+          "icon": "2️⃣"
         }
       ],
       "dialogue": [
@@ -492,7 +492,7 @@
             {
               "mt": "Skużani",
               "en": "Sorry / Excuse me",
-              "icon": "🙏"
+              "icon": "🙇"
             },
             {
               "mt": "Lemin",
@@ -547,12 +547,12 @@
             {
               "mt": "Wara dak",
               "en": "After that",
-              "icon": "➡️"
+              "icon": "⏭️"
             },
             {
               "mt": "Aqsam it-triq",
               "en": "Cross the road",
-              "icon": "🛤️"
+              "icon": "🚸"
             },
             {
               "mt": "Faċċata ta'",
@@ -582,7 +582,7 @@
             {
               "mt": "It-tieni dawra",
               "en": "The second turn",
-              "icon": "🔀"
+              "icon": "2️⃣"
             }
           ]
         }

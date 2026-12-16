@@ -77,7 +77,7 @@
         {
           "mt": "Skużani",
           "en": "Disculpa",
-          "icon": "🙋"
+          "icon": "🙇"
         },
         {
           "mt": "Jiena",
@@ -285,43 +285,43 @@
           "mt": "Il-Ħadd",
           "en": "domingo",
           "scrambled": "ddĦa",
-          "icon": "☀️"
+          "icon": "1️⃣"
         },
         {
           "mt": "It-Tnejn",
           "en": "lunes",
           "scrambled": "Tnnje",
-          "icon": "1️⃣"
+          "icon": "2️⃣"
         },
         {
           "mt": "It-Tlieta",
           "en": "martes",
           "scrambled": "tlaiTe",
-          "icon": "2️⃣"
+          "icon": "3️⃣"
         },
         {
           "mt": "L-Erbgħa",
           "en": "miércoles",
           "scrambled": "bEħrag",
-          "icon": "3️⃣"
+          "icon": "4️⃣"
         },
         {
           "mt": "Il-Ħamis",
           "en": "jueves",
           "scrambled": "miĦsa",
-          "icon": "4️⃣"
+          "icon": "5️⃣"
         },
         {
           "mt": "Il-Ġimgħa",
           "en": "viernes",
           "scrambled": "iħmĠga",
-          "icon": "5️⃣"
+          "icon": "6️⃣"
         },
         {
           "mt": "Is-Sibt",
           "en": "sábado",
           "scrambled": "tbiS",
-          "icon": "6️⃣"
+          "icon": "7️⃣"
         }
       ]
     },
@@ -1565,7 +1565,7 @@
               "en": "Por favor"
             },
             {
-              "icon": "🙋",
+              "icon": "🙇",
               "mt": "Skużani",
               "en": "Disculpa"
             }
@@ -1668,37 +1668,37 @@
           "icon": "📅",
           "items": [
             {
-              "icon": "☀️",
+              "icon": "1️⃣",
               "mt": "Il-Ħadd",
               "en": "domingo"
             },
             {
-              "icon": "1️⃣",
+              "icon": "2️⃣",
               "mt": "It-Tnejn",
               "en": "lunes"
             },
             {
-              "icon": "2️⃣",
+              "icon": "3️⃣",
               "mt": "It-Tlieta",
               "en": "martes"
             },
             {
-              "icon": "3️⃣",
+              "icon": "4️⃣",
               "mt": "L-Erbgħa",
               "en": "miércoles"
             },
             {
-              "icon": "4️⃣",
+              "icon": "5️⃣",
               "mt": "Il-Ħamis",
               "en": "jueves"
             },
             {
-              "icon": "5️⃣",
+              "icon": "6️⃣",
               "mt": "Il-Ġimgħa",
               "en": "viernes"
             },
             {
-              "icon": "6️⃣",
+              "icon": "7️⃣",
               "mt": "Is-Sibt",
               "en": "sábado"
             }

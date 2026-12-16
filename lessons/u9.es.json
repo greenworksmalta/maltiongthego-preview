@@ -57,7 +57,7 @@
         {
           "mt": "ġroċerija",
           "en": "abarrotes",
-          "icon": "🛍️"
+          "icon": "🥫"
         },
         {
           "mt": "forn",
@@ -265,7 +265,7 @@
         {
           "mt": "Kemm jiswa?",
           "en": "¿Cuánto cuesta?",
-          "icon": "💶"
+          "icon": "🏷️"
         },
         {
           "mt": "Kemm huma?",
@@ -427,7 +427,7 @@
             {
               "mt": "ġroċerija",
               "en": "abarrotes",
-              "icon": "🛍️"
+              "icon": "🥫"
             },
             {
               "mt": "forn",
@@ -539,7 +539,7 @@
             {
               "mt": "Kemm jiswa?",
               "en": "¿Cuánto cuesta?",
-              "icon": "💶"
+              "icon": "🏷️"
             },
             {
               "mt": "Kemm huma?",
