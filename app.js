@@ -20,7 +20,7 @@ const VERSION = "1.3.0";
 // BUILD changes on EVERY content/code push (VERSION stays pinned to the native
 // release). The footer shows it so you can confirm at a glance you're on the
 // latest local/preview build — match it against the sw.js CACHE_NAME suffix.
-const BUILD = "dev1216081042";
+const BUILD = "dev1216081338";
 // Bump ONLY when audio clips are regenerated (re-voiced). Audio filenames are
 // sha1(mt) so a re-voiced clip keeps its name; without a changing query the
 // browser/SW serve the OLD cached audio. play() busts on this.
@@ -1036,24 +1036,41 @@ function fillIcon(box, item){
 // "screen" (Dorothy 16 Dec 2026, the Welcome lessons: two screens per topic).
 // App versions before this ignore the field and show the flat list.
 function vocabScreens(sec){
-  const list = Array.isArray(sec.vocab) ? sec.vocab : (Array.isArray(sec.items) ? sec.items : []);
+  const field = Array.isArray(sec.vocab) ? "vocab" : "items";
+  const list = Array.isArray(sec[field]) ? sec[field] : [];
   const names = [];
   list.forEach(v => { if(v.screen && !names.includes(v.screen)) names.push(v.screen); });
-  return names.length > 1 ? names : [null];
+  if(names.length > 1) return names.map(n => ({ name:n, list:list.filter(v => v.screen === n) }));
+  // No names: a long list (over 14 words) is cut into even screens of about 12.
+  if(list.length > 14){
+    const parts = Math.ceil(list.length / 12), size = Math.ceil(list.length / parts), out = [];
+    for(let i = 0; i < list.length; i += size) out.push({ name:null, list:list.slice(i, i + size) });
+    return out;
+  }
+  return [{ name:null, list:list }];
 }
 function renderSplitVocab(root, sec, idx, onNext){
-  const names = vocabScreens(sec);
-  if(names.length < 2) return renderVocabScreen(root, sec, onNext);
-  const i = Math.min(Math.max(idx|0, 0), names.length - 1);
+  const screens = vocabScreens(sec);
+  if(screens.length < 2) return renderVocabScreen(root, sec, onNext);
+  const i = Math.min(Math.max(idx|0, 0), screens.length - 1);
   const field = Array.isArray(sec.vocab) ? "vocab" : "items";
+  const count = " (" + (i+1) + "/" + screens.length + ")";
   const part = Object.assign({}, sec, {
-    subtitle: names[i] + " (" + (i+1) + "/" + names.length + ")",
+    subtitle: (screens[i].name || sec.subtitle || "") + count,
     intro: i === 0 ? sec.intro : null,
     facts: i === 0 ? sec.facts : null,
-    _moreScreens: i < names.length - 1,
+    _moreScreens: i < screens.length - 1,
   });
-  part[field] = sec[field].filter(v => v.screen === names[i]);
+  part[field] = screens[i].list;
   renderVocabScreen(root, part, onNext);
+}
+// A list kept under another field (ordinals, winds) shown the same way.
+function splitVocabOf(field, title, introField){
+  const wrap = sec => ({ id: sec.id, title: (title && (State.lang === "es" ? title.es : title.en)) || sec.title, subtitle: null,
+    intro: introField ? sec[introField] : null, items: sec[field] || [] });
+  const r = (root, sec, idx, onNext) => renderSplitVocab(root, wrap(sec), idx, onNext);
+  r.count = sec => vocabScreens(wrap(sec)).length;
+  return r;
 }
 // Single-screen vocab: flip-cards (tap to reveal meaning) + hands-free auto-play.
 function renderVocabScreen(root, sec, onNext){
@@ -1154,7 +1171,7 @@ function renderVocabScreen(root, sec, onNext){
     // No emoji: skip the tile rather than fill a big coloured square with a filler dot.
     if(ic.textContent || ic.firstChild) r.appendChild(ic);
     const tx = el("div","grow vocab-text");
-    tx.appendChild(el("div","mt", item.mt));
+    tx.appendChild(el("div","mt", item.mt + (item.alt && item.alt !== item.mt ? " / " + item.alt : "")));
     tx.appendChild(el("div","en", item.en || ""));
     r.appendChild(tx);
     r.appendChild(apAudioBtn(item.mt));
@@ -4215,7 +4232,7 @@ const SECTION_FLOWS = {
 
 const STEP_COUNTS = {
   // Lesson 1
-  "phrases:flash": s => s.vocab.length,
+  "phrases:flash": s => vocabScreens(s).length,
   "phrases:listen": s => Math.min(8, s.dialogue.length),
   "phrases:build": s => Math.min(5, s.dialogue.length),
   "alphabet:letter": s => s.letters.length,
@@ -4225,7 +4242,7 @@ const STEP_COUNTS = {
   "grammar:ex3": s => Math.ceil(s.exercises.find(e=>e.id==="ex3").items.length/6), // bucket-sort rounds of 6
   "grammar:ex4": s => Math.min(8, s.exercises.find(e=>e.id==="ex4").items.length), // tap-to-build, 1 per screen
   "grammar:ex5": s => Math.min(8, s.exercises.find(e=>e.id==="ex5").items.length),
-  "days:flash": s => s.items.length,
+  "days:flash": s => vocabScreens(s).length,
   "days:match": s => Math.min(6, s.items.length),   // listen & pick rounds
   "days:scramble": s => Math.min(5, s.items.length),
   // Lesson 2
@@ -4235,18 +4252,18 @@ const STEP_COUNTS = {
   "colours:card": s => s.items.length,
   "adjectives:pair": s => s.pairs.length,
   "numbers:flash": s => 1,
-  "numbers:ordinals": s => s.ordinals.length,
+  "numbers:ordinals": s => STEP_RENDERERS["numbers:ordinals"].count(s),
   "months:flash": s => vocabScreens(s).length,
   "months:match": s => Math.min(6, s.items.length),   // listen & pick rounds
   // Lesson 3
-  "pronouns:flash": s => s.items.length,
+  "pronouns:flash": s => vocabScreens(s).length,
   "pronouns:ex1": s => Math.min(8, s.exercises[0].items.length),
   "demonstratives:rules": s => s.rules.length,
   "demonstratives:ex2": s => Math.ceil(s.exercises.find(e=>e.id==="ex2").items.length/6), // bucket-sort rounds
   "demonstratives:ex3": s => Math.ceil(s.exercises.find(e=>e.id==="ex3").items.length/6),
   "syllables:card": s => Math.min(12, s.items.length),
   // Lesson 4
-  "family:flash": s => s.vocab.length,
+  "family:flash": s => vocabScreens(s).length,
   "family:plurals": s => Math.min(8, s.plurals.length),
   "hobbies:flash": s => s.vocab.length,
   "hobbies:dialogue": s => 1,
@@ -4287,9 +4304,9 @@ const STEP_COUNTS = {
   "map:regions": s => s.regions.length,
   "places:flash": s => s.items.length,
   // Lesson 9
-  "directions:flash": s => s.vocab.length,
+  "directions:flash": s => vocabScreens(s).length,
   "directions:dialogue": s => 1,
-  "directions:winds": s => s.winds.length,
+  "directions:winds": s => STEP_RENDERERS["directions:winds"].count(s),
   "timeexp:flash": s => s.vocab.length,
   "time:hours": s => s.hours.length,
   "time:patterns": s => s.patterns.length,
@@ -4636,12 +4653,8 @@ function makeMcStep(exId, opts){
 // ── Lesson 1 renderers ─────────────────────────
 const STEP_RENDERERS = {};
 
-STEP_RENDERERS["phrases:flash"] = (root, sec, idx, onNext) => {
-  const item = sec.vocab[idx];
-  root.appendChild(renderFlash(item.mt, item.en, `Word ${idx+1} of ${sec.vocab.length}`));
-  setTimeout(()=>play(item.mt), 250);
-  root.appendChild(nextBtn("Next", onNext));
-};
+// One screen of colour cards instead of one screen per word (Dorothy 16 Dec 2026).
+STEP_RENDERERS["phrases:flash"] = renderSplitVocab;
 STEP_RENDERERS["phrases:listen"] = makeListenStep("dialogue");
 STEP_RENDERERS["phrases:build"] = makeBuildStep("dialogue");
 
@@ -4756,12 +4769,8 @@ STEP_RENDERERS["grammar:ex3"] = makeBucketSortStep("ex3");
 STEP_RENDERERS["grammar:ex4"] = makeArticleBuildStep("ex4");
 STEP_RENDERERS["grammar:ex5"] = makeArticleBuildStep("ex5");
 
-STEP_RENDERERS["days:flash"] = (root, sec, idx, onNext) => {
-  const item = sec.items[idx];
-  root.appendChild(renderFlash(item.mt, item.en, `Day ${idx+1} of ${sec.items.length}`));
-  setTimeout(()=>play(item.mt), 250);
-  root.appendChild(nextBtn("Next", onNext));
-};
+// One screen of colour cards instead of one screen per word (Dorothy 16 Dec 2026).
+STEP_RENDERERS["days:flash"] = renderSplitVocab;
 
 STEP_RENDERERS["days:match"] = makeListenStep("items");  // listen & pick (slides use 'qabbel' match — ours is audio-led)
 
@@ -4997,18 +5006,8 @@ STEP_RENDERERS["adjectives:pair"] = (root, sec, idx, onNext) => {
 // Numbers: single-screen visible grid (via sec.display "grid") + Play-all, instead
 // of one number per screen.
 STEP_RENDERERS["numbers:flash"] = (root, sec, idx, onNext) => renderVocabScreen(root, sec, onNext);
-STEP_RENDERERS["numbers:ordinals"] = (root, sec, idx, onNext) => {
-  if(idx===0 && sec.ordinalsIntro){
-    const head = el("div","card");
-    head.appendChild(el("h3","","Ordinal numbers"));
-    head.appendChild(el("p","muted", sec.ordinalsIntro));
-    root.appendChild(head);
-  }
-  const item = sec.ordinals[idx];
-  root.appendChild(renderFlash(item.mt, item.en, `Ordinal ${idx+1} of ${sec.ordinals.length}`));
-  setTimeout(()=>play(item.mt), 250);
-  root.appendChild(nextBtn("Next →", onNext));
-};
+// One screen of colour cards instead of one screen per word (Dorothy 16 Dec 2026).
+STEP_RENDERERS["numbers:ordinals"] = splitVocabOf("ordinals", {en:"Ordinal numbers", es:"Números ordinales"}, "ordinalsIntro");
 
 // Months: colour cards with a line on life in Malta that month, two screens
 // (Dorothy 16 Dec 2026, was one screen per month).
@@ -5019,13 +5018,8 @@ STEP_RENDERERS["months:match"] = makeListenStep("items");  // listen & pick (rep
    Lesson 3 renderers
    ============================================================ */
 
-STEP_RENDERERS["pronouns:flash"] = (root, sec, idx, onNext) => {
-  const item = sec.items[idx];
-  const second = item.alt && item.alt!==item.mt ? item.alt : null;
-  root.appendChild(renderFlash(item.mt, item.en, `${idx+1} of ${sec.items.length}`, second));
-  setTimeout(()=>play(item.mt), 250);
-  root.appendChild(nextBtn("Next →", onNext));
-};
+// One screen of colour cards instead of one screen per word (Dorothy 16 Dec 2026).
+STEP_RENDERERS["pronouns:flash"] = renderSplitVocab;
 STEP_RENDERERS["pronouns:ex1"] = (root, sec, idx, onNext) => {
   const ex = sec.exercises[0];
   const item = ex.items[idx % ex.items.length];
@@ -5126,12 +5120,8 @@ STEP_RENDERERS["syllables:card"] = (root, sec, idx, onNext) => {
    Lesson 4 renderers
    ============================================================ */
 
-STEP_RENDERERS["family:flash"] = (root, sec, idx, onNext) => {
-  const item = sec.vocab[idx];
-  root.appendChild(renderFlash(item.mt, item.en, `${idx+1} of ${sec.vocab.length}`));
-  setTimeout(()=>play(item.mt), 250);
-  root.appendChild(nextBtn("Next →", onNext));
-};
+// One screen of colour cards instead of one screen per word (Dorothy 16 Dec 2026).
+STEP_RENDERERS["family:flash"] = renderSplitVocab;
 STEP_RENDERERS["family:plurals"] = (root, sec, idx, onNext) => {
   const items = sec.plurals;
   const item = items[idx % items.length];
@@ -5888,12 +5878,8 @@ STEP_RENDERERS["places:flash"] = (root, sec, idx, onNext) => {
 /* ============================================================
    Lesson 9 renderers
    ============================================================ */
-STEP_RENDERERS["directions:flash"] = (root, sec, idx, onNext) => {
-  const item = sec.vocab[idx];
-  root.appendChild(renderFlash(item.mt, item.en, `${idx+1} of ${sec.vocab.length}`));
-  setTimeout(()=>play(item.mt), 250);
-  root.appendChild(nextBtn("Next →", onNext));
-};
+// One screen of colour cards instead of one screen per word (Dorothy 16 Dec 2026).
+STEP_RENDERERS["directions:flash"] = renderSplitVocab;
 STEP_RENDERERS["directions:dialogue"] = (root, sec, idx, onNext) => {
   const card = el("div","card");
   card.appendChild(el("h3","","Asking for directions"));
@@ -5911,12 +5897,8 @@ STEP_RENDERERS["directions:dialogue"] = (root, sec, idx, onNext) => {
   });
   root.appendChild(nextBtn("Continue →", onNext));
 };
-STEP_RENDERERS["directions:winds"] = (root, sec, idx, onNext) => {
-  const item = sec.winds[idx];
-  root.appendChild(renderFlash(item.mt, item.en, `Wind ${idx+1} of ${sec.winds.length}`));
-  setTimeout(()=>play(item.mt), 250);
-  root.appendChild(nextBtn("Next →", onNext));
-};
+// One screen of colour cards instead of one screen per word (Dorothy 16 Dec 2026).
+STEP_RENDERERS["directions:winds"] = splitVocabOf("winds", {en:"The winds", es:"Los vientos"});
 
 STEP_RENDERERS["timeexp:flash"] = (root, sec, idx, onNext) => {
   const item = sec.vocab[idx];
