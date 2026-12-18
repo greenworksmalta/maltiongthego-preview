@@ -213,10 +213,10 @@
      "icon": "💧"
     },
     {
-     "mt": "fiżjo",
+     "mt": "fiżjoterapija",
      "en": "physio",
      "icon": "🏃",
-     "note": "Short for fiżjoterapija."
+     "note": "Always say it in full: people do not really use fiżjo."
     },
     {
      "mt": "doċċa",
@@ -246,7 +246,7 @@
        "en": "water"
       },
       {
-       "mt": "fiżjo",
+       "mt": "fiżjoterapija",
        "en": "physio"
       },
       {
@@ -731,7 +731,7 @@
      ],
      "items": [
       {
-       "mt": "Il-fiżjo nhar it-Tlieta filgħodu",
+       "mt": "Il-fiżjoterapija nhar it-Tlieta filgħodu",
        "en": "Physio on Tuesday morning",
        "card": "Physio",
        "icon": "🏃",
@@ -1076,7 +1076,7 @@
        "icon": "💧"
       },
       {
-       "mt": "fiżjo",
+       "mt": "fiżjoterapija",
        "en": "physio",
        "icon": "🏃"
       },
