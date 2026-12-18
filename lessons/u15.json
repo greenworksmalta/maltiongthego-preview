@@ -262,7 +262,7 @@
    "icon": "🫀",
    "title": "The body",
    "subtitle": "Where it hurts",
-   "intro": "You met these in Unit 13 with the article (ir-ras, id-dahar). Here they are bare, ready for the grammar card: add -i and they mean my head, my back.",
+   "intro": "You met these in Unit 13 with the article (ir-ras, id-dahar). Here they are bare, ready for the grammar card on saying where it hurts.",
    "vocab": [
     {
      "mt": "ras",
@@ -779,7 +779,7 @@
    "icon": "🏡",
    "title": "A morning visit · a chat",
    "subtitle": "Mary, a carer, visits Ġużeppi at home",
-   "intro": "Ġużeppi has a sore back today. Watch how Mary checks on him, gives him his medicine and gets him moving.",
+   "intro": "Ġużeppi has sore legs today. Watch how Mary checks on him, gives him his medicine and gets him moving.",
    "speakers": [
     "👩",
     "👴"
@@ -790,8 +790,8 @@
      "en": "Good morning, Ġużeppi! How are you today?"
     },
     {
-     "mt": "Mhux ħażin, imma għandi uġigħ f'dahri.",
-     "en": "Not bad, but I have pain in my back."
+     "mt": "Mhux ħażin, imma għandi uġigħ f'saqajja.",
+     "en": "Not bad, but I have pain in my legs."
     },
     {
      "mt": "Ftit jew ħafna?",
@@ -833,8 +833,8 @@
      "max": 4,
      "items": [
       {
-       "mt": "Għandi uġigħ f'dahri",
-       "en": "I have pain in my back"
+       "mt": "Għandi uġigħ f'saqajja",
+       "en": "I have pain in my legs"
       },
       {
        "mt": "Issa qum bil-mod",
