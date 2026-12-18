@@ -790,8 +790,8 @@
      "en": "Good morning, Ġużeppi! How are you today?"
     },
     {
-     "mt": "Mhux ħażin, imma għandi uġigħ fid-dahar.",
-     "en": "Not bad, but my back hurts."
+     "mt": "Mhux ħażin, imma għandi uġigħ f'dahri.",
+     "en": "Not bad, but I have pain in my back."
     },
     {
      "mt": "Ftit jew ħafna?",
@@ -833,8 +833,8 @@
      "max": 4,
      "items": [
       {
-       "mt": "Għandi uġigħ fid-dahar",
-       "en": "My back hurts"
+       "mt": "Għandi uġigħ f'dahri",
+       "en": "I have pain in my back"
       },
       {
        "mt": "Issa qum bil-mod",
