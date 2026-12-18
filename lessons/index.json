@@ -229,6 +229,18 @@
     "es"
    ],
    "newUntil": "2027-01-15"
+  },
+  {
+   "id": "u15",
+   "module": "Living in Malta",
+   "moduleEs": "Vivir en Malta",
+   "title": "Maltese for Healthcare",
+   "subtitle": "For carers, nurses and healthcare workers: how they feel, medicine, moving safely, their week",
+   "icon": "🧑‍⚕️",
+   "languages": [
+    "en"
+   ],
+   "dev": true
   }
  ],
  "packOrder": [

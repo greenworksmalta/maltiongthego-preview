@@ -1,0 +1,371 @@
+{
+ "id": "u15",
+ "title": "Maltese for Healthcare",
+ "subtitle": "Caring for someone at home: how they feel, their medicine, moving safely, and their week",
+ "sections": [
+  {
+   "id": "phrases15",
+   "icon": "💬",
+   "title": "Key phrases",
+   "subtitle": "Twenty lines for a care visit",
+   "intro": "These are the lines a carer says every day. Patients often answer in Maltese even when they speak English, so a few words go a long way.",
+   "items": [
+    {"mt": "Bonġu!", "en": "Good morning!", "icon": "🌅"},
+    {"mt": "Kif int illum?", "en": "How are you today?", "icon": "🙂"},
+    {"mt": "Jien qiegħda hawn biex ngħinek.", "en": "I'm here to help you.", "icon": "🤝", "note": "Said by a woman. A man says: Jien qiegħed hawn biex ngħinek."},
+    {"mt": "Kif qed tħossok?", "en": "How are you feeling?", "icon": "💭"},
+    {"mt": "Muġugħ?", "en": "Are you in pain?", "icon": "🤕", "note": "To a man. To a woman: Muġugħa?"},
+    {"mt": "Fejn qed tħoss l-uġigħ?", "en": "Where do you feel the pain?", "icon": "📍"},
+    {"mt": "Ftit jew ħafna?", "en": "A little or a lot?", "icon": "⚖️"},
+    {"mt": "Ħu nifs.", "en": "Take a breath.", "icon": "🌬️"},
+    {"mt": "Wasal il-ħin tal-mediċina.", "en": "It's time for your medicine.", "icon": "⏰"},
+    {"mt": "Ħu din il-pillola mal-ilma.", "en": "Take this pill with water.", "icon": "💊"},
+    {"mt": "Trid tiekol?", "en": "Do you want to eat?", "icon": "🍽️"},
+    {"mt": "Trid ftit ilma?", "en": "Would you like some water?", "icon": "🥛"},
+    {"mt": "Għandek bżonn tmur sal-kamra tal-banju?", "en": "Do you need the toilet?", "icon": "🚻", "note": "Literally: do you need to go to the bathroom? (toilet)"},
+    {"mt": "Ħa ngħinek.", "en": "Let me help you.", "icon": "🤲"},
+    {"mt": "Qum bil-mod.", "en": "Get up slowly.", "icon": "🐢"},
+    {"mt": "Poġġi bilqiegħda.", "en": "Sit down.", "icon": "🪑"},
+    {"mt": "Żomm miegħi.", "en": "Hold on to me.", "icon": "🫱"},
+    {"mt": "Ejja nimxu ftit.", "en": "Let's walk a little.", "icon": "🚶"},
+    {"mt": "Qed tħoss il-bard?", "en": "Are you feeling cold?", "icon": "🥶"},
+    {"mt": "Ċempel lit-tabib!", "en": "Call the doctor!", "icon": "📞"}
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "match",
+     "items": [
+      {"mt": "Kif qed tħossok?", "en": "How are you feeling?"},
+      {"mt": "Ftit jew ħafna?", "en": "A little or a lot?"},
+      {"mt": "Ħu nifs.", "en": "Take a breath."},
+      {"mt": "Qum bil-mod.", "en": "Get up slowly."},
+      {"mt": "Poġġi bilqiegħda.", "en": "Sit down."},
+      {"mt": "Ċempel lit-tabib!", "en": "Call the doctor!"}
+     ]
+    },
+    {
+     "id": "ex2",
+     "type": "build",
+     "max": 5,
+     "items": [
+      {"mt": "Fejn qed tħoss l-uġigħ?", "en": "Where do you feel the pain?"},
+      {"mt": "Wasal il-ħin tal-mediċina.", "en": "It's time for your medicine."},
+      {"mt": "Ħu din il-pillola mal-ilma.", "en": "Take this pill with water."},
+      {"mt": "Ejja nimxu ftit.", "en": "Let's walk a little."},
+      {"mt": "Qed tħoss il-bard?", "en": "Are you feeling cold?"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "care15",
+   "icon": "🧑‍⚕️",
+   "title": "People and care",
+   "subtitle": "Who comes, and what you hand over",
+   "intro": "The people and things of a care visit.",
+   "vocab": [
+    {"mt": "tabib", "en": "doctor", "icon": "🩺"},
+    {"mt": "infermier / infermiera", "en": "nurse (m / f)", "icon": "🧑‍⚕️", "note": "Infermier for a man, infermiera for a woman."},
+    {"mt": "mediċina", "en": "medicine", "icon": "🧴"},
+    {"mt": "pillola / pilloli", "en": "pill / pills", "icon": "💊"},
+    {"mt": "uġigħ", "en": "pain", "icon": "🤕"},
+    {"mt": "ilma", "en": "water", "icon": "💧"},
+    {"mt": "fiżjo", "en": "physio", "icon": "🏃", "note": "Short for fiżjoterapija."},
+    {"mt": "doċċa", "en": "shower", "icon": "🚿"}
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "match",
+     "items": [
+      {"mt": "tabib", "en": "doctor"},
+      {"mt": "mediċina", "en": "medicine"},
+      {"mt": "uġigħ", "en": "pain"},
+      {"mt": "ilma", "en": "water"},
+      {"mt": "fiżjo", "en": "physio"},
+      {"mt": "doċċa", "en": "shower"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "body15",
+   "icon": "🫀",
+   "title": "The body",
+   "subtitle": "Where it hurts",
+   "intro": "You met these in Unit 13 with the article (ir-ras, id-dahar). Here they are bare, ready for the grammar card: add -i and they mean my head, my back.",
+   "vocab": [
+    {"mt": "ras", "en": "head", "icon": "🗣️"},
+    {"mt": "dahar", "en": "back", "icon": "🔙"},
+    {"mt": "żaqq", "en": "stomach", "icon": "🫃"},
+    {"mt": "sider", "en": "chest", "icon": "🫁"},
+    {"mt": "riġel", "en": "leg", "icon": "🦵"},
+    {"mt": "id", "en": "hand", "icon": "✋"}
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "match",
+     "items": [
+      {"mt": "ras", "en": "head"},
+      {"mt": "dahar", "en": "back"},
+      {"mt": "żaqq", "en": "stomach"},
+      {"mt": "sider", "en": "chest"},
+      {"mt": "riġel", "en": "leg"},
+      {"mt": "id", "en": "hand"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dar15",
+   "icon": "🏠",
+   "title": "Around the house",
+   "subtitle": "The rooms and what's in them",
+   "intro": "A home visit moves between three rooms: the bedroom, the bathroom and the kitchen.",
+   "vocab": [
+    {"mt": "kamra tas-sodda", "en": "bedroom", "icon": "🛏️", "note": "Literally: room of the bed."},
+    {"mt": "kamra tal-banju", "en": "bathroom", "icon": "🛁"},
+    {"mt": "kċina", "en": "kitchen", "icon": "🍳"},
+    {"mt": "sodda", "en": "bed", "icon": "🛏️"},
+    {"mt": "kutra", "en": "blanket", "icon": "🧣"},
+    {"mt": "xugaman", "en": "towel", "icon": "🧻"},
+    {"mt": "sapuna", "en": "soap", "icon": "🧼"},
+    {"mt": "tazza", "en": "glass", "icon": "🥛"},
+    {"mt": "kikkra", "en": "teacup", "icon": "☕"},
+    {"mt": "siġġu tar-roti", "en": "wheelchair", "icon": "🦽", "note": "Literally: chair of the wheels."}
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "bucket",
+     "batch": 6,
+     "title": "Into the room",
+     "instructions": "Pick an item, then tap the room it belongs in.",
+     "choices": ["kamra tas-sodda", "kamra tal-banju", "kċina"],
+     "items": [
+      {"word": "sodda", "answer": "kamra tas-sodda"},
+      {"word": "kutra", "answer": "kamra tas-sodda"},
+      {"word": "xugaman", "answer": "kamra tal-banju"},
+      {"word": "sapuna", "answer": "kamra tal-banju"},
+      {"word": "tazza", "answer": "kċina"},
+      {"word": "ilma", "answer": "kċina"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hin15",
+   "icon": "🗓️",
+   "title": "Doses and the week",
+   "subtitle": "How many, what time of day, which day",
+   "intro": "A care plan is numbers, times of day and days of the week. Learn these and you can read a dose and fill in a weekly schedule.",
+   "vocab": [
+    {"mt": "filgħodu", "en": "in the morning", "icon": "🌅"},
+    {"mt": "waranofsinhar", "en": "in the afternoon", "icon": "☀️", "note": "One word. Literally: after midday."},
+    {"mt": "filgħaxija", "en": "in the evening", "icon": "🌙"},
+    {"mt": "illum", "en": "today", "icon": "📍"},
+    {"mt": "għada", "en": "tomorrow", "icon": "➡️"},
+    {"mt": "kuljum", "en": "every day", "icon": "🔁"},
+    {"mt": "it-Tnejn", "en": "Monday", "icon": "1️⃣"},
+    {"mt": "it-Tlieta", "en": "Tuesday", "icon": "2️⃣"},
+    {"mt": "l-Erbgħa", "en": "Wednesday", "icon": "3️⃣"},
+    {"mt": "il-Ħamis", "en": "Thursday", "icon": "4️⃣"},
+    {"mt": "il-Ġimgħa", "en": "Friday", "icon": "5️⃣"},
+    {"mt": "is-Sibt", "en": "Saturday", "icon": "6️⃣"},
+    {"mt": "il-Ħadd", "en": "Sunday", "icon": "7️⃣", "note": "On a day, say nhar: nhar il-Ħadd, on Sunday."},
+    {"mt": "waħda", "en": "one", "icon": "💊", "note": "It comes after the noun: pillola waħda, one pill."},
+    {"mt": "żewġ", "en": "two", "icon": "💊", "note": "It comes before the noun: żewġ pilloli, two pills."},
+    {"mt": "tliet", "en": "three", "icon": "💊", "note": "Before the noun too: tliet pilloli, three pills."}
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "pickparts",
+     "max": 5,
+     "title": "Pharmacy counter",
+     "instructions": "Read the dose, then pick how many pills and when.",
+     "groups": [
+      {"key": "pills", "label": "How many pills?", "choices": [
+       {"value": "1", "label": "💊"},
+       {"value": "2", "label": "💊💊"},
+       {"value": "3", "label": "💊💊💊"}
+      ]},
+      {"key": "time", "label": "When?", "choices": [
+       {"value": "morning", "label": "🌅 Morning"},
+       {"value": "afternoon", "label": "☀️ Afternoon"},
+       {"value": "evening", "label": "🌙 Evening"}
+      ]}
+     ],
+     "items": [
+      {"mt": "Pillola waħda filgħodu", "en": "One pill in the morning", "answers": {"pills": "1", "time": "morning"}},
+      {"mt": "Żewġ pilloli filgħaxija", "en": "Two pills in the evening", "answers": {"pills": "2", "time": "evening"}},
+      {"mt": "Tliet pilloli waranofsinhar", "en": "Three pills in the afternoon", "answers": {"pills": "3", "time": "afternoon"}},
+      {"mt": "Żewġ pilloli filgħodu", "en": "Two pills in the morning", "answers": {"pills": "2", "time": "morning"}},
+      {"mt": "Pillola waħda filgħaxija", "en": "One pill in the evening", "answers": {"pills": "1", "time": "evening"}}
+     ]
+    },
+    {
+     "id": "ex2",
+     "type": "grid",
+     "title": "Care schedule",
+     "instructions": "Read each task, then tap its slot in the week.",
+     "rows": [
+      {"key": "mon", "label": "Mon"},
+      {"key": "tue", "label": "Tue"},
+      {"key": "wed", "label": "Wed"},
+      {"key": "thu", "label": "Thu"},
+      {"key": "fri", "label": "Fri"},
+      {"key": "sat", "label": "Sat"},
+      {"key": "sun", "label": "Sun"},
+      {"key": "daily", "label": "Every day"}
+     ],
+     "cols": [
+      {"key": "morning", "label": "Morning"},
+      {"key": "afternoon", "label": "Afternoon"},
+      {"key": "evening", "label": "Evening"}
+     ],
+     "items": [
+      {"mt": "Il-fiżjo nhar it-Tlieta filgħodu", "en": "Physio on Tuesday morning", "card": "Physio", "icon": "🏃", "row": "tue", "col": "morning"},
+      {"mt": "It-tabib nhar il-Ħamis waranofsinhar", "en": "The doctor on Thursday afternoon", "card": "Doctor", "icon": "🩺", "row": "thu", "col": "afternoon"},
+      {"mt": "Id-doċċa nhar it-Tnejn filgħodu", "en": "Shower on Monday morning", "card": "Shower", "icon": "🚿", "row": "mon", "col": "morning"},
+      {"mt": "Il-familja nhar il-Ħadd waranofsinhar", "en": "Family visit on Sunday afternoon", "card": "Family", "icon": "👨‍👩‍👧", "row": "sun", "col": "afternoon"},
+      {"mt": "Il-mediċina kuljum filgħaxija", "en": "Medicine every day in the evening", "card": "Medicine", "icon": "💊", "row": "daily", "col": "evening"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zjara15",
+   "icon": "🏡",
+   "title": "A morning visit · a chat",
+   "subtitle": "Mary, a carer, visits Ġużeppi at home",
+   "intro": "Ġużeppi has a sore back today. Watch how Mary checks on him, gives him his medicine and gets him moving.",
+   "speakers": ["👩", "👴"],
+   "dialogue": [
+    {"mt": "Bonġu, Ġużeppi! Kif int illum?", "en": "Good morning, Ġużeppi! How are you today?"},
+    {"mt": "Mhux ħażin, imma għandi uġigħ f'dahri.", "en": "Not bad, but I have pain in my back."},
+    {"mt": "Ftit jew ħafna?", "en": "A little or a lot?"},
+    {"mt": "Ftit.", "en": "A little."},
+    {"mt": "Wasal il-ħin tal-mediċina. Ħu din il-pillola mal-ilma.", "en": "It's time for your medicine. Take this pill with water."},
+    {"mt": "Grazzi.", "en": "Thank you."},
+    {"mt": "Issa qum bil-mod. Żomm miegħi.", "en": "Now get up slowly. Hold on to me."},
+    {"mt": "Okay.", "en": "Okay."},
+    {"mt": "Ejja nimxu ftit sal-kċina. Trid tiekol?", "en": "Let's walk a little to the kitchen. Do you want to eat?"},
+    {"mt": "Iva, jekk jogħġbok.", "en": "Yes, please."}
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "build",
+     "max": 4,
+     "items": [
+      {"mt": "Għandi uġigħ f'dahri", "en": "I have pain in my back"},
+      {"mt": "Issa qum bil-mod", "en": "Now get up slowly"},
+      {"mt": "Ejja nimxu ftit sal-kċina", "en": "Let's walk a little to the kitchen"},
+      {"mt": "Iva, jekk jogħġbok", "en": "Yes, please"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grammar15",
+   "icon": "📖",
+   "title": "Grammar",
+   "subtitle": "Il-grammatika: \"my\" with body parts",
+   "intro": "Patients tell you where it hurts with one pattern: Għandi uġigħ f'… (I have pain in my …).",
+   "rules": [
+    {
+     "id": "my-body",
+     "title": "My head, my back: add -i",
+     "explanation": "Add -i to a body part to say my. Put f' in front and it means in my. Some words drop a vowel when the ending is added (dahar becomes dahri, riġel becomes riġli). You only need to recognise these.",
+     "rows": [
+      {"person": "ras", "form": "rasi · f'rasi", "say": "rasi", "en": "my head · in my head"},
+      {"person": "dahar", "form": "dahri · f'dahri", "say": "dahri", "en": "my back · in my back"},
+      {"person": "żaqq", "form": "żaqqi · f'żaqqi", "say": "żaqqi", "en": "my stomach · in my stomach"},
+      {"person": "sider", "form": "sidri · f'sidri", "say": "sidri", "en": "my chest · in my chest"},
+      {"person": "riġel", "form": "riġli · f'riġli", "say": "riġli", "en": "my leg · in my leg"}
+     ],
+     "examples": [
+      {"mt": "Għandi uġigħ f'dahri.", "en": "I have pain in my back."},
+      {"mt": "Għandi uġigħ f'rasi.", "en": "I have pain in my head."},
+      {"mt": "Għandi uġigħ f'riġli.", "en": "I have pain in my leg."}
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "id": "g15match",
+     "type": "match",
+     "title": "Where does it hurt?",
+     "items": [
+      {"mt": "f'rasi", "en": "in my head"},
+      {"mt": "f'dahri", "en": "in my back"},
+      {"mt": "f'żaqqi", "en": "in my stomach"},
+      {"mt": "f'sidri", "en": "in my chest"},
+      {"mt": "f'riġli", "en": "in my leg"}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "icon": "📚",
+   "title": "Vocabulary",
+   "subtitle": "All the words in this unit",
+   "groups": [
+    {"title": "People and care", "items": [
+     {"mt": "tabib", "en": "doctor", "icon": "🩺"},
+     {"mt": "infermier / infermiera", "en": "nurse (m / f)", "icon": "🧑‍⚕️"},
+     {"mt": "mediċina", "en": "medicine", "icon": "🧴"},
+     {"mt": "pillola / pilloli", "en": "pill / pills", "icon": "💊"},
+     {"mt": "uġigħ", "en": "pain", "icon": "🤕"},
+     {"mt": "ilma", "en": "water", "icon": "💧"},
+     {"mt": "fiżjo", "en": "physio", "icon": "🏃"},
+     {"mt": "doċċa", "en": "shower", "icon": "🚿"}
+    ]},
+    {"title": "The body", "items": [
+     {"mt": "ras", "en": "head", "icon": "🗣️"},
+     {"mt": "dahar", "en": "back", "icon": "🔙"},
+     {"mt": "żaqq", "en": "stomach", "icon": "🫃"},
+     {"mt": "sider", "en": "chest", "icon": "🫁"},
+     {"mt": "riġel", "en": "leg", "icon": "🦵"},
+     {"mt": "id", "en": "hand", "icon": "✋"}
+    ]},
+    {"title": "Around the house", "items": [
+     {"mt": "kamra tas-sodda", "en": "bedroom", "icon": "🛏️"},
+     {"mt": "kamra tal-banju", "en": "bathroom", "icon": "🛁"},
+     {"mt": "kċina", "en": "kitchen", "icon": "🍳"},
+     {"mt": "sodda", "en": "bed", "icon": "🛏️"},
+     {"mt": "kutra", "en": "blanket", "icon": "🧣"},
+     {"mt": "xugaman", "en": "towel", "icon": "🧻"},
+     {"mt": "sapuna", "en": "soap", "icon": "🧼"},
+     {"mt": "tazza", "en": "glass", "icon": "🥛"},
+     {"mt": "kikkra", "en": "teacup", "icon": "☕"},
+     {"mt": "siġġu tar-roti", "en": "wheelchair", "icon": "🦽"}
+    ]},
+    {"title": "Time", "items": [
+     {"mt": "filgħodu", "en": "in the morning", "icon": "🌅"},
+     {"mt": "waranofsinhar", "en": "in the afternoon", "icon": "☀️"},
+     {"mt": "filgħaxija", "en": "in the evening", "icon": "🌙"},
+     {"mt": "illum", "en": "today", "icon": "📍"},
+     {"mt": "għada", "en": "tomorrow", "icon": "➡️"},
+     {"mt": "kuljum", "en": "every day", "icon": "🔁"},
+     {"mt": "it-Tnejn", "en": "Monday", "icon": "1️⃣"},
+     {"mt": "it-Tlieta", "en": "Tuesday", "icon": "2️⃣"},
+     {"mt": "l-Erbgħa", "en": "Wednesday", "icon": "3️⃣"},
+     {"mt": "il-Ħamis", "en": "Thursday", "icon": "4️⃣"},
+     {"mt": "il-Ġimgħa", "en": "Friday", "icon": "5️⃣"},
+     {"mt": "is-Sibt", "en": "Saturday", "icon": "6️⃣"},
+     {"mt": "il-Ħadd", "en": "Sunday", "icon": "7️⃣"}
+    ]},
+    {"title": "Numbers", "items": [
+     {"mt": "waħda", "en": "one (pillola waħda)", "icon": "💊"},
+     {"mt": "żewġ", "en": "two (żewġ pilloli)", "icon": "💊"},
+     {"mt": "tliet", "en": "three (tliet pilloli)", "icon": "💊"}
+    ]}
+   ]
+  }
+ ]
+}

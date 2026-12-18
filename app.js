@@ -16,11 +16,11 @@
 //   - VERSION below                    (in-app footer + ?v= cache buster)
 //   - <script src="app.js?v=..."> tag in index.html
 //   - CACHE_NAME in sw.js              (forces SW reinstall)
-const VERSION = "1.3.0";
+const VERSION = "1.4.0";
 // BUILD changes on EVERY content/code push (VERSION stays pinned to the native
 // release). The footer shows it so you can confirm at a glance you're on the
 // latest local/preview build — match it against the sw.js CACHE_NAME suffix.
-const BUILD = "dev1216100023";
+const BUILD = "dev1218110700";
 // Bump ONLY when audio clips are regenerated (re-voiced). Audio filenames are
 // sha1(mt) so a re-voiced clip keeps its name; without a changing query the
 // browser/SW serve the OLD cached audio. play() busts on this.
@@ -3799,6 +3799,8 @@ function pruneDeadSteps(sec){
 //   type "match"   → makeMatchStep      · ex.items[…], ex.leftField/rightField, ex.title
 //   type "build"   → makeBuildStep      · ex.items[{mt,en}]
 //   type "listen"  → makeListenStep     · ex.items[{mt,en}]
+//   type "pickparts" → makePickPartsStep · ex.items[{mt,en,answers}], ex.groups[{key,label,choices}]
+//   type "grid"    → makeGridStep       · ex.items[{mt,card,icon,row,col}], ex.rows, ex.cols
 // match/build/listen makers read a SECTION field (not the exercises array), so we
 // expose ex.items under a derived field name; renderer+count wiring is idempotent.
 function wireDataExercise(sec, ex){
@@ -3835,6 +3837,14 @@ function wireDataExercise(sec, ex){
     case "recall":
       STEP_RENDERERS[fid] = makeRecallStep(ex.id);
       STEP_COUNTS[fid] = s => Math.min(ex.max || 5, itemsOf(s).length) || 1;
+      break;
+    case "pickparts":
+      STEP_RENDERERS[fid] = makePickPartsStep(ex.id);
+      STEP_COUNTS[fid] = s => Math.min(ex.max || 5, itemsOf(s).length) || 1;
+      break;
+    case "grid":
+      STEP_RENDERERS[fid] = makeGridStep(ex.id);
+      STEP_COUNTS[fid] = () => 1;
       break;
     default: return;                       // unknown type → not ours; leave alone
   }
@@ -4689,6 +4699,152 @@ function makeMcStep(exId, opts){
       chips.appendChild(b);
     });
     card.appendChild(chips);
+    root.appendChild(skipBtn(onNext));
+  });
+}
+
+// ── Reusable data-driven exercise types (U15 onward) ─────────────────────────
+// The prompt line is Maltese TEXT, with a 🔊 button only once a clip exists, so
+// these work before a unit is voiced (audio is added after content approval).
+(function injectU15ExerciseStyles(){
+  if(document.getElementById("u15-ex-css")) return;
+  const s = el("style"); s.id = "u15-ex-css";
+  s.textContent =
+    ".pp-group{margin-top:14px}.pp-group h4{margin:0 0 4px;font-size:.92rem;color:var(--ink-2);font-weight:600}" +
+    ".pp-group .chips{margin-top:6px}.chip.sel{border-color:var(--primary);background:#e6f2f1}" +
+    ".grid-task{display:flex;align-items:center;gap:10px;padding:12px 14px;border:2px dashed var(--primary);border-radius:14px;background:#f3faf9;margin-top:10px}" +
+    ".grid-task .icon{font-size:1.6rem}.grid-task .mtline{font-size:1.15rem}" +
+    ".care-grid{display:grid;grid-template-columns:minmax(64px,auto) repeat(var(--cols),1fr);gap:5px;margin-top:12px;align-items:stretch}" +
+    ".care-grid .gh{font-size:.8rem;color:var(--ink-2);text-align:center;font-weight:600;padding:2px 0}" +
+    ".care-grid .gr{font-size:.82rem;color:var(--ink-2);font-weight:600;display:flex;align-items:center}" +
+    ".care-grid .gc{min-height:46px;border:2px solid var(--line);border-radius:10px;background:var(--card);padding:2px;font-size:.72rem;line-height:1.15;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--primary-2);font-weight:700;cursor:pointer}" +
+    ".care-grid .gc.filled{background:var(--good-bg);border-color:var(--good);color:var(--good);cursor:default}" +
+    ".care-grid .gc.wrong{background:var(--bad-bg);border-color:var(--bad)}" +
+    ".care-grid .gc .gi{font-size:1.1rem}";
+  document.head.appendChild(s);
+})();
+
+// The prompt line shared by both types: optional icon, Maltese text, audio if voiced.
+function u15PromptRow(item){
+  const row = el("div","row");
+  if(item.mt && audioSrcFor(item.mt)) row.appendChild(audioBtn(item.mt, {size:"lg"}));
+  const w = el("div","grow");
+  w.appendChild(el("div","mtline", item.mt || ""));
+  row.appendChild(w);
+  return row;
+}
+
+// type "pickparts": read (later: hear) one line, then answer it in several parts,
+// one chip per group (e.g. how many pills + what time of day). Checked once every
+// group has a pick. ex.groups[{key,label,choices[{value,label}]}],
+// ex.items[{mt,en,answers:{<key>:<value>}}].
+function makePickPartsStep(exId){
+  return scored((root, sec, idx, onNext) => {
+    const ex = sec.exercises.find(e=>e.id===exId);
+    const item = ex.items[idx % ex.items.length];
+    const card = el("div","card");
+    if(ex.title) card.appendChild(el("h3","",ex.title));
+    if(ex.instructions) card.appendChild(el("p","muted",ex.instructions));
+    card.appendChild(u15PromptRow(item));
+    const picks = {};
+    const groupEls = [];
+    let done = false;
+    const labelOf = (g, v) => ((g.choices.find(c=>c.value===v) || {}).label || v);
+    function check(){
+      if(done || ex.groups.some(g => picks[g.key] === undefined)) return;
+      done = true;
+      const ok = ex.groups.every(g => picks[g.key] === item.answers[g.key]);
+      groupEls.forEach(({g, chips}) => [...chips.children].forEach(b => {
+        b.disabled = true;
+        b.classList.remove("sel");
+        if(b.dataset.value === item.answers[g.key]) b.classList.add("right");
+        else if(b.dataset.value === picks[g.key]) b.classList.add("wrong");
+      }));
+      const detail = item.mt + (item.en ? " = " + item.en : "");
+      if(ok){ awardCorrect(5); if(audioSrcFor(item.mt)) play(item.mt); showFeedback(true,"Sewwa!", detail, onNext); }
+      else {
+        awardWrong();
+        const want = ex.groups.map(g => labelOf(g, item.answers[g.key])).join(", ");
+        showFeedback(false,"Not quite.", detail + " (" + want + ")", onNext);
+      }
+    }
+    ex.groups.forEach(g => {
+      const wrap = el("div","pp-group");
+      wrap.appendChild(el("h4","", g.label));
+      const chips = el("div","chips");
+      g.choices.forEach(c => {
+        const b = el("button","chip", c.label);
+        b.dataset.value = c.value;
+        b.addEventListener("click", ()=>{
+          if(done) return;
+          [...chips.children].forEach(x=>x.classList.remove("sel"));
+          b.classList.add("sel"); picks[g.key] = c.value; check();
+        });
+        chips.appendChild(b);
+      });
+      wrap.appendChild(chips); card.appendChild(wrap);
+      groupEls.push({g, chips});
+    });
+    root.appendChild(card);
+    root.appendChild(skipBtn(onNext));
+  });
+}
+
+// type "grid": a planner (rows x columns, e.g. days x times of day). One task at a
+// time; tap its slot and the task card drops in. All tasks on one screen.
+// ex.rows[{key,label}], ex.cols[{key,label,title}], ex.items[{mt,en,card,icon,row,col}].
+function makeGridStep(exId){
+  return scored((root, sec, idx, onNext) => {
+    const ex = sec.exercises.find(e=>e.id===exId);
+    const tasks = shuffled(ex.items);
+    let k = 0;
+    const card = el("div","card");
+    if(ex.title) card.appendChild(el("h3","",ex.title));
+    if(ex.instructions) card.appendChild(el("p","muted",ex.instructions));
+    const taskBox = el("div","grid-task");
+    card.appendChild(taskBox);
+    const grid = el("div","care-grid");
+    grid.style.setProperty("--cols", ex.cols.length);
+    grid.appendChild(el("div",""));
+    ex.cols.forEach(c => { const h = el("div","gh", c.label); if(c.title) h.title = c.title; grid.appendChild(h); });
+    const cells = {};
+    ex.rows.forEach(r => {
+      grid.appendChild(el("div","gr", r.label));
+      ex.cols.forEach(c => {
+        const cell = el("button","gc");
+        cell.setAttribute("aria-label", r.label + ", " + (c.title || c.label));
+        cell.addEventListener("click", ()=>tap(r.key, c.key, cell));
+        cells[r.key + "|" + c.key] = cell;
+        grid.appendChild(cell);
+      });
+    });
+    card.appendChild(grid);
+    if(ex.cols.some(c=>c.title)) card.appendChild(el("p","muted center", ex.cols.map(c => c.label + " " + (c.title||"")).join("  ·  ")));
+    root.appendChild(card);
+    function showTask(){
+      taskBox.innerHTML = "";
+      const t = tasks[k];
+      if(t.icon) taskBox.appendChild(el("span","icon", t.icon));
+      const row = u15PromptRow(t); row.classList.add("grow");
+      taskBox.appendChild(row);
+      if(audioSrcFor(t.mt)) setTimeout(()=>play(t.mt), 250);
+    }
+    function tap(rk, ck, cell){
+      if(k >= tasks.length || cell.classList.contains("filled")) return;
+      const t = tasks[k];
+      if(t.row === rk && t.col === ck){
+        awardCorrect(3);
+        cell.classList.add("filled"); cell.disabled = true;
+        if(t.icon) cell.appendChild(el("span","gi", t.icon));
+        cell.appendChild(el("span","", t.card || t.en || ""));
+        k++;
+        if(k < tasks.length) showTask();
+        else { taskBox.innerHTML = ""; taskBox.appendChild(el("div","grow mtline","✓")); showFeedback(true,"Sewwa!","The week is planned.", onNext); }
+      } else {
+        awardWrong(); cell.classList.add("wrong"); setTimeout(()=>cell.classList.remove("wrong"), 600);
+      }
+    }
+    showTask();
     root.appendChild(skipBtn(onNext));
   });
 }
