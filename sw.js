@@ -12,7 +12,7 @@
  */
 // Cache name carries the app version so a fresh install + activation happens
 // on every release. Mirrors package.json + app.js VERSION.
-const CACHE_NAME = "maltiongthego-1.4.0-dev1218174827";
+const CACHE_NAME = "maltiongthego-1.4.0-dev1218175324";
 const APP_SHELL = [
   "./",
   "./index.html",

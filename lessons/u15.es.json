@@ -1,0 +1,1293 @@
+{
+ "id": "u15",
+ "title": "Maltés para la salud",
+ "subtitle": "Cuidar a alguien en casa: cómo se siente, su medicina, moverse con seguridad y su semana",
+ "sections": [
+  {
+   "id": "phrases15",
+   "icon": "💬",
+   "title": "Frases clave",
+   "subtitle": "Veinte frases para una visita de cuidado",
+   "intro": "Estas son las frases que un cuidador dice cada día. Los pacientes suelen contestar en maltés aunque hablen inglés, así que unas pocas palabras ayudan mucho.",
+   "items": [
+    {
+     "mt": "Bonġu!",
+     "en": "¡Buenos días!",
+     "icon": "🌅"
+    },
+    {
+     "mt": "Kif int illum?",
+     "en": "¿Cómo estás hoy?",
+     "icon": "🙂"
+    },
+    {
+     "mt": "Jien qiegħda hawn biex ngħinek.",
+     "en": "Estoy aquí para ayudarte.",
+     "icon": "🤝",
+     "note": "Lo dice una mujer. Un hombre dice: Jien qiegħed hawn biex ngħinek."
+    },
+    {
+     "mt": "Kif qed tħossok?",
+     "en": "¿Cómo te sientes?",
+     "icon": "💭"
+    },
+    {
+     "mt": "Muġugħ?",
+     "en": "¿Te duele?",
+     "icon": "🤕",
+     "note": "A un hombre. A una mujer: Muġugħa?"
+    },
+    {
+     "mt": "Fejn qed tħoss l-uġigħ?",
+     "en": "¿Dónde sientes el dolor?",
+     "icon": "📍"
+    },
+    {
+     "mt": "Ftit jew ħafna?",
+     "en": "¿Poco o mucho?",
+     "icon": "⚖️"
+    },
+    {
+     "mt": "Ħu nifs.",
+     "en": "Respira hondo.",
+     "icon": "🌬️"
+    },
+    {
+     "mt": "Wasal il-ħin tal-mediċina.",
+     "en": "Es la hora de tu medicina.",
+     "icon": "⏰"
+    },
+    {
+     "mt": "Ħu din il-pillola mal-ilma.",
+     "en": "Tómate esta pastilla con agua.",
+     "icon": "💊"
+    },
+    {
+     "mt": "Trid tiekol?",
+     "en": "¿Quieres comer?",
+     "icon": "🍽️"
+    },
+    {
+     "mt": "Trid ftit ilma?",
+     "en": "¿Quieres un poco de agua?",
+     "icon": "🥛"
+    },
+    {
+     "mt": "Għandek bżonn tmur sal-kamra tal-banju?",
+     "en": "¿Necesitas ir al baño?",
+     "icon": "🚻",
+     "note": "Literalmente: ¿necesitas ir al cuarto de baño?"
+    },
+    {
+     "mt": "Ħa ngħinek.",
+     "en": "Deja que te ayude.",
+     "icon": "🤲"
+    },
+    {
+     "mt": "Qum bil-mod.",
+     "en": "Levántate despacio.",
+     "icon": "🐢"
+    },
+    {
+     "mt": "Poġġi bilqiegħda.",
+     "en": "Siéntate.",
+     "icon": "🪑"
+    },
+    {
+     "mt": "Żomm miegħi.",
+     "en": "Agárrate a mí.",
+     "icon": "🫱"
+    },
+    {
+     "mt": "Ejja nimxu ftit.",
+     "en": "Vamos a caminar un poco.",
+     "icon": "🚶"
+    },
+    {
+     "mt": "Qed tħoss il-bard?",
+     "en": "¿Tienes frío?",
+     "icon": "🥶"
+    },
+    {
+     "mt": "Ċempel lit-tabib!",
+     "en": "¡Llama al médico!",
+     "icon": "📞"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "match",
+     "items": [
+      {
+       "mt": "Kif qed tħossok?",
+       "en": "¿Cómo te sientes?"
+      },
+      {
+       "mt": "Ftit jew ħafna?",
+       "en": "¿Poco o mucho?"
+      },
+      {
+       "mt": "Ħu nifs.",
+       "en": "Respira hondo."
+      },
+      {
+       "mt": "Qum bil-mod.",
+       "en": "Levántate despacio."
+      },
+      {
+       "mt": "Poġġi bilqiegħda.",
+       "en": "Siéntate."
+      },
+      {
+       "mt": "Ċempel lit-tabib!",
+       "en": "¡Llama al médico!"
+      }
+     ]
+    },
+    {
+     "id": "ex2",
+     "type": "build",
+     "max": 5,
+     "items": [
+      {
+       "mt": "Fejn qed tħoss l-uġigħ?",
+       "en": "¿Dónde sientes el dolor?"
+      },
+      {
+       "mt": "Wasal il-ħin tal-mediċina.",
+       "en": "Es la hora de tu medicina."
+      },
+      {
+       "mt": "Ħu din il-pillola mal-ilma.",
+       "en": "Tómate esta pastilla con agua."
+      },
+      {
+       "mt": "Ejja nimxu ftit.",
+       "en": "Vamos a caminar un poco."
+      },
+      {
+       "mt": "Qed tħoss il-bard?",
+       "en": "¿Tienes frío?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "care15",
+   "icon": "🧑‍⚕️",
+   "title": "Personas y cuidados",
+   "subtitle": "Quién viene y qué le das",
+   "intro": "Las personas y las cosas de una visita de cuidado.",
+   "vocab": [
+    {
+     "mt": "tabib",
+     "en": "médico",
+     "icon": "🩺"
+    },
+    {
+     "mt": "infermier / infermiera",
+     "en": "enfermero / enfermera",
+     "icon": "🧑‍⚕️",
+     "note": "Infermier para un hombre, infermiera para una mujer."
+    },
+    {
+     "mt": "mediċina",
+     "en": "medicina",
+     "icon": "🧴"
+    },
+    {
+     "mt": "pillola / pilloli",
+     "en": "pastilla / pastillas",
+     "icon": "💊"
+    },
+    {
+     "mt": "uġigħ",
+     "en": "dolor",
+     "icon": "🤕"
+    },
+    {
+     "mt": "ilma",
+     "en": "agua",
+     "icon": "💧"
+    },
+    {
+     "mt": "fiżjoterapija",
+     "en": "fisioterapia",
+     "icon": "🏃",
+     "note": "Dilo siempre completo: la gente casi no usa fiżjo."
+    },
+    {
+     "mt": "doċċa",
+     "en": "ducha",
+     "icon": "🚿"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "match",
+     "items": [
+      {
+       "mt": "tabib",
+       "en": "médico"
+      },
+      {
+       "mt": "mediċina",
+       "en": "medicina"
+      },
+      {
+       "mt": "uġigħ",
+       "en": "dolor"
+      },
+      {
+       "mt": "ilma",
+       "en": "agua"
+      },
+      {
+       "mt": "fiżjoterapija",
+       "en": "fisioterapia"
+      },
+      {
+       "mt": "doċċa",
+       "en": "ducha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "body15",
+   "icon": "🫀",
+   "title": "El cuerpo",
+   "subtitle": "Dónde duele",
+   "intro": "Las viste en la Unidad 13 con el artículo (ir-ras, id-dahar). Aquí van solas, listas para la tarjeta de gramática sobre dónde duele.",
+   "vocab": [
+    {
+     "mt": "ras",
+     "en": "cabeza",
+     "icon": "🗣️"
+    },
+    {
+     "mt": "dahar",
+     "en": "espalda",
+     "icon": "🔙"
+    },
+    {
+     "mt": "żaqq",
+     "en": "estómago",
+     "icon": "🫃"
+    },
+    {
+     "mt": "sider",
+     "en": "pecho",
+     "icon": "🫁"
+    },
+    {
+     "mt": "riġel",
+     "en": "pierna",
+     "icon": "🦵"
+    },
+    {
+     "mt": "id",
+     "en": "mano",
+     "icon": "✋"
+    }
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "match",
+     "items": [
+      {
+       "mt": "ras",
+       "en": "cabeza"
+      },
+      {
+       "mt": "dahar",
+       "en": "espalda"
+      },
+      {
+       "mt": "żaqq",
+       "en": "estómago"
+      },
+      {
+       "mt": "sider",
+       "en": "pecho"
+      },
+      {
+       "mt": "riġel",
+       "en": "pierna"
+      },
+      {
+       "mt": "id",
+       "en": "mano"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sodda15",
+   "icon": "🛏️",
+   "title": "Junto a la cama",
+   "subtitle": "Lo que un paciente tiene a mano",
+   "intro": "Las habitaciones y los muebles están en la Unidad 11. Aquí está lo que un paciente necesita al alcance de la cama, y lo que va en el baño.",
+   "vocab": [
+    {
+     "mt": "sodda tal-isptar",
+     "en": "cama de hospital",
+     "icon": "🛏️",
+     "note": "Isptar es hospital. En la Unidad 11 viste sodda, la cama de casa."
+    },
+    {
+     "mt": "sodda",
+     "en": "cama",
+     "icon": "🛏️"
+    },
+    {
+     "mt": "mħadda",
+     "en": "almohada",
+     "icon": "💤"
+    },
+    {
+     "mt": "liżar",
+     "en": "sábana",
+     "icon": "🧺",
+     "note": "Plural: lożor, las sábanas."
+    },
+    {
+     "mt": "kutra",
+     "en": "manta",
+     "icon": "🧣"
+    },
+    {
+     "mt": "kommodina",
+     "en": "mesita de noche",
+     "icon": "🗄️",
+     "note": "La viste en la Unidad 11."
+    },
+    {
+     "mt": "qanpiena",
+     "en": "timbre de llamada",
+     "icon": "🔔",
+     "note": "Literalmente: una campana."
+    },
+    {
+     "mt": "nuċċali",
+     "en": "gafas",
+     "icon": "👓"
+    },
+    {
+     "mt": "snien foloz",
+     "en": "dentadura postiza",
+     "icon": "🦷",
+     "note": "Literalmente: dientes falsos."
+    },
+    {
+     "mt": "termometru",
+     "en": "termómetro",
+     "icon": "🌡️"
+    },
+    {
+     "mt": "tazza",
+     "en": "vaso",
+     "icon": "🥛"
+    },
+    {
+     "mt": "xugaman",
+     "en": "toalla",
+     "icon": "🧻"
+    },
+    {
+     "mt": "sapuna",
+     "en": "jabón",
+     "icon": "🧼"
+    },
+    {
+     "mt": "siġġu tar-roti",
+     "en": "silla de ruedas",
+     "icon": "🦽",
+     "note": "Literalmente: silla de las ruedas."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "bucket",
+     "batch": 9,
+     "title": "¿Dónde va?",
+     "instructions": "Elige un objeto y toca dónde va.",
+     "choices": [
+      "fuq is-sodda",
+      "fuq il-kommodina",
+      "fil-kamra tal-banju"
+     ],
+     "items": [
+      {
+       "word": "mħadda",
+       "answer": "fuq is-sodda"
+      },
+      {
+       "word": "liżar",
+       "answer": "fuq is-sodda"
+      },
+      {
+       "word": "kutra",
+       "answer": "fuq is-sodda"
+      },
+      {
+       "word": "nuċċali",
+       "answer": "fuq il-kommodina"
+      },
+      {
+       "word": "tazza",
+       "answer": "fuq il-kommodina"
+      },
+      {
+       "word": "qanpiena",
+       "answer": "fuq il-kommodina"
+      },
+      {
+       "word": "xugaman",
+       "answer": "fil-kamra tal-banju"
+      },
+      {
+       "word": "sapuna",
+       "answer": "fil-kamra tal-banju"
+      },
+      {
+       "word": "snien foloz",
+       "answer": "fil-kamra tal-banju"
+      }
+     ]
+    },
+    {
+     "id": "ex2",
+     "type": "match",
+     "items": [
+      {
+       "mt": "mħadda",
+       "en": "almohada"
+      },
+      {
+       "mt": "liżar",
+       "en": "sábana"
+      },
+      {
+       "mt": "qanpiena",
+       "en": "timbre de llamada"
+      },
+      {
+       "mt": "nuċċali",
+       "en": "gafas"
+      },
+      {
+       "mt": "termometru",
+       "en": "termómetro"
+      },
+      {
+       "mt": "siġġu tar-roti",
+       "en": "silla de ruedas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hin15",
+   "icon": "🗓️",
+   "title": "Dosis y la semana",
+   "subtitle": "Cuántas, a qué hora del día, qué día",
+   "intro": "Un plan de cuidados son números, momentos del día y días de la semana. Apréndelos y podrás leer una dosis y rellenar un horario semanal.",
+   "vocab": [
+    {
+     "mt": "filgħodu",
+     "en": "por la mañana",
+     "icon": "🌅"
+    },
+    {
+     "mt": "waranofsinhar",
+     "en": "por la tarde",
+     "icon": "☀️",
+     "note": "Una sola palabra. Literalmente: después del mediodía."
+    },
+    {
+     "mt": "filgħaxija",
+     "en": "por la noche",
+     "icon": "🌙"
+    },
+    {
+     "mt": "illum",
+     "en": "hoy",
+     "icon": "📍"
+    },
+    {
+     "mt": "għada",
+     "en": "mañana",
+     "icon": "➡️"
+    },
+    {
+     "mt": "kuljum",
+     "en": "todos los días",
+     "icon": "🔁"
+    },
+    {
+     "mt": "it-Tnejn",
+     "en": "lunes",
+     "icon": "1️⃣"
+    },
+    {
+     "mt": "it-Tlieta",
+     "en": "martes",
+     "icon": "2️⃣"
+    },
+    {
+     "mt": "l-Erbgħa",
+     "en": "miércoles",
+     "icon": "3️⃣"
+    },
+    {
+     "mt": "il-Ħamis",
+     "en": "jueves",
+     "icon": "4️⃣"
+    },
+    {
+     "mt": "il-Ġimgħa",
+     "en": "viernes",
+     "icon": "5️⃣"
+    },
+    {
+     "mt": "is-Sibt",
+     "en": "sábado",
+     "icon": "6️⃣"
+    },
+    {
+     "mt": "il-Ħadd",
+     "en": "domingo",
+     "icon": "7️⃣",
+     "note": "Para decir un día, usa nhar: nhar il-Ħadd, el domingo."
+    },
+    {
+     "mt": "waħda",
+     "en": "uno",
+     "icon": "💊",
+     "note": "Va después del sustantivo: pillola waħda, una pastilla."
+    },
+    {
+     "mt": "żewġ",
+     "en": "dos",
+     "icon": "💊",
+     "note": "Va antes del sustantivo: żewġ pilloli, dos pastillas."
+    },
+    {
+     "mt": "tliet",
+     "en": "tres",
+     "icon": "💊",
+     "note": "También antes del sustantivo: tliet pilloli, tres pastillas."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "pickparts",
+     "max": 5,
+     "title": "Mostrador de farmacia",
+     "instructions": "Lee la dosis y elige cuántas pastillas y cuándo.",
+     "groups": [
+      {
+       "key": "pills",
+       "label": "¿Cuántas pastillas?",
+       "choices": [
+        {
+         "value": "1",
+         "label": "💊"
+        },
+        {
+         "value": "2",
+         "label": "💊💊"
+        },
+        {
+         "value": "3",
+         "label": "💊💊💊"
+        }
+       ]
+      },
+      {
+       "key": "time",
+       "label": "¿Cuándo?",
+       "choices": [
+        {
+         "value": "morning",
+         "label": "🌅 Mañana"
+        },
+        {
+         "value": "afternoon",
+         "label": "☀️ Tarde"
+        },
+        {
+         "value": "evening",
+         "label": "🌙 Noche"
+        }
+       ]
+      }
+     ],
+     "items": [
+      {
+       "mt": "Pillola waħda filgħodu",
+       "en": "Una pastilla por la mañana",
+       "answers": {
+        "pills": "1",
+        "time": "morning"
+       }
+      },
+      {
+       "mt": "Żewġ pilloli filgħaxija",
+       "en": "Dos pastillas por la noche",
+       "answers": {
+        "pills": "2",
+        "time": "evening"
+       }
+      },
+      {
+       "mt": "Tliet pilloli waranofsinhar",
+       "en": "Tres pastillas por la tarde",
+       "answers": {
+        "pills": "3",
+        "time": "afternoon"
+       }
+      },
+      {
+       "mt": "Żewġ pilloli filgħodu",
+       "en": "Dos pastillas por la mañana",
+       "answers": {
+        "pills": "2",
+        "time": "morning"
+       }
+      },
+      {
+       "mt": "Pillola waħda filgħaxija",
+       "en": "Una pastilla por la noche",
+       "answers": {
+        "pills": "1",
+        "time": "evening"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ex2",
+     "type": "grid",
+     "title": "Horario de cuidados",
+     "instructions": "Lee cada tarea y toca su hueco en la semana.",
+     "rows": [
+      {
+       "key": "mon",
+       "label": "Lun"
+      },
+      {
+       "key": "tue",
+       "label": "Mar"
+      },
+      {
+       "key": "wed",
+       "label": "Mié"
+      },
+      {
+       "key": "thu",
+       "label": "Jue"
+      },
+      {
+       "key": "fri",
+       "label": "Vie"
+      },
+      {
+       "key": "sat",
+       "label": "Sáb"
+      },
+      {
+       "key": "sun",
+       "label": "Dom"
+      },
+      {
+       "key": "daily",
+       "label": "Todos los días"
+      }
+     ],
+     "cols": [
+      {
+       "key": "morning",
+       "label": "Mañana"
+      },
+      {
+       "key": "afternoon",
+       "label": "Tarde"
+      },
+      {
+       "key": "evening",
+       "label": "Noche"
+      }
+     ],
+     "items": [
+      {
+       "mt": "Il-fiżjoterapija nhar it-Tlieta filgħodu",
+       "en": "Fisioterapia el martes por la mañana",
+       "card": "Fisio",
+       "icon": "🏃",
+       "row": "tue",
+       "col": "morning"
+      },
+      {
+       "mt": "It-tabib nhar il-Ħamis waranofsinhar",
+       "en": "El médico el jueves por la tarde",
+       "card": "Médico",
+       "icon": "🩺",
+       "row": "thu",
+       "col": "afternoon"
+      },
+      {
+       "mt": "Id-doċċa nhar it-Tnejn filgħodu",
+       "en": "Ducha el lunes por la mañana",
+       "card": "Ducha",
+       "icon": "🚿",
+       "row": "mon",
+       "col": "morning"
+      },
+      {
+       "mt": "Il-familja nhar il-Ħadd waranofsinhar",
+       "en": "Visita de la familia el domingo por la tarde",
+       "card": "Familia",
+       "icon": "👨‍👩‍👧",
+       "row": "sun",
+       "col": "afternoon"
+      },
+      {
+       "mt": "Il-mediċina kuljum filgħaxija",
+       "en": "Medicina todos los días por la noche",
+       "card": "Medicina",
+       "icon": "💊",
+       "row": "daily",
+       "col": "evening"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zjara15",
+   "icon": "🏡",
+   "title": "Una visita por la mañana · una charla",
+   "subtitle": "Mary, una cuidadora, visita a Ġużeppi en casa",
+   "intro": "Hoy a Ġużeppi le duelen las piernas. Mira cómo Mary le pregunta cómo está, le da su medicina y le ayuda a moverse.",
+   "speakers": [
+    "👩",
+    "👴"
+   ],
+   "dialogue": [
+    {
+     "mt": "Bonġu, Ġużeppi! Kif int illum?",
+     "en": "¡Buenos días, Ġużeppi! ¿Cómo estás hoy?"
+    },
+    {
+     "mt": "Mhux ħażin, imma għandi uġigħ f'saqajja.",
+     "en": "No estoy mal, pero me duelen las piernas."
+    },
+    {
+     "mt": "Ftit jew ħafna?",
+     "en": "¿Poco o mucho?"
+    },
+    {
+     "mt": "Ftit.",
+     "en": "Un poco."
+    },
+    {
+     "mt": "Wasal il-ħin tal-mediċina. Ħu din il-pillola mal-ilma.",
+     "en": "Es la hora de tu medicina. Tómate esta pastilla con agua."
+    },
+    {
+     "mt": "Grazzi.",
+     "en": "Gracias."
+    },
+    {
+     "mt": "Issa qum bil-mod. Żomm miegħi.",
+     "en": "Ahora levántate despacio. Agárrate a mí."
+    },
+    {
+     "mt": "Tajjeb.",
+     "en": "Vale."
+    },
+    {
+     "mt": "Ejja nimxu ftit sal-kċina. Trid tiekol?",
+     "en": "Vamos a caminar un poco hasta la cocina. ¿Quieres comer?"
+    },
+    {
+     "mt": "Iva, jekk jogħġbok.",
+     "en": "Sí, por favor."
+    }
+   ],
+   "exercises": [
+    {
+     "id": "ex1",
+     "type": "build",
+     "max": 4,
+     "items": [
+      {
+       "mt": "Għandi uġigħ f'saqajja",
+       "en": "Me duelen las piernas"
+      },
+      {
+       "mt": "Issa qum bil-mod",
+       "en": "Ahora levántate despacio"
+      },
+      {
+       "mt": "Ejja nimxu ftit sal-kċina",
+       "en": "Vamos a caminar un poco hasta la cocina"
+      },
+      {
+       "mt": "Iva, jekk jogħġbok",
+       "en": "Sí, por favor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xword15",
+   "icon": "🧩",
+   "title": "Crucigrama",
+   "subtitle": "Las palabras de la unidad en un pasatiempo",
+   "intro": "Once palabras de esta unidad. Las pistas están en español; escribe el maltés. Għ e ie son una sola letra en maltés, así que cada una ocupa una casilla.",
+   "exercises": [
+    {
+     "id": "xw1",
+     "type": "crossword",
+     "title": "Crucigrama de cuidados",
+     "rows": 9,
+     "cols": 9,
+     "words": [
+      {
+       "mt": "pillola",
+       "en": "pastilla",
+       "row": 2,
+       "col": 0,
+       "dir": "across"
+      },
+      {
+       "mt": "mħadda",
+       "en": "almohada",
+       "row": 0,
+       "col": 6,
+       "dir": "down"
+      },
+      {
+       "mt": "uġigħ",
+       "en": "dolor",
+       "row": 0,
+       "col": 1,
+       "dir": "down"
+      },
+      {
+       "mt": "sider",
+       "en": "pecho",
+       "row": 4,
+       "col": 4,
+       "dir": "across"
+      },
+      {
+       "mt": "dahar",
+       "en": "espalda",
+       "row": 0,
+       "col": 8,
+       "dir": "down"
+      },
+      {
+       "mt": "sodda",
+       "en": "cama",
+       "row": 4,
+       "col": 4,
+       "dir": "down"
+      },
+      {
+       "mt": "doċċa",
+       "en": "ducha",
+       "row": 7,
+       "col": 4,
+       "dir": "across"
+      },
+      {
+       "mt": "ras",
+       "en": "cabeza",
+       "row": 6,
+       "col": 8,
+       "dir": "down"
+      },
+      {
+       "mt": "kutra",
+       "en": "manta",
+       "row": 0,
+       "col": 0,
+       "dir": "across"
+      },
+      {
+       "mt": "ilma",
+       "en": "agua",
+       "row": 8,
+       "col": 1,
+       "dir": "across"
+      },
+      {
+       "mt": "riġel",
+       "en": "pierna",
+       "row": 4,
+       "col": 2,
+       "dir": "down"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grammar15",
+   "icon": "📖",
+   "title": "Gramática",
+   "subtitle": "Il-grammatika: dónde duele",
+   "intro": "Los pacientes te dicen dónde les duele con un solo patrón: Għandi uġigħ fi… (tengo dolor en el/la…).",
+   "rules": [
+    {
+     "id": "my-body",
+     "title": "Dolor en la espalda: fi + el artículo",
+     "explanation": "Igual que en español, el maltés dice dolor en la espalda, no en mi espalda. Une fi (en) al artículo: fi + il- se convierte en fil-, y ante una consonante 'Xemxin' se dobla igual que el artículo (fid-dahar, fis-sider, fir-riġel). Ante st- es fl-istonku, como l-iskola. El dolor de cabeza tiene su propia frase: uġigħ ta' ras. Para el estómago se dice l-istonku más que iż-żaqq.",
+     "rows": [
+      {
+       "person": "ras",
+       "form": "uġigħ ta' ras",
+       "say": "uġigħ ta' ras",
+       "en": "dolor de cabeza"
+      },
+      {
+       "person": "dahar",
+       "form": "fid-dahar",
+       "say": "fid-dahar",
+       "en": "en la espalda"
+      },
+      {
+       "person": "stonku",
+       "form": "fl-istonku",
+       "say": "fl-istonku",
+       "en": "en el estómago"
+      },
+      {
+       "person": "sider",
+       "form": "fis-sider",
+       "say": "fis-sider",
+       "en": "en el pecho"
+      },
+      {
+       "person": "riġel",
+       "form": "fir-riġel",
+       "say": "fir-riġel",
+       "en": "en la pierna"
+      }
+     ],
+     "examples": [
+      {
+       "mt": "Għandi uġigħ fid-dahar.",
+       "en": "Me duele la espalda."
+      },
+      {
+       "mt": "Għandi uġigħ ta' ras.",
+       "en": "Tengo dolor de cabeza."
+      },
+      {
+       "mt": "Għandi uġigħ fis-sider.",
+       "en": "Tengo dolor en el pecho."
+      }
+     ]
+    }
+   ],
+   "exercises": [
+    {
+     "id": "g15match",
+     "type": "match",
+     "title": "¿Dónde duele?",
+     "items": [
+      {
+       "mt": "uġigħ ta' ras",
+       "en": "dolor de cabeza"
+      },
+      {
+       "mt": "fid-dahar",
+       "en": "en la espalda"
+      },
+      {
+       "mt": "fl-istonku",
+       "en": "en el estómago"
+      },
+      {
+       "mt": "fis-sider",
+       "en": "en el pecho"
+      },
+      {
+       "mt": "fir-riġel",
+       "en": "en la pierna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vocabulary",
+   "icon": "📚",
+   "title": "Vocabulario",
+   "subtitle": "Todas las palabras de esta unidad",
+   "groups": [
+    {
+     "title": "Personas y cuidados",
+     "items": [
+      {
+       "mt": "tabib",
+       "en": "médico",
+       "icon": "🩺"
+      },
+      {
+       "mt": "infermier / infermiera",
+       "en": "enfermero / enfermera",
+       "icon": "🧑‍⚕️"
+      },
+      {
+       "mt": "mediċina",
+       "en": "medicina",
+       "icon": "🧴"
+      },
+      {
+       "mt": "pillola / pilloli",
+       "en": "pastilla / pastillas",
+       "icon": "💊"
+      },
+      {
+       "mt": "uġigħ",
+       "en": "dolor",
+       "icon": "🤕"
+      },
+      {
+       "mt": "ilma",
+       "en": "agua",
+       "icon": "💧"
+      },
+      {
+       "mt": "fiżjoterapija",
+       "en": "fisioterapia",
+       "icon": "🏃"
+      },
+      {
+       "mt": "doċċa",
+       "en": "ducha",
+       "icon": "🚿"
+      }
+     ]
+    },
+    {
+     "title": "El cuerpo",
+     "items": [
+      {
+       "mt": "ras",
+       "en": "cabeza",
+       "icon": "🗣️"
+      },
+      {
+       "mt": "dahar",
+       "en": "espalda",
+       "icon": "🔙"
+      },
+      {
+       "mt": "żaqq",
+       "en": "estómago",
+       "icon": "🫃"
+      },
+      {
+       "mt": "sider",
+       "en": "pecho",
+       "icon": "🫁"
+      },
+      {
+       "mt": "riġel",
+       "en": "pierna",
+       "icon": "🦵"
+      },
+      {
+       "mt": "id",
+       "en": "mano",
+       "icon": "✋"
+      }
+     ]
+    },
+    {
+     "title": "Junto a la cama",
+     "items": [
+      {
+       "mt": "sodda tal-isptar",
+       "en": "cama de hospital",
+       "icon": "🛏️"
+      },
+      {
+       "mt": "sodda",
+       "en": "cama",
+       "icon": "🛏️"
+      },
+      {
+       "mt": "mħadda",
+       "en": "almohada",
+       "icon": "💤"
+      },
+      {
+       "mt": "liżar",
+       "en": "sábana",
+       "icon": "🧺"
+      },
+      {
+       "mt": "kutra",
+       "en": "manta",
+       "icon": "🧣"
+      },
+      {
+       "mt": "kommodina",
+       "en": "mesita de noche",
+       "icon": "🗄️"
+      },
+      {
+       "mt": "qanpiena",
+       "en": "timbre de llamada",
+       "icon": "🔔"
+      },
+      {
+       "mt": "nuċċali",
+       "en": "gafas",
+       "icon": "👓"
+      },
+      {
+       "mt": "snien foloz",
+       "en": "dentadura postiza",
+       "icon": "🦷"
+      },
+      {
+       "mt": "termometru",
+       "en": "termómetro",
+       "icon": "🌡️"
+      },
+      {
+       "mt": "tazza",
+       "en": "vaso",
+       "icon": "🥛"
+      },
+      {
+       "mt": "xugaman",
+       "en": "toalla",
+       "icon": "🧻"
+      },
+      {
+       "mt": "sapuna",
+       "en": "jabón",
+       "icon": "🧼"
+      },
+      {
+       "mt": "siġġu tar-roti",
+       "en": "silla de ruedas",
+       "icon": "🦽"
+      }
+     ]
+    },
+    {
+     "title": "El tiempo",
+     "items": [
+      {
+       "mt": "filgħodu",
+       "en": "por la mañana",
+       "icon": "🌅"
+      },
+      {
+       "mt": "waranofsinhar",
+       "en": "por la tarde",
+       "icon": "☀️"
+      },
+      {
+       "mt": "filgħaxija",
+       "en": "por la noche",
+       "icon": "🌙"
+      },
+      {
+       "mt": "illum",
+       "en": "hoy",
+       "icon": "📍"
+      },
+      {
+       "mt": "għada",
+       "en": "mañana",
+       "icon": "➡️"
+      },
+      {
+       "mt": "kuljum",
+       "en": "todos los días",
+       "icon": "🔁"
+      },
+      {
+       "mt": "it-Tnejn",
+       "en": "lunes",
+       "icon": "1️⃣"
+      },
+      {
+       "mt": "it-Tlieta",
+       "en": "martes",
+       "icon": "2️⃣"
+      },
+      {
+       "mt": "l-Erbgħa",
+       "en": "miércoles",
+       "icon": "3️⃣"
+      },
+      {
+       "mt": "il-Ħamis",
+       "en": "jueves",
+       "icon": "4️⃣"
+      },
+      {
+       "mt": "il-Ġimgħa",
+       "en": "viernes",
+       "icon": "5️⃣"
+      },
+      {
+       "mt": "is-Sibt",
+       "en": "sábado",
+       "icon": "6️⃣"
+      },
+      {
+       "mt": "il-Ħadd",
+       "en": "domingo",
+       "icon": "7️⃣"
+      }
+     ]
+    },
+    {
+     "title": "Números",
+     "items": [
+      {
+       "mt": "waħda",
+       "en": "uno (pillola waħda)",
+       "icon": "💊"
+      },
+      {
+       "mt": "żewġ",
+       "en": "dos (żewġ pilloli)",
+       "icon": "💊"
+      },
+      {
+       "mt": "tliet",
+       "en": "tres (tliet pilloli)",
+       "icon": "💊"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -235,10 +235,13 @@
    "module": "Living in Malta",
    "moduleEs": "Vivir en Malta",
    "title": "Maltese for Healthcare",
+   "titleEs": "Maltés para la salud",
    "subtitle": "For carers, nurses and healthcare workers: how they feel, medicine, moving safely, their week",
+   "subtitleEs": "Para cuidadores, enfermeros y sanitarios: cómo se sienten, la medicina, moverse con seguridad, su semana",
    "icon": "🧑‍⚕️",
    "languages": [
-    "en"
+    "en",
+    "es"
    ],
    "dev": true
   }
