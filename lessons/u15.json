@@ -790,8 +790,8 @@
      "en": "Good morning, Ġużeppi! How are you today?"
     },
     {
-     "mt": "Mhux ħażin, imma għandi uġigħ f'dahri.",
-     "en": "Not bad, but I have pain in my back."
+     "mt": "Mhux ħażin, imma għandi uġigħ fid-dahar.",
+     "en": "Not bad, but my back hurts."
     },
     {
      "mt": "Ftit jew ħafna?",
@@ -833,8 +833,8 @@
      "max": 4,
      "items": [
       {
-       "mt": "Għandi uġigħ f'dahri",
-       "en": "I have pain in my back"
+       "mt": "Għandi uġigħ fid-dahar",
+       "en": "My back hurts"
       },
       {
        "mt": "Issa qum bil-mod",
@@ -951,57 +951,57 @@
    "id": "grammar15",
    "icon": "📖",
    "title": "Grammar",
-   "subtitle": "Il-grammatika: \"my\" with body parts",
-   "intro": "Patients tell you where it hurts with one pattern: Għandi uġigħ f'… (I have pain in my …).",
+   "subtitle": "Il-grammatika: where it hurts",
+   "intro": "Patients tell you where it hurts with one pattern: Għandi uġigħ fi… (I have pain in the …).",
    "rules": [
     {
      "id": "my-body",
-     "title": "My head, my back: add -i",
-     "explanation": "Add -i to a body part to say my. Put f' in front and it means in my. Some words drop a vowel when the ending is added (dahar becomes dahri, riġel becomes riġli). You only need to recognise these.",
+     "title": "Pain in the back: fi + the",
+     "explanation": "Maltese says pain in the back, not in my back. Join fi (in) to the article: fi + il- becomes fil-, and before a 'Xemxin' consonant it doubles just like the article (fid-dahar, fis-sider, fir-riġel). Before st- it is fl-istonku, like l-iskola. A headache is its own phrase: uġigħ ta' ras. For the stomach people say l-istonku more than iż-żaqq.",
      "rows": [
       {
        "person": "ras",
-       "form": "rasi · f'rasi",
-       "say": "rasi",
-       "en": "my head · in my head"
+       "form": "uġigħ ta' ras",
+       "say": "uġigħ ta' ras",
+       "en": "a headache"
       },
       {
        "person": "dahar",
-       "form": "dahri · f'dahri",
-       "say": "dahri",
-       "en": "my back · in my back"
+       "form": "fid-dahar",
+       "say": "fid-dahar",
+       "en": "in the back"
       },
       {
-       "person": "żaqq",
-       "form": "żaqqi · f'żaqqi",
-       "say": "żaqqi",
-       "en": "my stomach · in my stomach"
+       "person": "stonku",
+       "form": "fl-istonku",
+       "say": "fl-istonku",
+       "en": "in the stomach"
       },
       {
        "person": "sider",
-       "form": "sidri · f'sidri",
-       "say": "sidri",
-       "en": "my chest · in my chest"
+       "form": "fis-sider",
+       "say": "fis-sider",
+       "en": "in the chest"
       },
       {
        "person": "riġel",
-       "form": "riġli · f'riġli",
-       "say": "riġli",
-       "en": "my leg · in my leg"
+       "form": "fir-riġel",
+       "say": "fir-riġel",
+       "en": "in the leg"
       }
      ],
      "examples": [
       {
-       "mt": "Għandi uġigħ f'dahri.",
-       "en": "I have pain in my back."
+       "mt": "Għandi uġigħ fid-dahar.",
+       "en": "My back hurts."
       },
       {
-       "mt": "Għandi uġigħ f'rasi.",
-       "en": "I have pain in my head."
+       "mt": "Għandi uġigħ ta' ras.",
+       "en": "I have a headache."
       },
       {
-       "mt": "Għandi uġigħ f'riġli.",
-       "en": "I have pain in my leg."
+       "mt": "Għandi uġigħ fis-sider.",
+       "en": "I have pain in my chest."
       }
      ]
     }
@@ -1013,24 +1013,24 @@
      "title": "Where does it hurt?",
      "items": [
       {
-       "mt": "f'rasi",
-       "en": "in my head"
+       "mt": "uġigħ ta' ras",
+       "en": "a headache"
       },
       {
-       "mt": "f'dahri",
-       "en": "in my back"
+       "mt": "fid-dahar",
+       "en": "in the back"
       },
       {
-       "mt": "f'żaqqi",
-       "en": "in my stomach"
+       "mt": "fl-istonku",
+       "en": "in the stomach"
       },
       {
-       "mt": "f'sidri",
-       "en": "in my chest"
+       "mt": "fis-sider",
+       "en": "in the chest"
       },
       {
-       "mt": "f'riġli",
-       "en": "in my leg"
+       "mt": "fir-riġel",
+       "en": "in the leg"
       }
      ]
     }
