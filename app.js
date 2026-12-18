@@ -20,7 +20,7 @@ const VERSION = "1.4.0";
 // BUILD changes on EVERY content/code push (VERSION stays pinned to the native
 // release). The footer shows it so you can confirm at a glance you're on the
 // latest local/preview build — match it against the sw.js CACHE_NAME suffix.
-const BUILD = "dev1218110700";
+const BUILD = "dev1218112753";
 // Bump ONLY when audio clips are regenerated (re-voiced). Audio filenames are
 // sha1(mt) so a re-voiced clip keeps its name; without a changing query the
 // browser/SW serve the OLD cached audio. play() busts on this.
@@ -3801,6 +3801,7 @@ function pruneDeadSteps(sec){
 //   type "listen"  → makeListenStep     · ex.items[{mt,en}]
 //   type "pickparts" → makePickPartsStep · ex.items[{mt,en,answers}], ex.groups[{key,label,choices}]
 //   type "grid"    → makeGridStep       · ex.items[{mt,card,icon,row,col}], ex.rows, ex.cols
+//   type "crossword" → makeCrosswordStep · ex.rows, ex.cols, ex.words[{mt,en,row,col,dir}]
 // match/build/listen makers read a SECTION field (not the exercises array), so we
 // expose ex.items under a derived field name; renderer+count wiring is idempotent.
 function wireDataExercise(sec, ex){
@@ -3844,6 +3845,10 @@ function wireDataExercise(sec, ex){
       break;
     case "grid":
       STEP_RENDERERS[fid] = makeGridStep(ex.id);
+      STEP_COUNTS[fid] = () => 1;
+      break;
+    case "crossword":
+      STEP_RENDERERS[fid] = makeCrosswordStep(ex.id);
       STEP_COUNTS[fid] = () => 1;
       break;
     default: return;                       // unknown type → not ours; leave alone
@@ -4845,6 +4850,157 @@ function makeGridStep(exId){
       }
     }
     showTask();
+    root.appendChild(skipBtn(onNext));
+  });
+}
+
+// type "crossword": a small crossword of the unit's words with English clues.
+// Maltese digraphs għ and ie take ONE square each (they are single letters of the
+// Maltese alphabet). Tap a clue or a square, then fill the word from a letter bank
+// (its own letters plus a few extras), so no special keyboard is needed.
+// ex.rows, ex.cols, ex.words[{mt,en,row,col,dir:"across"|"down"}].
+function mtLetters(w){
+  const out = []; const s = String(w).toLowerCase();
+  for(let i=0;i<s.length;i++){
+    const two = s.substr(i,2);
+    if(two === "għ" || two === "ie"){ out.push(two); i++; } else out.push(s[i]);
+  }
+  return out;
+}
+(function injectCrosswordStyles(){
+  if(document.getElementById("xw-css")) return;
+  const s = el("style"); s.id = "xw-css";
+  s.textContent =
+    ".xw-grid{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:2px;margin:12px auto 0;max-width:380px}" +
+    ".xw-cell{position:relative;aspect-ratio:1;border:2px solid var(--line);border-radius:6px;background:var(--card);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1rem;color:var(--primary-2);padding:0;text-transform:none}" +
+    ".xw-cell.empty{visibility:hidden}.xw-cell.on{background:#e6f2f1;border-color:var(--primary)}" +
+    ".xw-cell.cur{border-color:var(--accent)}.xw-cell.ok{background:var(--good-bg);border-color:var(--good);color:var(--good)}" +
+    ".xw-cell.bad{background:var(--bad-bg);border-color:var(--bad)}" +
+    ".xw-cell .n{position:absolute;top:1px;left:3px;font-size:.55rem;font-weight:600;color:var(--ink-2)}" +
+    ".xw-clue{margin-top:12px;padding:10px 12px;border-radius:12px;background:#f3faf9;font-weight:600;color:var(--primary-2);text-align:center}" +
+    ".xw-bank{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:10px}" +
+    ".xw-bank .chip{min-width:48px;min-height:48px;padding:0 10px;text-transform:none}" +
+    ".xw-lists{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;font-size:.85rem}" +
+    ".xw-lists h4{margin:0 0 4px;font-size:.85rem;color:var(--ink-2)}" +
+    ".xw-lists button{display:block;width:100%;text-align:left;background:none;border:none;padding:3px 0;color:var(--ink);font-size:.85rem}" +
+    ".xw-lists button.done{color:var(--good);text-decoration:line-through}.xw-lists button.on{font-weight:700;color:var(--primary-2)}";
+  document.head.appendChild(s);
+})();
+function makeCrosswordStep(exId){
+  return scored((root, sec, idx, onNext) => {
+    const ex = sec.exercises.find(e=>e.id===exId);
+    const R = ex.rows, C = ex.cols;
+    const key = (r,c) => r + "," + c;
+    const cellsAt = {};            // key -> {ans, words:[wi], node, val, locked}
+    const words = ex.words.map((w, wi) => {
+      const L = mtLetters(w.mt), sq = [];
+      L.forEach((t, i) => {
+        const r = w.row + (w.dir === "down" ? i : 0), c = w.col + (w.dir === "across" ? i : 0);
+        const k = key(r,c);
+        if(!cellsAt[k]) cellsAt[k] = {ans:t, words:[], val:"", locked:false};
+        cellsAt[k].words.push(wi); sq.push(k);
+      });
+      return {w, wi, sq, solved:false};
+    });
+    // Standard numbering: reading order, one number per starting square.
+    const starts = {}; let n = 0;
+    for(let r=0;r<R;r++) for(let c=0;c<C;c++){
+      const hit = words.filter(x => x.w.row === r && x.w.col === c);
+      if(hit.length){ n++; starts[key(r,c)] = n; hit.forEach(x => x.num = n); }
+    }
+    const card = el("div","card");
+    if(ex.title) card.appendChild(el("h3","",ex.title));
+    card.appendChild(el("p","muted", ex.instructions || "Tap a clue, then tap the letters. għ and ie take one square each."));
+    const grid = el("div","xw-grid"); grid.style.setProperty("--cols", C);
+    for(let r=0;r<R;r++) for(let c=0;c<C;c++){
+      const k = key(r,c), info = cellsAt[k];
+      const b = el("button","xw-cell" + (info ? "" : " empty"));
+      if(info){
+        if(starts[k]) b.appendChild(el("span","n", String(starts[k])));
+        info.txt = el("span",""); b.appendChild(info.txt);
+        info.node = b;
+        b.addEventListener("click", () => {
+          const own = info.words;
+          const next = (own.length > 1 && own.includes(active)) ? own[(own.indexOf(active)+1) % own.length] : own[0];
+          select(next);
+        });
+      } else b.disabled = true;
+      grid.appendChild(b);
+    }
+    card.appendChild(grid);
+    const clue = el("div","xw-clue"); card.appendChild(clue);
+    const bank = el("div","xw-bank"); card.appendChild(bank);
+    const lists = el("div","xw-lists");
+    const clueBtns = {};
+    ["across","down"].forEach(dir => {
+      const col = el("div","");
+      col.appendChild(el("h4","", dir === "across" ? "Across" : "Down"));
+      words.filter(x => x.w.dir === dir).sort((a,b)=>a.num-b.num).forEach(x => {
+        const b = el("button","", x.num + ". " + x.w.en);
+        b.addEventListener("click", () => select(x.wi));
+        clueBtns[x.wi] = b; col.appendChild(b);
+      });
+      lists.appendChild(col);
+    });
+    card.appendChild(lists);
+    root.appendChild(card);
+    const POOL = "abdefġghħijklmnopqrstuvwxżz".split("").concat(["ċ","għ","ie"]);
+    let active = null;
+    function paint(){
+      Object.values(cellsAt).forEach(i => {
+        i.txt.textContent = i.val;
+        i.node.classList.toggle("ok", i.locked);
+        i.node.classList.toggle("on", active !== null && i.words.includes(active) && !i.locked);
+      });
+      words.forEach(x => { clueBtns[x.wi].classList.toggle("done", x.solved); clueBtns[x.wi].classList.toggle("on", x.wi === active); });
+    }
+    function select(wi){
+      const x = words[wi];
+      if(x.solved){ const open = words.find(y => !y.solved); if(!open) return; wi = open.wi; }
+      active = wi;
+      const cur = words[wi];
+      clue.textContent = cur.num + " " + (cur.w.dir === "across" ? "across" : "down") + ": " + cur.w.en + "  (" + cur.sq.length + ")";
+      bank.innerHTML = "";
+      const need = cur.sq.filter(k => !cellsAt[k].locked).map(k => cellsAt[k].ans);
+      const extra = shuffled(POOL.filter(t => !need.includes(t))).slice(0, 3);
+      shuffled(need.concat(extra)).forEach(t => {
+        const b = el("button","chip", t);
+        b.addEventListener("click", () => { if(fill(t)) b.disabled = true; });
+        bank.appendChild(b);
+      });
+      const del = el("button","chip","⌫");
+      del.setAttribute("aria-label","Delete");
+      del.addEventListener("click", () => { clearWord(); select(active); });
+      bank.appendChild(del);
+      paint();
+    }
+    function clearWord(){ words[active].sq.forEach(k => { if(!cellsAt[k].locked) cellsAt[k].val = ""; }); }
+    function fill(t){
+      const cur = words[active];
+      const k = cur.sq.find(k => !cellsAt[k].locked && !cellsAt[k].val);
+      if(!k) return false;
+      cellsAt[k].val = t; paint();
+      if(cur.sq.every(k => cellsAt[k].val)) setTimeout(check, 150);
+      return true;
+    }
+    function check(){
+      const cur = words[active];
+      if(cur.sq.every(k => cellsAt[k].val === cellsAt[k].ans)){
+        cur.sq.forEach(k => cellsAt[k].locked = true);
+        cur.solved = true; awardCorrect(3);
+        if(audioSrcFor(cur.w.mt)) play(cur.w.mt);
+        // A crossing word can be completed by the squares just locked.
+        words.forEach(y => { if(!y.solved && y.sq.every(k => cellsAt[k].locked)){ y.solved = true; } });
+        const open = words.find(y => !y.solved);
+        if(!open){ active = null; paint(); bank.innerHTML = ""; clue.textContent = "✓"; showFeedback(true,"Sewwa!","Crossword complete.", onNext); return; }
+        select(open.wi);
+      } else {
+        awardWrong();
+        cur.sq.forEach(k => { if(!cellsAt[k].locked) cellsAt[k].node.classList.add("bad"); });
+        setTimeout(() => { cur.sq.forEach(k => cellsAt[k].node.classList.remove("bad")); clearWord(); select(active); }, 650);
+      }
+    }
+    select(words.slice().sort((a,b)=>a.num-b.num)[0].wi);
     root.appendChild(skipBtn(onNext));
   });
 }
